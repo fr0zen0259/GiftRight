@@ -510,8 +510,37 @@ def _taboo_keyword_matches(keyword, searchable):
             # 复合词后缀：梨前有修饰字（英国梨/香梨/啤梨/雪梨…）→ 香型名或品种
             if re.search(r"(?:英国|香|啤|雪|酸|凤)梨", text):
                 continue
-            # 加工词后缀：梨后接膏/糖/干/脯/罐头 → 加工食品，不是送礼忌讳指的鲜果
-            if re.search(r"梨(?:膏|糖|干|脯|罐头|汁|酥)", text):
+            # 加工词/植物词后缀：梨后接膏/糖/干/脯/罐头/蔗/花 → 非送礼鲜梨
+            if re.search(r"梨(?:膏|糖|干|脯|罐头|汁|酥|蔗|花)", text):
+                continue
+        if token == "玉":
+            # 排除「玉液」「玉米」「玉竹」「玉兰」「王玉雯」等非玉石词汇
+            cleaned_jade = re.sub(r"玉(?:液|米|竹|兰|露|叶|雯|容|簪花)|(?:王|金支|金枝|宝)玉", "", text)
+            if "玉" not in cleaned_jade:
+                continue
+        if token == "刀":
+            # 排除化妆刷「刀锋刷」、护肤「紧塑刀/刀面」、置物「刀架」、零食「大刀肉」
+            cleaned_knife = re.sub(r"刀(?:锋|面|架)|紧塑刀|大刀肉", "", text)
+            if "刀" not in cleaned_knife:
+                continue
+        if token == "花生":
+            # 排除「玫瑰花生日礼物」中「花+生」跨词连写误触「花生」
+            cleaned_peanut = re.sub(r"花生(?:日|辰)", "", text)
+            if "花生" not in cleaned_peanut:
+                continue
+        if token == "香水":
+            # 排除「车载香薰…留香水」误触美妆香水提示
+            if any(c in text for c in ("车载", "汽车", "车用")) and "留香水" in text:
+                continue
+        if token == "鞋":
+            # 排除玄关摆件里的「鞋柜/鞋架/鞋扣/鞋包」等非穿戴鞋类
+            cleaned_shoe = re.sub(r"鞋(?:柜|架|垫|拔|套|扣|包|盒)", "", text)
+            if "鞋" not in cleaned_shoe:
+                continue
+        if token == "钟":
+            # 排除「分钟」「一见钟情」「钟爱」等非钟表词汇
+            cleaned_clock = re.sub(r"(?:分|秒|点)钟|钟(?:情|爱|点|意)|一见钟", "", text)
+            if "钟" not in cleaned_clock:
                 continue
         return True
     return False
@@ -537,17 +566,6 @@ def _item_taboo_notes(item, intent):
                     "keyword": keyword,
                     "note": row.get("reason", ""),
                     "scope": row.get("scope", "部分语境"),
-                    "source_url": row.get("source_url", ""),
-                }
-            )
-    regional = _regional_notes(intent)
-    for row in regional:
-        if row.get("topic") != "no_specific_match":
-            notes.append(
-                {
-                    "keyword": f"{row.get('region', '地区')}地方提醒",
-                    "note": row.get("note", ""),
-                    "scope": "地方或家庭差异",
                     "source_url": row.get("source_url", ""),
                 }
             )

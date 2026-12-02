@@ -53,6 +53,9 @@ if [ ! -f "$APP_DIR/.env" ]; then
 DIFY_API_KEY=在这里填你的推荐工作流密钥
 DIFY_CHAT_API_KEY=在这里填你的对话密钥
 DIFY_BASE_URL=https://api.dify.ai
+DIFY_RESPONSE_MODE=streaming
+DIFY_TIMEOUT_SECONDS=360
+DIFY_MAX_RETRIES=2
 
 # 服务监听
 GIFT_RIGHT_HOST=0.0.0.0
@@ -68,8 +71,11 @@ ENVEOF
     chmod 600 "$APP_DIR/.env"
     echo "已生成 $APP_DIR/.env —— 需要你填密钥"
 else
-    echo "$APP_DIR/.env 已存在，保留不覆盖"
+    echo "$APP_DIR/.env 已存在，保留已有配置"
 fi
+
+# 自动清除 Windows 换行符（\r），防止 Linux 读取时变量尾部出现不可见字符
+sed -i 's/\r$//' "$APP_DIR/.env" 2>/dev/null || true
 
 # 加载环境配置（供脚本后续健康检查、防火墙放行及完成提示使用）
 if [ -f "$APP_DIR/.env" ]; then

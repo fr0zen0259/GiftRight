@@ -324,7 +324,7 @@ if not isinstance(item, dict) or len(candidates) >= 8:
 **这是硬上限 8，没有下限。** Dify 挑出几张就是几张 —— 挑 5 张页面就 5 张，不会补。
 所以「8 件」是软目标，实测 7 或 8 都正常。
 
-### 节点 11：Card Writer（贺卡文案）
+### 节点 11：Card Writer（随礼贺卡手写文案）
 
 ```
 节点 ID: 1792296553557
@@ -333,17 +333,17 @@ if not isinstance(item, dict) or len(candidates) >= 8:
 mode: chat
 ```
 
-**提示词见第 6.3 节（system 540 字符 + user 135 字符）。**
+**提示词见《03_提示词全文.md》第 6.3 节。**
 
-只写一句 `card_message`，不超过 80 中文字符。不动候选事实。
+**职责升级**：为上游选出的每个候选商品分别生成「第一人称手写随礼便签」（紧扣商品、无AI腔调、去说教味），并给出全局备用祝福，输出严格 JSON。
 
-### 节点 12：Output Assembler（清洗）
+### 节点 12：Output Assembler（贺卡装配与清洗）
 
 ```
 节点 ID: 1792296554000
 类型: code
 语言: python3
-代码: 980 字符 / 30 行
+代码: 1600 字符 / 45 行
 ```
 
 完整源码：
@@ -353,36 +353,66 @@ def main(card_message: str, validated: str) -> dict:
     import json
     import re
 
-    s = str(card_message or "").strip()
-    s = re.sub(r"<think[^>]*>.*?</think\s*>", "", s, flags=re.S | re.I).strip()
-    s = re.sub(r"<!--.*?-->", "", s, flags=re.S).strip()
-    s = re.sub(r"^```(?:json)?\s*", "", s).strip()
-    s = re.sub(r"\s*```$", "", s).strip()
-    if s.startswith("{") and s.endswith("}"):
-        try:
-            inner = json.loads(s)
-            if isinstance(inner, dict) and isinstance(inner.get("card_message"), str):
-                s = inner["card_message"].strip()
-        except Exception:
-            pass
-    s = s.strip("\"'“”‘’` ").strip()
-    # Card Writer 契约：card_message 不超过 80 个中文字符。
-    if len(s) > 80:
-        s = s[:80]
-
     try:
         data = json.loads(validated)
     except Exception:
         data = {}
     if not isinstance(data, dict):
         data = {}
-    data["card_message"] = s
+
+    candidates = data.get("candidates", [])
+    if not isinstance(candidates, list):
+        candidates = []
+
+    s = str(card_message or "").strip()
+    s = re.sub(r"<think[^>]*>.*?</think\s*>", "", s, flags=re.S | re.I).strip()
+    s = re.sub(r"<!--.*?-->", "", s, flags=re.S).strip()
+    s = re.sub(r"^```(?:json)?\s*", "", s, flags=re.I).strip()
+    s = re.sub(r"\s*```$", "", s).strip()
+
+    parsed_cards = {}
+    summary_msg = ""
+
+    m = re.search(r"\{.*\}", s, flags=re.S)
+    if m:
+        try:
+            cw_json = json.loads(m.group(0))
+            if isinstance(cw_json, dict):
+                summary_msg = str(cw_json.get("summary_message") or "").strip()
+                cards_list = cw_json.get("cards") or []
+                if isinstance(cards_list, list):
+                    for c in cards_list:
+                        if isinstance(c, dict) and c.get("product_id") and c.get("greeting"):
+                            pid = str(c["product_id"]).strip()
+                            parsed_cards[pid] = str(c["greeting"]).strip()
+        except Exception:
+            pass
+
+    if not summary_msg and not parsed_cards and s:
+        clean_text = s.strip("\"'“”‘’` ").strip()
+        if not clean_text.startswith("{"):
+            summary_msg = clean_text[:80]
+
+    for cand in candidates:
+        if not isinstance(cand, dict):
+            continue
+        pid = str(cand.get("product_id") or "").strip()
+        if pid in parsed_cards:
+            cand["card_message"] = parsed_cards[pid]
+        elif summary_msg:
+            cand["card_message"] = summary_msg
+
+    if summary_msg:
+        data["card_message"] = summary_msg
+    elif parsed_cards and candidates:
+        first_pid = str(candidates[0].get("product_id") or "").strip()
+        if first_pid in parsed_cards:
+            data["card_message"] = parsed_cards[first_pid]
 
     return {"result": json.dumps(data, ensure_ascii=False)}
 ```
 
-**作用：** 模型可能输出 `<think>` 块、Markdown 代码块、引号包裹的 JSON。
-这个节点全部剥掉，只留纯文案，截断到 80 字，然后塞回完整 JSON。
+**作用：** 解析 Card Writer 生成的个性化随礼便签 JSON，根据 `product_id` 精准注入每一个候选商品对象的 `card_message` 字段中；同时保留全局 `data["card_message"]`，完美兼容历史纯文本输出与空候选兜底。
 
 ### 节点 13：输出（end）
 

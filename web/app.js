@@ -87,6 +87,49 @@ function cleanChatText(value) {
   return text.trim();
 }
 
+function formatAiAnswerHtml(rawText) {
+  let cleaned = cleanChatText(rawText);
+  if (!cleaned) return "";
+  // 如果模型把分点挤在同一行（如 "1. ... 2. ... 3. ..."），自动拆行便于阅读
+  cleaned = cleaned.replace(/(?<!^|\n)\s+(?=(?:\d{1,2}[.、）)]|[-•])\s+)/g, "\n");
+  const lines = cleaned.split(/\r?\n/);
+  const blocks = [];
+  let listType = null;
+  let listItems = [];
+
+  const flushList = () => {
+    if (!listItems.length) return;
+    const tag = listType === "ol" ? "ol" : "ul";
+    blocks.push(`<${tag} class="ai-list">${listItems.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</${tag}>`);
+    listType = null;
+    listItems = [];
+  };
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line) {
+      flushList();
+      continue;
+    }
+    const olMatch = line.match(/^\d{1,2}[.、）)]\s*(.+)$/);
+    const ulMatch = line.match(/^[-•·]\s*(.+)$/);
+    if (olMatch) {
+      if (listType && listType !== "ol") flushList();
+      listType = "ol";
+      listItems.push(olMatch[1].trim());
+    } else if (ulMatch) {
+      if (listType && listType !== "ul") flushList();
+      listType = "ul";
+      listItems.push(ulMatch[1].trim());
+    } else {
+      flushList();
+      blocks.push(`<p class="ai-para">${escapeHtml(line)}</p>`);
+    }
+  }
+  flushList();
+  return blocks.join("");
+}
+
 function safeUrl(value) {
   try {
     const url = new URL(value);
@@ -140,18 +183,13 @@ function trailSync() {
     ? `${state.occasion?.label || "未选"} · ${occasionCustom}`
     : state.occasion?.label || "还没填";
 
-  // 第 2 步：对象 + 性别倾向 + 避开项
+  // 第 2 步：对象 + 性别倾向
   const relationCustom = ($("#relationCustom")?.value || "").trim();
   const relationText = relationCustom
     ? `${state.relation?.label || "未选"} · ${relationCustom}`
     : state.relation?.label || "未选";
   const genderText = state.recipientGender?.label || "不指定";
-  const avoid = $$("#preferenceChoices input:checked").map((input) =>
-    input.parentElement.textContent.trim()
-  );
-  const parts2 = [relationText, genderText];
-  if (avoid.length) parts2.push(`避开${avoid.join("、")}`);
-  rows[2] = parts2.join(" · ");
+  rows[2] = [relationText, genderText].join(" · ");
 
   // 第 3 步：方式 + 预算
   const min = $("#budgetMin")?.value;
@@ -165,13 +203,16 @@ function trailSync() {
   const budgetText = min || max ? `${min || "0"}–${max || "不限"} 元` : "预算未填";
   rows[3] = `${modeText} · ${budgetText}`;
 
-  // 第 4 步：心意 + 千万别送的
+  // 第 4 步：补充信息 + 避讳与限制
   const freeText = ($("#freeText")?.value || "").trim();
   const avoidCustom = ($("#avoidCustom")?.value || "").trim();
+  const avoid = $$("#preferenceChoices input:checked").map((input) =>
+    input.parentElement.textContent.trim()
+  );
+  if ($("#localCustomsToggle")?.checked) avoid.push("当地习俗");
   const parts4 = [];
   if (freeText) parts4.push(freeText.length > 18 ? `${freeText.slice(0, 18)}…` : freeText);
-  // 忌口不加「忌：」前缀。右栏标签已经写着「有什么千万别送的」，
-  // 用户自己也多半会写「不要…」，再加前缀就变成「忌：不要香薰」这种重话。
+  if (avoid.length) parts4.push(`避开${avoid.join("、")}`);
   if (avoidCustom) parts4.push(avoidCustom.length > 18 ? `${avoidCustom.slice(0, 18)}…` : avoidCustom);
   rows[4] = parts4.length ? parts4.join(" · ") : "还没填";
 
@@ -285,13 +326,13 @@ function setView(viewId, options = {}) {
 }
 
 // 智能返回挑礼物页面（不冲刷已有结果或正在填写的向导步骤）
-function navigateToGiftView(forceEdit = false) {
+function navigateToGiftView(forceEdit = false, targetStep = 1) {
   if (forceEdit) {
     state.lastGiftView = "basicView";
     state.lastWizardActive = true;
     setView("basicView");
     document.body.classList.add("wizard-active");
-    wizardStep = 1;
+    wizardStep = targetStep;
     wizardSync();
     return;
   }
@@ -476,7 +517,16 @@ $$("[data-scroll]").forEach((item) => item.addEventListener("click", () => {
   }
 })();
 
+function selectedAllergens() {
+  if (!$("#allergyPreference")?.checked) return [];
+  return [...new Set([
+    ...$$("#allergenOptions input:checked").map((input) => input.value),
+    $("#allergenCustom")?.value || "",
+  ].flatMap((value) => value.split(/[、，,；;\n]+/)).map((value) => value.trim()).filter(Boolean))];
+}
+
 function collectPayload() {
+  const allergens = selectedAllergens();
   return {
     occasion: state.occasion.value,
     occasion_label: state.occasion.label,
@@ -491,7 +541,9 @@ function collectPayload() {
     budget_max: Number($("#budgetMax").value) || null,
     hard_preferences: $$("#preferenceChoices input:checked").map((input) => input.value),
     soft_preferences: [],
-    avoid_custom: $("#avoidCustom").value.trim(),
+    avoid_custom: [$("#avoidCustom").value.trim(), ...allergens].filter(Boolean).join("、"),
+    allergens_to_avoid: allergens,
+    local_customs: Boolean($("#localCustomsToggle")?.checked),
     free_text: $("#freeText").value.trim(),
     recipient_region: $("#recipientRegion").value.trim(),
     user_region: $("#userRegion").value.trim(),
@@ -534,6 +586,7 @@ function renderCardFooterWarning(card) {
 
 function renderCard(card) {
   const isDiy = card.gift_type === "diy";
+  const experience = card.experience;
   const type = isDiy ? "diy" : "purchased";
   // Market Ready：初始无选中（用户主动点才进入比较/选择）
   const selected = state.selected[type] === card.product_id;
@@ -558,13 +611,18 @@ function renderCard(card) {
     special: "特色款",
   }[card.strategy] || "候选礼物";
 
-  const label = cardState === "ai"
+  const label = experience?.historical ? "历史场次" : experience?.directory_only ? "影片目录参考" : cardState === "ai"
     ? (isTopPick ? "重点推荐" : strategyLabel)
     : (cardState === "basis" ? (card.strategy_label || "备选参考") : "资料较少");
-  const priceText = card.gift_type === "diy"
+  const priceText = experience?.price_note || (card.gift_type === "diy"
     ? (card.cost || card.price_band || card.price || "材料费未标注")
-    : (card.price_band || card.price || "价格未标注");
-  const priceLabel = card.gift_type === "diy" ? "材料费估算" : "参考价";
+    : (card.price_band || card.price || "价格未标注"));
+  const priceLabel = experience ? "票价" : (isDiy ? "材料费估算" : "参考价");
+  const experienceInfo = experience && [experience.city, experience.date_time].filter(Boolean).join(" · ");
+  const experienceHtml = experienceInfo
+    ? `<p class="card-reason">${escapeHtml(experienceInfo)}</p>`
+    : "";
+  const experienceUrl = experience && safeUrl(card.source_url);
   // 修复双重转义：先收集原文，最后一次转义（此前 push 已转义文本、
   // join 后再 escapeHtml 一次，& 和引号会变成 &amp; 等实体字符）
   // 标点：知识库的 note 自带句号，直接拼会拼出「。；」。每段先去掉末尾
@@ -619,16 +677,21 @@ function renderCard(card) {
     <article class="gift-card${aiFlag} ${escapeHtml(card.strategy)} ${selected ? "is-selected" : ""}" data-card-id="${escapeHtml(card.product_id)}" data-card-type="${type}">
       <span class="card-label">${escapeHtml(label)}</span>
       <h3>${escapeHtml(card.display_title || card.title)}</h3>
+      ${experienceHtml}
       ${reasonHtml}
       ${secondaryHtml}
       ${diyDetailsHtml(card, isDiy)}
       <div class="card-details">
         ${priceHtml}
+        ${experience?.observed_date ? `<p class="card-reason">数据采集于 ${escapeHtml(experience.observed_date)}</p>` : ""}
         ${watchHtml}
       </div>
       <div class="card-footer">
-        <button type="button" class="select-card-button ${selected ? "selected" : ""}" data-select-card="${escapeHtml(card.product_id)}" data-select-type="${type}">${selected ? "已选" : actionLabel}</button>
-        <button type="button" class="letter-card-button" data-letter-card="${escapeHtml(card.product_id)}" data-card-title="${escapeHtml(card.display_title || card.title || "")}" title="编辑随礼贺卡文字">写贺卡</button>
+        ${experienceUrl ? `<a href="${escapeHtml(experienceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(experience.directory_only ? "猫眼影片详情" : (experience.platform || "秀动") + "演出详情")}</a>` : ""}
+        ${experience?.historical ? "" : `
+          <button type="button" class="select-card-button ${selected ? "selected" : ""}" data-select-card="${escapeHtml(card.product_id)}" data-select-type="${type}">${selected ? "已选" : actionLabel}</button>
+          <button type="button" class="letter-card-button" data-letter-card="${escapeHtml(card.product_id)}" data-card-title="${escapeHtml(card.display_title || card.title || "")}" title="编辑随礼贺卡文字">写贺卡</button>
+        `}
         ${diyNote}
       </div>
     </article>
@@ -977,7 +1040,7 @@ function renderSceneTaboo(results) {
     // AI 综合提醒常常 800–1300 字，全展开会把礼物卡挤到首屏之外。
     // 默认收起，只露标题一行；想读的点开。
     const aiBlock = summary.ai_note
-      ? `<details class="scene-ai-note"><summary><strong>AI 综合提醒</strong><span class="scene-ai-hint">展开</span></summary><p>${escapeHtml(cleanChatText(summary.ai_note))}</p></details>`
+      ? `<details class="scene-ai-note"><summary><strong>AI 综合提醒</strong><span class="scene-ai-hint">展开</span></summary><div class="ai-formatted">${formatAiAnswerHtml(summary.ai_note)}</div></details>`
       : "";
     const kbList = items
       ? `<ul class="scene-taboo-list">${visibleList}</ul>${moreBlock}`
@@ -1423,7 +1486,7 @@ async function submitChat(event) {
       const data = await alt.json();
       pending.remove();
       const sourceLine = data.sources?.length ? `<small>来源：${data.sources.map((source) => `<a href="${escapeHtml(safeUrl(source.url))}" target="_blank" rel="noreferrer">${escapeHtml(source.title)}</a>`).join("、")}</small>` : "";
-      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(escapeHtml(cleanChatText(data.answer)), sourceLine));
+      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(formatAiAnswerHtml(data.answer), sourceLine));
       messages.scrollTop = messages.scrollHeight;
       return;
     }
@@ -1460,7 +1523,7 @@ async function submitChat(event) {
         answerText += data.text || "";
         const liveText = $("#chatLiveText");
         if (liveText) {
-          liveText.textContent = cleanChatText(answerText);
+          liveText.innerHTML = formatAiAnswerHtml(answerText);
           messages.scrollTop = messages.scrollHeight;
         }
       } else if (eventName === "done") {
@@ -1504,9 +1567,9 @@ async function submitChat(event) {
     };
 
     if (fallbackPayload) {
-      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(escapeHtml(cleanChatText(fallbackPayload.answer)), sourceLineOf(fallbackPayload.sources)));
+      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(formatAiAnswerHtml(fallbackPayload.answer), sourceLineOf(fallbackPayload.sources)));
     } else if (answerText) {
-      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(escapeHtml(cleanChatText(answerText)), sourceLineOf(finalSources)));
+      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(formatAiAnswerHtml(answerText), sourceLineOf(finalSources)));
     } else {
       messages.insertAdjacentHTML("beforeend", renderAssistantMsg("这会儿没连上，等下再问一次。"));
     }
@@ -1514,7 +1577,7 @@ async function submitChat(event) {
     pending.remove();
     $("#chatLiveAnswer")?.remove();
     if (answerText) {
-      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(escapeHtml(cleanChatText(answerText))));
+      messages.insertAdjacentHTML("beforeend", renderAssistantMsg(formatAiAnswerHtml(answerText)));
     } else {
       messages.insertAdjacentHTML("beforeend", renderAssistantMsg("这会儿没连上，等下再问一次。"));
     }
@@ -1580,8 +1643,8 @@ $$(".top-link").forEach((item) =>
 
 $$("[data-go]").forEach((item) =>
   item.addEventListener("click", () => {
-    if (item.classList.contains("results-edit")) {
-      navigateToGiftView(true);
+    if (item.classList.contains("results-edit") || item.closest(".results-bottom-back")) {
+      navigateToGiftView(true, 4);
     } else if (item.dataset.go === "basicView") {
       navigateToGiftView(false);
     } else {
@@ -1619,6 +1682,20 @@ $$(".examples button").forEach((button) => button.addEventListener("click", () =
   $(id)?.addEventListener("input", trailSync);
 });
 $$("#preferenceChoices input").forEach((input) => input.addEventListener("change", trailSync));
+$("#localCustomsToggle")?.addEventListener("change", trailSync);
+$("#allergyPreference")?.addEventListener("change", syncAllergenOptions);
+$$("#allergenOptions input[type=checkbox]").forEach((input) => input.addEventListener("change", trailSync));
+$("#allergenCustom")?.addEventListener("input", trailSync);
+
+function syncAllergenOptions() {
+  const allergyPref = $("#allergyPreference");
+  const allergenOpts = $("#allergenOptions");
+  if (!allergyPref || !allergenOpts) return;
+  const enabled = allergyPref.checked;
+  allergenOpts.classList.toggle("hidden", !enabled);
+  allergenOpts.disabled = !enabled;
+  trailSync();
+}
 $("#giftForm").addEventListener("submit", submitRecommendation);
 $("#chatForm").addEventListener("submit", submitChat);
 // 研究证据视图是答辩/内部材料，不对普通用户露出入口。
@@ -1776,6 +1853,14 @@ function applyPreset(key) {
   $$("#preferenceChoices input").forEach((cb) => {
     cb.checked = p.avoid.includes(cb.value);
   });
+  if ($("#localCustomsToggle")) $("#localCustomsToggle").checked = false;
+  if ($("#allergyPreference")) $("#allergyPreference").checked = false;
+  $$("#allergenOptions input[type=checkbox]").forEach((cb) => { cb.checked = false; });
+  if ($("#allergenCustom")) $("#allergenCustom").value = "";
+  if ($("#avoidCustom")) $("#avoidCustom").value = "";
+  if ($("#occasionCustom")) $("#occasionCustom").value = "";
+  if ($("#relationCustom")) $("#relationCustom").value = "";
+  syncAllergenOptions();
 
   $$(".preset-chip").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.preset === key);
@@ -1785,8 +1870,37 @@ function applyPreset(key) {
   trailSync();
   wizardStep = 3;
   wizardSync();
-  showAppToast(`已填入“${p.relation.label}”和“${p.occasion.label}”，接下来可以修改`);
+
+  const bar = $("#presetConfirmBar");
+  const summary = $("#presetConfirmSummary");
+  if (bar && summary) {
+    const avoidLabels = $$("#preferenceChoices input:checked").map((cb) => cb.parentElement.textContent.trim());
+    const parts = [
+      `场合：${p.occasion.label}`,
+      `对象：${p.relation.label}`,
+      `预算：¥${p.budgetMin}–${p.budgetMax}`,
+      `补充：${p.freeText}`,
+    ];
+    if (avoidLabels.length) parts.push(`避开：${avoidLabels.join("、")}`);
+    summary.textContent = parts.join(" · ");
+    bar.classList.remove("hidden");
+  }
+  showAppToast(`已按模板填充「${p.relation.label} · ${p.occasion.label}」，请核对上方提示`);
 }
+
+$("#presetConfirmClose")?.addEventListener("click", () => $("#presetConfirmBar")?.classList.add("hidden"));
+$("#presetAckBtn")?.addEventListener("click", () => $("#presetConfirmBar")?.classList.add("hidden"));
+$("#presetEditEarlyBtn")?.addEventListener("click", () => {
+  $("#presetConfirmBar")?.classList.add("hidden");
+  wizardStep = 1;
+  wizardSync();
+});
+$("#startCustomBtn")?.addEventListener("click", () => {
+  $("#presetConfirmBar")?.classList.add("hidden");
+  document.body.classList.add("wizard-active");
+  wizardStep = 1;
+  wizardSync();
+});
 
 $$(".preset-chip").forEach((btn) => {
   btn.addEventListener("click", () => applyPreset(btn.dataset.preset));
@@ -1838,111 +1952,273 @@ function buildGreetingOptions(candidate, rawTitle) {
 
   const title = (rawTitle || candidate?.display_title || candidate?.title || candidate?.name || "小礼物").trim();
   const cleanTitle = title.replace(/（[^）]*）|\([^)]*\)/g, "").trim() || title;
+  const rawMeaning = String(candidate?.meaning || "").trim();
+  const rank = Number(candidate?.rank || 1);
+  const probeText = (title + " " + rawMeaning).toLowerCase();
 
-  // 根据场合和关系自然匹配，告别假大空 AI 抒情套话
+  // 场合判断
   const occ = occasionLabel.toLowerCase();
   const rel = relationLabel.toLowerCase();
+
+  const isBirthday = occ.includes("生日");
+  const isElder = occ.includes("长辈") || rel.includes("长辈") || rel.includes("亲戚") || occ.includes("拜访");
+  const isColleague = occ.includes("同事") || rel.includes("同事") || occ.includes("入职") || occ.includes("工作");
+  const isThanks = occ.includes("答谢") || occ.includes("感谢") || occ.includes("谢谢");
+  const isGraduation = occ.includes("毕业");
+
+  // 品类特征精准探测（彻底告别千篇一律的固定句式）
+  let giftType = "general";
+  if (/茶|咖啡|冷泡|花草茶|茶叶|饮品|花茶/.test(probeText)) {
+    giftType = "tea";
+  } else if (/保温杯|围巾|暖手|毛毯|保暖|手套|羽绒/.test(probeText)) {
+    giftType = "warm";
+  } else if (/按摩|肩颈|腰部|护眼|揉捏|泡脚|热敷|筋膜/.test(probeText)) {
+    giftType = "massage";
+  } else if (/键盘|鼠标|耳机|音箱|音响|支架|数码|充电|移动电源/.test(probeText)) {
+    giftType = "tech";
+  } else if (/香薰|蜡烛|摆件|积木|乐高|手办|花瓶|台灯|夜灯|扩香/.test(probeText)) {
+    giftType = "home";
+  } else if (/零食|坚果|点心|巧克力|蛋糕|食物|糖果|饼干/.test(probeText)) {
+    giftType = "food";
+  }
 
   let customList = [];
   let warmList = [];
   let casualList = [];
 
-  if (occ.includes("生日")) {
+  if (isBirthday) {
+    if (giftType === "warm") {
+      customList = [
+        "天气转凉了，出门记得多带杯热水、注意保暖。祝生日快乐，每天都有好心情！",
+        "天冷了出门围好围巾，多照顾好自己。祝你生日快乐，平平安安，常有暖意！",
+        "送上一份温暖心意，愿新的一岁日子热气腾腾，平安顺遂。生日快乐！"
+      ];
+      warmList = [
+        "降温了多照顾好自己，愿这份小温暖一直陪着你。祝生日快乐，平平安安，所求皆所愿！",
+        "冬天出门前灌好热水、围上围巾，整个人都暖和起来。天冷了照顾好自己，生日快乐！",
+        "在清冷日子里送你一份贴心温度，愿生活常有暖阳相伴。生日快乐，天天开心！"
+      ];
+      casualList = [
+        "生日快乐！收下保暖小装备，冬天出门不挨冻，新的一岁天天开心吃好玩好！",
+        "天冷预警！装备已就绪，出门记得多喝热水，祝生日大吉顺风顺水！",
+        "生日快乐呀！东西尽管随便用别客气，祝生活温暖顺畅无烦恼！"
+      ];
+    } else if (giftType === "tea") {
+      customList = [
+        "平时工作忙碌之余，也记得停下来泡杯好茶放松一下。生日快乐，新的一岁顺心从容！",
+        "工作再忙也记得多喝水、好好照顾身体。祝生日快乐，新的一岁顺心顺意、常有甘甜！",
+        "一抹清香伴日常，愿生活多一点舒坦与惬意。祝你生日快乐，天天好心情！"
+      ];
+      warmList = [
+        "丢一包进冷水壶清香扑鼻。工作再忙也记得停下来好好喝杯茶，祝生日快乐，日子常有甘甜！",
+        "愿茶香能替你驱散一天的疲惫。工作再忙也要对自己好一点，祝生日快乐，安康顺遂！",
+        "生活步调再快，也值得拥有一杯茶的宁静。祝新的一岁从容自得，生日快乐！"
+      ];
+      casualList = [
+        "生日快乐呀！平时渴了随便泡着喝，解腻又清爽，祝新的一岁生活顺风顺水无烦恼！",
+        "打工人续命茶包奉上！平时多喝水少熬夜，祝生日大吉，天天开心冲冲冲！",
+        "生日快乐！好茶配好友，愿新的一岁吃好喝好，顺风顺水无压力！"
+      ];
+    } else if (giftType === "massage") {
+      customList = [
+        "平时久坐累了记得按按放松一下，忙归忙，身体第一位。祝生日快乐，轻松常在！",
+        "愿它替我帮你舒缓一天的疲劳。少点劳累，多点舒坦，祝你生日快乐，身体健康顺遂！",
+        "工作辛苦啦，下班靠着按按肩颈很舒服。祝生日快乐，健健康康，常有好心情！"
+      ];
+      warmList = [
+        "下班靠在椅背上揉揉按按，愿这份小物件能替我分担你的疲惫。生日快乐，好好爱护自己！",
+        "忙碌之余别忘了给自己松松绑。愿你被生活温柔以待，身心常轻松，生日快乐！",
+        "身体是生活的底气。愿你多歇歇、少操劳，健健康康，生日快乐，平安顺意！"
+      ];
+      casualList = [
+        "工位放松神器奉上！下班多按按肩颈，生日快乐，新的一岁烦恼全消、吃好喝好！",
+        "给久坐的你备了一份放松装备！别太拼啦，多爱自己，祝生日大吉天天开心！",
+        "生日快乐！平时累了随时揉一揉，满血复活继续嗨，祝每天顺顺利利！"
+      ];
+    } else if (giftType === "tech") {
+      customList = [
+        "平时码字工作辛苦啦，换个顺手的新装备！祝工作顺畅不常加班，生日快乐！",
+        "愿新装备陪你度过高效又顺手的工作时光。工作忙碌也要记得休息，祝生日快乐，事事顺心！",
+        "一点工位小升级，祝你每天打字办公都轻快顺手，生日快乐，诸事顺意！"
+      ];
+      warmList = [
+        "工位上的陪伴小物件，愿每次敲击都能带来轻快好心情。新的一岁踏实笃行，生日快乐！",
+        "愿你的努力都有回响，工作顺手、生活惬意。祝生日快乐，平平安安，常有收获！",
+        "换个顺手的家伙式，工作再忙也要保持松弛感。祝你生日快乐，所求皆所愿！"
+      ];
+      casualList = [
+        "新装备到账！打字办公冲冲冲，祝新的一岁不加班、涨薪水，生日快乐！",
+        "好马配好鞍，换个新工具干活更爽快！祝生日大吉，吃好喝好无烦恼！",
+        "生日快乐！装备已送达，祝接下来工作顺手如意，下班准时走起！"
+      ];
+    } else if (giftType === "home") {
+      customList = [
+        "愿这份生活小美好能为你的日常添一份舒心与明亮。祝生日快乐，所求皆所愿！",
+        "一点日常小点缀，愿你的生活时常多一份温馨与雅致。生日快乐，诸事顺遂！",
+        "送上一份生活小心意，愿每天回到家都有一份治愈好心情。祝生日快乐！"
+      ];
+      warmList = [
+        "新的一岁也要继续保持热爱，把日子过得热气腾腾。祝生日快乐，生活常有小确幸！",
+        "愿平凡日子里总有小美好不期而遇。祝生日快乐，心境开阔，常有温暖相伴！",
+        "在平淡的生活里点亮一点小情趣，愿你每天都能在舒服的氛围里舒展自己。生日快乐！"
+      ];
+      casualList = [
+        "生日快乐！看到这个觉得很衬你，摆在桌上超治愈，祝天天都有好心情！",
+        "生活需要一点仪式感，小玩意奉上，祝新的一岁每天开开心心、元气满满！",
+        "生日大吉！随便摆随便用，祝生活顺风顺水无烦恼，天天吃好喝好！"
+      ];
+    } else if (giftType === "food") {
+      customList = [
+        "生活总要来点甜！新的一岁吃好喝好，开开心心，祝生日快乐，诸事顺遂！",
+        "一点解馋小滋味，愿能给你忙碌的日常添一点开心。祝你生日快乐！",
+        "美食治愈一切！愿新的一岁大饱口福、心情明朗，祝生日快乐！"
+      ];
+      warmList = [
+        "忙碌生活里的小小犒赏。愿你每天都有好胃口、好心情，生日快乐，平平安安！",
+        "人间烟火气，最抚凡人心。愿你尝遍世间美味，生活常有回甘，生日快乐！",
+        "愿生活常有香甜相伴。生日快乐，平安顺遂，所求皆如愿！"
+      ];
+      casualList = [
+        "生日大吉！馋了就吃别客气，祝新的一岁大饱口福、顺风顺水！",
+        "好吃的奉上！今天你最大，放开吃放开喝，生日快乐天天开心！",
+        "生日快乐呀！零食到位，烦恼全退，祝每天吃嘛嘛香、无忧无虑！"
+      ];
+    } else {
+      // 通用高品质 8 套轮转句式（按 rank 完全错开）
+      const generalPool = [
+        {
+          c: "生日快乐！愿你新的一岁轻松自在，有时间做喜欢的事，所求皆所愿，平平安安！",
+          w: "又长一岁啦，愿你依旧保持热爱与从容。祝生日快乐，生活常有暖意，平平安安！",
+          k: "生日快乐！给你挑了份小物件，希望能真派上用场，新的一岁吃好喝好！"
+        },
+        {
+          c: "平时忙归忙，记得照顾好身体。送上一份日常小心意，祝生日快乐，每天都有好心情！",
+          w: "在平凡日子里，愿这份小小心意伴你度过舒心时光。生日快乐，日子从容舒展！",
+          k: "生日快乐呀！东西尽管随便用别客气，祝生活顺风顺水无烦恼！"
+        },
+        {
+          c: "又长一岁啦！愿你依旧保持热爱与从容，生活顺遂无烦恼，生日大吉！",
+          w: "所求皆所愿，所行皆坦途。愿新的一岁常有欢喜与收获，生日快乐！",
+          k: "生日大吉！新的一岁继续一起做喜欢的事，烦恼全消，冲冲冲！"
+        },
+        {
+          c: "见物如面，愿这份小礼物能给你的日常带来一点舒坦与欢喜。祝生日快乐，常有小惊喜！",
+          w: "愿日子平静祥和，温暖常在。祝你生日快乐，身体健康，天天开心！",
+          k: "收下小礼物，新的一岁也要开开心心，祝万事胜意！"
+        },
+        {
+          c: "祝生日快乐！吃好喝好，睡个好觉，新的一岁步步稳健，事事顺心！",
+          w: "愿你被生活温柔包围，平平安安，日常常有小确幸。祝生日快乐！",
+          k: "小礼物奉上！新的一岁吃嘛嘛香、无忧无虑，生日快乐！"
+        },
+        {
+          c: "精心为你备了一份小礼物，希望能真派上用场。祝新的一岁万事胜意，生日快乐！",
+          w: "愿这份礼物替我送去一份真诚陪伴，祝你生日快乐，岁岁常欢愉！",
+          k: "生日快乐！备了份实用小玩意，随便用别客气，天天开心！"
+        },
+        {
+          c: "愿日子平静从容，温暖常在。祝你生日快乐，身体健康，新的一岁天天开心！",
+          w: "前路漫漫，愿你步履从容，始终纯粹。祝生日快乐，万事如意！",
+          k: "生日快乐！收下礼物，今天你最大，吃好喝好玩得尽兴！"
+        },
+        {
+          c: "生日快乐！愿生活时常多一份顺心，一点小小心意，祝万事顺意！",
+          w: "愿这份小小心意为你添一点生活喜悦，祝生日快乐，幸福安康！",
+          k: "生日大吉！礼物请收下，祝每天心情明媚，顺遂无阻！"
+        }
+      ];
+      const pick = generalPool[(rank - 1) % generalPool.length];
+      customList = [pick.c, generalPool[rank % generalPool.length].c, generalPool[(rank + 1) % generalPool.length].c];
+      warmList = [pick.w, generalPool[rank % generalPool.length].w, generalPool[(rank + 1) % generalPool.length].w];
+      casualList = [pick.k, generalPool[rank % generalPool.length].k, generalPool[(rank + 1) % generalPool.length].k];
+    }
+  } else if (isElder) {
     customList = [
-      `生日快乐！希望这份小礼物你会喜欢。`,
-      `祝你生日快乐，新的一岁轻松自在，诸事顺遂。`,
-      `祝生日快乐！挑选了这份小小心意，愿你每天都有好心情。`
+      "祝您身体健康，万事如意，晚年生活舒心安康。",
+      "一点薄礼以表心意，祝您福寿绵长，平安顺遂。",
+      "来看看您，祝您日常顺心，身体硬朗，事事舒坦。"
     ];
     warmList = [
-      `生日快乐。愿你有时间做喜欢的事，也有人一起分享开心。`,
-      `祝生日快乐，平平安安，顺心如意。愿生活常有暖意与欢喜。`,
-      `又长一岁，愿你依旧保持热爱，从容向前。生日快乐！`
+      "来看看您，送上一份心意。一直承蒙您的关照与教导，愿您和家人平平安安。",
+      "常思念您的温和与宽厚，祝您多保重身体，天天有好心情。",
+      "愿日子平静祥和，祝您身体安康，福乐绵绵。"
     ];
     casualList = [
-      `生日快乐！给你挑了份小礼物，希望能用得上，吃好玩好！`,
-      `生日快乐！别客气，随便用，祝生活顺风顺水无烦恼。`,
-      `生日快乐呀！礼物收下，愿每天都开开心心！`
+      "特地带了一点平时用得上的小物件，希望您用得称手，祝您健康长寿！",
+      "来看看您，祝您笑口常开，身体健健康康！",
+      "一点日常心意，祝您生活舒舒坦坦，天天开心！"
     ];
-  } else if (occ.includes("答谢") || occ.includes("感谢") || occ.includes("谢谢")) {
+  } else if (isThanks) {
     customList = [
-      `谢谢你的帮助，一点心意，请收下。`,
-      `这次多亏你的关照与协助，非常感谢！`,
-      `一点心意以表感谢，希望这份礼物你会喜欢。`
+      "这次多亏你的关照与协助，非常感谢！一点小心意，请收下。",
+      "谢谢你的真诚帮助，祝工作顺利，生活顺遂！",
+      "一点心意以表谢忱，期待以后多多交流合作！"
     ];
     warmList = [
-      `这次多亏你的帮助。准备了一份小礼物，想认真说声谢谢。`,
-      `一直以来的关照与支持，都记在心上。愿一切顺遂，常有喜乐。`,
-      `感谢你的悉心指点与真诚协助，祝工作顺意，生活安康。`
+      "一直以来的关照与支持都记在心上，认真说声谢谢。愿一切顺遂，常有喜乐。",
+      "感谢你的悉心指点与真诚协助，祝生活安康，万事顺意。",
+      "前路漫漫，感恩同行。愿你步步踏实，所得皆所期。"
     ];
     casualList = [
-      `这次谢谢你啦！一点小心意，希望你喜欢。`,
-      `多亏有你帮忙！小礼物奉上，下次继续合作愉快！`,
-      `一点心意别客气，祝每天都顺手舒心！`
+      "这次真的太感谢你啦！一点小礼物别客气，下次请你喝奶茶！",
+      "多亏有你帮忙！小礼物奉上，合作愉快，祝天天顺手舒心！",
+      "这次辛苦啦！收下小心意，祝工作顺心无烦恼！"
     ];
-  } else if (occ.includes("毕业")) {
+  } else if (isGraduation) {
     customList = [
-      `毕业快乐，祝你接下来的路一切顺利。`,
-      `毕业快乐！祝前程似锦，未来可期。`,
-      `奔赴下一程，愿你前途坦荡，平安顺意。`
+      "毕业快乐，祝前程似锦，接下来的路一切顺利！",
+      "奔赴下一程，愿你前途坦荡，平安顺意。",
+      "顺利毕业啦！祝未来广阔天地，尽情舒展！"
     ];
     warmList = [
-      `毕业快乐。愿你走向期待的生活，也慢慢找到自己的节奏。`,
-      `走出校园，愿你在广阔天地里尽情舒展，始终保持纯粹与热爱。`,
-      `离别有时，情谊长青。祝毕业顺意，每一步都走得踏实从容。`
+      "毕业快乐。愿你走向期待的生活，也慢慢找到自己的节奏。",
+      "走出校园，愿你始终保持纯粹与热爱，每一步都走得踏实从容。",
+      "离别有时，情谊长青。祝前途似锦，常有欢喜与收获。"
     ];
     casualList = [
-      `毕业快乐！下一站也要继续做喜欢的事，前途冲冲冲！`,
-      `顺利毕业啦！收下小礼物，祝以后工作生活都顺风顺水！`,
-      `毕业快乐！常联系，常开心！`
+      "毕业快乐！下一站也要继续做喜欢的事，前途冲冲冲！",
+      "顺利毕业啦！收下小礼物，祝以后工作生活都顺风顺水！",
+      "毕业快乐！常联系，常开心，吃好喝好！"
     ];
-  } else if (occ.includes("入职") || occ.includes("工作")) {
+  } else if (isColleague) {
     customList = [
-      `祝你新工作顺利，一切顺手。`,
-      `入职新阶段，祝工作顺心，步步稳健。`,
-      `一份小礼物，祝新环境新气象，事事舒心。`
+      "祝新工作顺利，一切顺手顺心！",
+      "入职新阶段，祝工作顺意，步步稳健。",
+      "一份小心意，祝新环境新气象，事事舒心。"
     ];
     warmList = [
-      `祝你在新的工作里渐渐找到自己的节奏，遇见合得来的伙伴。`,
-      `新起点新征程，愿你踏实笃行，收获满满的成就感。`,
-      `换了新环境，照顾好自己，祝工作愉快，平安顺遂。`
+      "祝你在新的工作里渐渐找到自己的节奏，遇见合得来的伙伴。",
+      "新起点新征程，愿你踏实笃行，收获满满的成就感。",
+      "换了新环境，照顾好自己，祝工作愉快，平安顺遂。"
     ];
     casualList = [
-      `新工作加油！希望每天都能多一点顺手的事。`,
-      `入职大吉！同事友善，不常加班，顺顺利利！`,
-      `新工位新开始，小礼物祝开工大顺！`
-    ];
-  } else if (occ.includes("长辈") || rel.includes("长辈") || rel.includes("亲戚") || occ.includes("拜访")) {
-    customList = [
-      `带了一点小礼物，祝您身体安康，福寿绵长。`,
-      `来看看您，送上一份心意，愿您平安顺遂。`,
-      `一点薄礼，敬谢关怀，祝您生活舒心愉快。`
-    ];
-    warmList = [
-      `来看看您，也带来一点心意。愿您生活舒心，身体安康。`,
-      `一直承蒙您的关照与教导，愿岁月静好，您和家人都平平安安。`,
-      `常思念您的温和与宽厚，祝您多保重身体，天天有好心情。`
-    ];
-    casualList = [
-      `特地带了一点小礼物，希望您喜欢，祝您健康长寿！`,
-      `一点平时用得着的心意，愿您笑口常开，晚年安康！`,
-      `来看看您，祝您身体硬朗，事事舒坦！`
+      "新工作加油！希望每天都能多一点顺手的事。",
+      "入职大吉！同事友善，不常加班，顺顺利利！",
+      "新工位新开始，小礼物祝开工大顺！"
     ];
   } else {
+    // 默认平时心意
     customList = [
-      `一点心意，希望你喜欢。`,
-      `送上一份小礼物，愿生活时常多一份顺心。`,
-      `见物如面，愿这份心意能为你的日常添一点喜悦。`
+      "送上一份日常小心意，见物如面，愿你每天都有好心情。",
+      "一点心意，希望你喜欢，愿生活常有小惊喜。",
+      "简简单单的一点小心意，祝你今天也顺顺当当！"
     ];
     warmList = [
-      `准备了一份小礼物，希望能给你的日常添一点喜欢。`,
-      `愿日子平静从容，所求皆所愿，所行皆坦途。`,
-      `在平淡日子里，愿这份小小心意伴你度过更多舒坦时光。`
+      "准备了一份小礼物，希望能给你的日常添一点喜欢。愿日子从容舒展。",
+      "在平凡日子里，愿这份小心意伴你度过更多舒坦时光。",
+      "所求皆所愿，所行皆坦途。愿一切顺意，常有欢喜。"
     ];
     casualList = [
-      `看到这个觉得很衬你，就顺手挑了，希望你喜欢！`,
-      `一点小心意，别客气，祝每天开开心心！`,
-      `收下小礼物，愿生活顺畅，吃好喝好！`
+      "看到这个觉得很衬你，平时随便用别客气！",
+      "一点日常小心意，收下吧，祝每天吃好喝好开开心心！",
+      "小礼物奉上，愿生活顺畅，烦恼全消！"
     ];
+  }
+
+  // 优先采用 Dify Card Writer 节点生成的专属贺卡文案（若存在）
+  const difyCardMsg = String(candidate?.card_message || "").trim();
+  if (difyCardMsg) {
+    customList = [difyCardMsg, ...customList.filter((m) => m !== difyCardMsg)];
   }
 
   return {

@@ -701,6 +701,8 @@ a { color: inherit; text-decoration: none; }
    进向导态收起首屏，只留向导本身。 */
 body.wizard-active .example-band,
 body.wizard-active .hero { display: none; }
+body:not(.wizard-active) .wizard-section { display: none; }
+.dock-next-hint { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); }
 
 .example-inner {
   display: grid;
@@ -992,6 +994,9 @@ body.wizard-active .wizard-section { padding-top: 28px; }
 
 /* 收礼人偏向：三选一，窄 */
 .recipient-gender-grid .choice { min-width: 118px; text-align: center; }
+
+.allergen-options { min-width: 0; margin: 14px 0 0; padding: 12px; border: 1px solid var(--line-soft); border-radius: 8px; }
+.allergen-options legend { padding-inline: 4px; font-size: 0.9em; font-weight: 700; }
 
 /* 避开事项：标签 */
 .tag-grid { display: flex; flex-wrap: wrap; gap: 9px; }
@@ -1392,9 +1397,53 @@ body.wizard-active .wizard-section { padding-top: 28px; }
 
 .scene-ai-hint { margin-left: 8px; color: var(--muted); font-size: 12px; font-weight: 600; }
 
-.scene-ai-note p { margin-top: 12px; color: var(--ink-soft); font-size: 14px; line-height: 1.8; }
+.scene-ai-note p, .ai-formatted .ai-para, .chat-text .ai-para { margin: 0 0 10px; color: var(--ink-soft); font-size: 14px; line-height: 1.75; }
+.ai-formatted .ai-para:first-child, .scene-ai-note .ai-formatted { margin-top: 10px; }
+.ai-formatted .ai-para:last-child, .chat-text .ai-para:last-child { margin-bottom: 0; }
+.ai-list { margin: 8px 0 12px; padding-left: 20px; color: var(--ink-soft); font-size: 14px; line-height: 1.75; }
+.ai-list li + li { margin-top: 6px; }
 
 .scene-taboo.has-content { padding: 20px 22px; }
+
+.scene-head-custom { margin-top: 22px; }
+.preset-confirm {
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  border: 1.5px solid var(--sun-deep, #c99712);
+  border-radius: 12px;
+  background: #fffbeb;
+}
+.preset-confirm-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.preset-confirm-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 14px;
+}
+.preset-confirm-summary {
+  margin: 0 0 12px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.preset-confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.results-bottom-back {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0 8px;
+}
 
 .scene-taboo > small { display: block; margin-top: 14px; color: var(--muted); font-size: 12px; }
 
@@ -2426,12 +2475,23 @@ main,
 }
 
 .hero h1 {
-  font-size: clamp(38px, 4.4vw, 64px) !important;
+  font-size: clamp(26px, 3.1vw, 44px) !important;
   font-weight: 900 !important;
-  letter-spacing: -0.04em;
-  line-height: 1.22;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
   color: var(--ink) !important;
   margin-bottom: 22px;
+}
+
+@media (min-width: 640px) {
+  .hero-copy-col h1 {
+    white-space: nowrap !important;
+  }
+}
+
+.hero-title-chunk {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 .hero h1 .em {

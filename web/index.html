@@ -7,7 +7,7 @@
   <!-- 内联图标：避免浏览器自动请求 /favicon.ico 拿到 404，
        在控制台留一条红色报错。用页面主色 --sun 底、--ink 字。 -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F4CF51'/%3E%3Ctext x='16' y='23' font-size='19' font-family='serif' text-anchor='middle' fill='%23222924'%3E%E7%A4%BC%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./styles.css?v=20261120_v10_pixel_particle_full">
+  <link rel="stylesheet" href="./styles.css?v=20261122_v14_hero_title_single_line">
 </head>
 <body>
   <!-- 像素粒子背景：极轻的 2~4px 方块缓慢上浮，铺在最底层。
@@ -80,7 +80,7 @@
           <div class="hero-grid-layout">
             <div class="hero-copy-col">
               <span class="hero-eyebrow">选礼辅助与提醒</span>
-              <h1>选对礼物，避开送礼雷区</h1>
+              <h1><span class="hero-title-chunk">选对礼物，</span><span class="hero-title-chunk">避开送礼雷区</span></h1>
               <p class="hero-lead">结合送礼对象、场合与预算范围，筛选合适候选并核对礼俗禁忌。</p>
             </div>
 
@@ -100,13 +100,16 @@
           </div>
 
           <div class="scene-head">
-            <strong>这次想送给谁？</strong>
-            <span>选一个接近的情境，后面可以随时修改。</span>
+            <strong>方式一 · 快捷场景模板</strong>
+            <span>选一个接近的情境，系统会自动填充条件并供你确认。</span>
           </div>
 
           <div class="scenes" id="sceneEntries">
             <button type="button" class="scene" data-scene="student" data-preset="student" data-occasion="birthday" data-occasion-label="生日" data-relation="classmate" data-relation-label="同学">
               <strong>同学 / 室友 · ¥50–150</strong><small>生日、毕业或日常实用小礼</small>
+            </button>
+            <button type="button" class="scene" data-scene="colleague" data-preset="colleague" data-occasion="thank_you" data-occasion-label="答谢" data-relation="colleague" data-relation-label="同事">
+              <strong>同事 · ¥80–200</strong><small>入职、转正、答谢或日常分寸礼</small>
             </button>
             <button type="button" class="scene" data-scene="bestie" data-preset="bestie" data-occasion="celebration" data-occasion-label="庆祝" data-relation="friend" data-relation-label="朋友">
               <strong>朋友 · ¥100–300</strong><small>生日、聚会或兴趣小礼</small>
@@ -114,13 +117,15 @@
             <button type="button" class="scene" data-scene="elder" data-preset="elder" data-occasion="holiday" data-occasion-label="节日" data-relation="family" data-relation-label="长辈/亲戚">
               <strong>长辈 / 亲戚 · ¥300–800</strong><small>逢年过节或拜访探望，注重得体与健康</small>
             </button>
-            <button type="button" class="scene" data-scene="colleague" data-preset="colleague" data-occasion="thank_you" data-occasion-label="答谢" data-relation="colleague" data-relation-label="同事">
-              <strong>同事 · ¥80–200</strong><small>入职、转正、答谢或日常分寸礼</small>
-            </button>
           </div>
 
-          <button type="button" class="scene-other" data-scroll="#wizardAnchor">
-            <span>自定义填写送礼条件</span>
+          <div class="scene-head scene-head-custom">
+            <strong>方式二 · 从头自定义条件</strong>
+            <span>不套用模板，按场合、对象、预算与限制一步步填写。</span>
+          </div>
+
+          <button type="button" class="scene-other" id="startCustomBtn" data-scroll="#wizardAnchor">
+            <span>进入四步自定义挑礼</span>
           </button>
 
           <div class="intro-line">
@@ -176,6 +181,17 @@
           </aside>
 
           <div class="wizard-main">
+            <div class="preset-confirm hidden" id="presetConfirmBar" role="region" aria-live="polite">
+              <div class="preset-confirm-head">
+                <strong>已为你自动填充以下预设条件</strong>
+                <button type="button" class="preset-confirm-close" id="presetConfirmClose" aria-label="收起提示">✕</button>
+              </div>
+              <p class="preset-confirm-summary" id="presetConfirmSummary"></p>
+              <div class="preset-confirm-actions">
+                <button type="button" class="button secondary" id="presetEditEarlyBtn">返回第 1 步修改前两项</button>
+                <button type="button" class="button primary" id="presetAckBtn">确认，继续设置预算</button>
+              </div>
+            </div>
             <div class="wizard-progress" aria-hidden="true">
               <span class="wizard-dot" data-dot="1"></span>
               <span class="wizard-dot" data-dot="2"></span>
@@ -206,8 +222,6 @@
                   <button type="button" class="choice selected" data-value="" data-label="不限">不限</button><button type="button" class="choice" data-value="male" data-label="偏男">偏男</button><button type="button" class="choice" data-value="female" data-label="偏女">偏女</button>
                 </div>
                 <p class="mode-help">可以不限，按实际关系和偏好筛选。</p>
-                <p class="wizard-question wizard-question-sub">需要避开的条件（可选）</p>
-                <div class="tag-grid wizard-field" id="preferenceChoices"><label class="tag-option"><input type="checkbox" value="non_alcoholic"><span>不含酒精</span></label><label class="tag-option"><input type="checkbox" value="halal"><span>清真</span></label><label class="tag-option"><input type="checkbox" value="vegetarian"><span>素食</span></label><label class="tag-option"><input type="checkbox" value="no_animal_products"><span>避免动物制品</span></label><label class="tag-option"><input type="checkbox" value="avoid_fragrance"><span>避免香味</span></label><label class="tag-option"><input type="checkbox" value="allergy_free"><span>有过敏原需避开</span></label></div>
               </div>
 
               <!-- 问 3：形式与预算 -->
@@ -225,12 +239,29 @@
                 <div class="toggle-grid"><label class="toggle-option"><input id="acceptFoodDiy" type="checkbox" checked><span>接受自制食品</span></label><label class="toggle-option"><input id="acceptFragranceDiy" type="checkbox" checked><span>接受香味类手作</span></label></div>
               </div>
 
-              <!-- 问 4：补充信息 -->
+              <!-- 问 4：补充信息与限制 -->
               <div class="wizard-step" data-step="4">
                 <p class="wizard-question">补充信息（可选）</p>
-                <textarea id="freeText" rows="4" placeholder="例如：朋友平时喜欢喝茶；这次想低调一点，不要太隆重"></textarea>
+                <textarea id="freeText" rows="4" placeholder="例如：朋友平时喜欢喝茶；对方讲究本地送礼习俗；这次想低调一点"></textarea>
                 <div class="examples"><span>参考描述：</span><button type="button" data-text="平时喜欢喝茶，最近开始健身">喝茶 + 健身</button><button type="button" data-text="想谢谢对方的帮助，不希望太隆重">表达感谢</button><button type="button" data-text="可以花一个晚上亲手准备">亲手准备</button></div>
-                <label class="field wizard-field"><span>其他避讳与限制（可选）</span><textarea id="avoidCustom" rows="2" placeholder="例如：不送甜食、带花粉的东西，或不宜太贵重"></textarea></label>
+                <p class="wizard-question wizard-question-sub">避讳与限制（可选）</p>
+                <div class="tag-grid wizard-field" id="preferenceChoices"><label class="tag-option"><input type="checkbox" value="non_alcoholic"><span>不含酒精</span></label><label class="tag-option"><input type="checkbox" value="halal"><span>清真</span></label><label class="tag-option"><input type="checkbox" value="vegetarian"><span>素食</span></label><label class="tag-option"><input type="checkbox" value="no_animal_products"><span>避免动物制品</span></label><label class="tag-option"><input type="checkbox" value="avoid_fragrance"><span>避免香味</span></label><label class="tag-option"><input id="allergyPreference" type="checkbox" value="allergy_free" aria-controls="allergenOptions"><span>有过敏原需避开</span></label><label class="tag-option"><input id="localCustomsToggle" type="checkbox"><span>参考当地传统习俗</span></label></div>
+                <fieldset class="allergen-options hidden" id="allergenOptions" disabled>
+                  <legend>需要避开的过敏原（可多选）</legend>
+                  <div class="tag-grid">
+                    <label class="tag-option"><input type="checkbox" value="花生"><span>花生</span></label>
+                    <label class="tag-option"><input type="checkbox" value="坚果"><span>坚果</span></label>
+                    <label class="tag-option"><input type="checkbox" value="牛奶"><span>牛奶</span></label>
+                    <label class="tag-option"><input type="checkbox" value="鸡蛋"><span>鸡蛋</span></label>
+                    <label class="tag-option"><input type="checkbox" value="小麦"><span>小麦</span></label>
+                    <label class="tag-option"><input type="checkbox" value="大豆"><span>大豆</span></label>
+                    <label class="tag-option"><input type="checkbox" value="鱼类"><span>鱼类</span></label>
+                    <label class="tag-option"><input type="checkbox" value="虾、蟹"><span>虾蟹</span></label>
+                    <label class="tag-option"><input type="checkbox" value="芝麻"><span>芝麻</span></label>
+                  </div>
+                  <label class="field wizard-field"><span>其他过敏原（选填）</span><input id="allergenCustom" type="text" placeholder="例如草莓、花粉，用顿号分隔"></label>
+                </fieldset>
+                <label class="field wizard-field"><span>其他避讳与限制（选填）</span><textarea id="avoidCustom" rows="2" placeholder="例如：不送甜食、带花粉的东西，或不宜太贵重"></textarea></label>
               </div>
 
               <div class="form-status hidden" id="formStatus" role="status" aria-live="polite"></div>
@@ -261,7 +292,7 @@
           </div>
         </div>
         <div class="ri-aside">
-          <button class="results-edit" data-go="basicView">修改条件</button>
+          <button class="results-edit" data-go="basicView">← 返回上一页</button>
           <small id="purchasedChoiceNote">已选类型：成品礼物</small>
         </div>
       </div>
@@ -306,6 +337,7 @@
       <div class="result-status hidden" id="purchasedStatus" role="status" aria-live="polite"></div>
       <div class="cards" id="purchasedCards"></div><nav class="pagination hidden" id="purchasedPagination" aria-label="购买礼物分页"></nav>
       <div class="page-notices hidden" id="pageNotices"></div>
+      <div class="results-bottom-back"><button type="button" class="button secondary" data-go="basicView">← 返回上一页（修改条件）</button></div>
     </section>
 
     <!-- ============ 结果：手作 ============ -->
@@ -321,7 +353,7 @@
           </div>
         </div>
         <div class="ri-aside">
-          <button class="results-edit" data-go="basicView">修改条件</button>
+          <button class="results-edit" data-go="basicView">← 返回上一页</button>
           <small id="diyChoiceNote">已选类型：手作方案</small>
         </div>
       </div>
@@ -335,6 +367,7 @@
       <div class="result-status hidden" id="diyStatus" role="status" aria-live="polite"></div>
       <div class="cards" id="diyCards"></div><nav class="pagination hidden" id="diyPagination" aria-label="自制礼物分页"></nav>
       <div class="page-notices hidden" id="diyPageNotices"></div>
+      <div class="results-bottom-back"><button type="button" class="button secondary" data-go="basicView">← 返回上一页（修改条件）</button></div>
     </section>
 
     <!-- ============ 礼物顾问 ============ -->
@@ -377,10 +410,11 @@
   <aside class="selection-dock hidden" id="selectionDock" aria-label="已选礼物操作条">
     <div class="dock-container">
       <div class="dock-info">
-        <span class="dock-tag">已选礼物</span>
+        <span class="dock-tag">已选定 · 可结束挑礼</span>
         <div class="dock-meta">
           <strong class="dock-title" id="dockTitle">尚未选择礼物</strong>
           <span class="dock-price" id="dockPrice"></span>
+          <small class="dock-next-hint">选好后可直接去购买，或点击右侧复制清单 / 写贺卡完成本次挑选。</small>
         </div>
       </div>
       <div class="dock-actions">
@@ -448,6 +482,6 @@
   <!-- 全局轻提示 -->
   <div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=20261120_v13_preserve_nav_state"></script>
+  <script src="./app.js?v=20261122_v19_card_message_priority"></script>
 </body>
 </html>

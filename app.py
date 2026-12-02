@@ -4,13 +4,16 @@ import logging
 import math
 import os
 import re
+import sqlite3
 import threading
 import time
 import urllib.error
 import urllib.request
+from contextlib import closing
+from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 from urllib.parse import parse_qs, urlparse
 import uuid
-from datetime import datetime
 from http.server import BaseHTTPRequestHandler, HTTPServer
 try:
     # Python 3.7+ 自带这个组合好的类。
@@ -415,38 +418,47 @@ def _select_diverse_rows(ranked_rows, target):
     return selected
 
 
-def _text_terms(value):
-    """把自由文本切成能跟商品标题对上的词。
+_PROTECTED_COMPOUNDS = {
+    "羽毛球": ("羽毛", "毛球"),
+    "羽毛球拍": ("羽毛", "毛球", "球拍"),
+    "乒乓球": ("乒乓", "乓球"),
+    "橄榄球": ("橄榄", "榄球"),
+    "高尔夫球": ("高尔", "尔夫"),
+    "笔记本电脑": ("笔记", "记本", "本电", "笔记本"),
+    "机械键盘": ("机械", "械键"),
+    "热水袋": ("热水", "水袋"),
+    "充电宝": ("充电", "电宝"),
+    "平板电脑": ("平板", "板电"),
+    "太阳镜": ("太阳", "阳镜"),
+}
 
-    2026-11-17：原来用 [\\u3400-\\u9fff]{2,} 直接抓连续汉字串，中文没有空格，
-    整句就成了一个 token——「他喜欢打游戏，常喝咖啡，最近想换一把机械键盘」
-    切出来是 5 个整句，没有一个能出现在商品标题里。实测后果：用户明说想换
-    机械键盘，500–1000 元档唯一那把 CHERRY MX2.0S（999 元）在候选池打分里
-    得 0 分，被多样性选择器挤出 36 名之外，一件键盘都没进 Dify。
-    free_text 等于完全没生效。
 
-    改法：整句之外，再切出 2–4 字的连续汉字片段当候选词。中文短语的边界
-    没法靠正则找，但「机械键盘」「咖啡」「键盘」「游戏」这些都短，覆盖
-    2–4 字就够命中标题。保留整句 token 不影响原有行为（它本来就匹配不上）。
-
-    2026-11-17 第二次修：切词解决了「键盘」，但没解决「同一件事两种叫法」。
-    用户说「喜欢打游戏」，商品写「八爪鱼6Pro精英手柄礼盒」——标题里既没有
-    「游戏」也没有「打」，打分 0，一件该是首选的礼物排到第 72 名，出不了池。
-    目录里「游戏」34 行、「手柄」只有 3 行，说明这两个词在商品侧是分开的，
-    光靠切用户的句子永远对不上。所以补一张口语→商品用词的映射表。
-    """
+def _text_terms(value, strip_negations=True):
+    """把自由文本切成能跟商品标题对上的词。"""
     text = str(value or "")
+    if strip_negations:
+        # 先剥离否定短语，避免把「不要摆件」「不喜欢甜食」「不需要实用性」反向当成正向需求
+        text = re.sub(
+            r"(?:不要|不想|不想要|不喜欢|别送|别买|避免|避开|讨厌|不需要|不注重|不用太|别太|不要太|非)[^，。；,;、\n]{1,10}",
+            " ",
+            text,
+        )
+    blocked_subtokens = set()
     tokens = []
+    for compound, subs in _PROTECTED_COMPOUNDS.items():
+        if compound in text:
+            tokens.append(compound)
+            blocked_subtokens.update(subs)
     for run in re.findall(r"[\u3400-\u9fff]+", text):
-        # 整段（原行为，几乎匹配不到，但保留以免破坏既有打分）
         if len(run) >= 2:
             tokens.append(run)
-        # 2–4 字滑动窗口：这是真正能命中标题的部分
         for size in (2, 3, 4):
             if len(run) < size:
                 continue
             for start in range(len(run) - size + 1):
-                tokens.append(run[start:start + size])
+                sub = run[start:start + size]
+                if sub not in blocked_subtokens:
+                    tokens.append(sub)
     tokens.extend(re.findall(r"[a-zA-Z0-9]+", text))
 
     # 口语 → 商品用词。左列是用户会说的，右列是商品标题里实际写的。
@@ -486,11 +498,45 @@ _SPOKEN_TO_CATALOG = {
     "健身": ("健身", "筋膜枪", "哑铃", "运动"),
     "做饭": ("锅", "厨具", "空气炸锅", "料理"),
     "音乐": ("耳机", "音箱", "音响"),
-    "拍照": ("相机", "拍立得", "摄影"),
-    "护肤": ("水乳", "面霜", "精华", "面膜"),
-    "化妆": ("口红", "粉底", "彩妆", "眼影"),
+    "拍照": ("相机", "数码相机", "ccd", "拍立得", "摄影"),
+    "摄影": ("相机", "数码相机", "ccd", "拍立得", "三脚架", "镜头"),
+    "羽毛球": ("羽毛球", "球拍", "护腕", "运动水杯"),
+    "化妆品": ("口红", "唇釉", "彩妆", "粉底", "眼影", "气垫"),
+    "护肤品": ("水乳", "面霜", "精华", "面膜", "护手霜", "洁面"),
+    "美妆": ("口红", "彩妆", "护肤", "水乳", "面霜"),
+    "护肤": ("水乳", "面霜", "精华", "面膜", "护手霜"),
+    "化妆": ("口红", "粉底", "彩妆", "眼影", "唇釉"),
+    "设计感": ("摆件", "香薰", "花瓶", "创意", "手办", "小夜灯"),
+    "美感": ("摆件", "香薰", "花瓶", "创意", "小夜灯"),
+    "高颜值": ("摆件", "香薰", "礼盒", "小夜灯", "杯"),
+    "美丽废物": ("摆件", "小夜灯", "水晶球", "香薰", "花瓶", "手办"),
+    "日式": ("和风", "陶瓷", "茶具", "木质", "招财猫", "风铃"),
+    "日本风": ("和风", "陶瓷", "茶具", "木质", "招财猫", "风铃"),
     "睡觉": ("枕", "床品", "睡衣", "助眠"),
 }
+
+_BEAUTY_REQUEST_TERMS = ("化妆", "护肤", "彩妆", "美妆", "口红", "面霜", "精华", "香水", "唇釉", "眼影")
+_CAR_FRAGRANCE_TERMS = ("车载", "汽车", "车用", "出风口")
+_AESTHETIC_REQUEST_TERMS = ("不需要实用", "不注重实用", "不用太实用", "别太实用", "美感", "设计感", "美丽废物")
+_BULKY_APPLIANCE_TERMS = ("电饭锅", "棉被", "被子", "四件套", "床垫", "洗衣", "拖把", "吸尘", "微波炉", "电磁炉", "高压锅")
+_YOUNG_RECIPIENT_HINTS = ("partner", "classmate", "女朋友", "女友", "男朋友", "男友", "老婆", "老公", "闺蜜", "同学", "室友", "对象")
+_ELDER_PRODUCT_TERMS = ("中年", "妈妈装", "中老年", "爸爸装", "老年", "老人")
+
+
+def _beauty_car_penalty(request_text, title_text, payload=None):
+    req_l = str(request_text or "").lower()
+    score = 0
+    if any(t in req_l for t in _BEAUTY_REQUEST_TERMS) and not any(t in req_l for t in _CAR_FRAGRANCE_TERMS):
+        if any(t in title_text for t in _CAR_FRAGRANCE_TERMS):
+            score -= 8
+    if any(t in req_l for t in _AESTHETIC_REQUEST_TERMS):
+        if any(t in title_text for t in _BULKY_APPLIANCE_TERMS):
+            score -= 10
+    rel = str((payload or {}).get("recipient_relation") or "").lower()
+    if rel in ("partner", "classmate") or any(t in req_l for t in _YOUNG_RECIPIENT_HINTS):
+        if any(t in title_text for t in _ELDER_PRODUCT_TERMS):
+            score -= 10
+    return score
 
 
 PACKAGING_ONLY_TERMS = (
@@ -1305,31 +1351,41 @@ def _gender_mismatch(row, payload):
     return None
 
 
+def _selected_allergens(payload):
+    values = payload.get("allergens_to_avoid")
+    if not isinstance(values, list):
+        return []
+    return list(dict.fromkeys(value.strip() for value in values if isinstance(value, str) and value.strip()))
+
+
 def _avoid_terms(payload):
-    """把 avoid_custom 拆成能匹配商品标题的词。
-
-    2026-11-17：这个字段以前只被拼进顾问提问（`_build_advisor_question`），
-    从未参与商品过滤。实测：用户写「不要香水 茶叶 白酒」，候选池前后
-    **完全一致**，9 件被明确排除的商品照旧在池子里，进了 Dify 还排到前排。
-    用户已经说出口的排除意愿，必须在候选池这一层就生效。
-
-    拆词复用 _text_terms（含 2–4 字滑动窗口），这样「不要香水」里的「香水」
-    能被抓出来。同时去掉否定词本身，免得「不要」去匹配标题。
-    """
+    """把 avoid_custom 与 allergens_to_avoid 拆成能匹配商品标题与成分的词。"""
     payload = payload if isinstance(payload, dict) else {}
     raw = str(payload.get("avoid_custom") or "").strip()
-    if not raw:
-        return []
     drop = {"不要", "不用", "别送", "不送", "避免", "讨厌", "不喜欢", "不能",
             "希望", "可以", "一个", "东西", "礼物", "礼品"}
-    return [t for t in _text_terms(raw) if t not in drop and len(t) >= 2]
+    terms = [t for t in _text_terms(raw, strip_negations=False) if t not in drop and len(t) >= 2]
+    aliases = {
+        "牛奶": ("乳制品", "奶粉", "乳清", "黄油", "奶油", "奶酪", "芝士", "酸奶", "炼乳"),
+        "坚果": ("核桃", "腰果", "杏仁", "榛子", "开心果", "巴旦木", "夏威夷果"),
+        "大豆": ("黄豆", "soy"),
+        "鸡蛋": ("蛋清", "蛋黄", "蛋白粉"),
+        "小麦": ("小麦粉", "面粉", "wheat"),
+        "鱼类": ("鱼肉", "鱼粉", "鲜鱼"),
+    }
+    for allergen in _selected_allergens(payload):
+        terms.extend((allergen.casefold(), *aliases.get(allergen, ())))
+    return list(dict.fromkeys(terms))
 
 
 def _avoided_by_user(row, avoid_terms):
     """商品命中用户明确排除的词时返回该词。"""
     if not avoid_terms:
         return None
-    text = _row_text(row).lower()
+    text = " ".join([_row_text(row)] + [
+        str(row.get(field) or "")
+        for field in ("name", "ingredient_list", "allergen_statement", "allergens", "materials")
+    ]).casefold()
     for term in avoid_terms:
         if term in text:
             return term
@@ -1463,6 +1519,7 @@ def get_dify_candidates(payload, limit=DIFY_CANDIDATE_LIMIT):
                 for key in ("title", "category", "collection_query")
             ).lower()
             score = sum(2 for term in terms if term in title_text)
+            score += _beauty_car_penalty(request_text, title_text, payload)
             if payload.get("occasion_label") and str(payload["occasion_label"]).lower() in title_text:
                 score += 3
             # 关系匹配（与 get_preview_candidates 同款）：命中关系加 5 分，
@@ -1521,7 +1578,10 @@ def get_dify_candidates(payload, limit=DIFY_CANDIDATE_LIMIT):
         # Highest score first, then observed prices, then closest to the middle
         # of the requested range, then cheapest as a stable tiebreak.
         ranked.sort(key=lambda item: (-item[0], item[1:-1]))
-        selected_rows = _select_diverse_rows(ranked, purchased_limit)
+        candidates.extend(_matching_experiences(
+            payload, purchased_limit, include_directory=False, include_history=False
+        ))
+        selected_rows = _select_diverse_rows(ranked, purchased_limit - len(candidates))
         for row in selected_rows:
             family_key = _product_family_key(row)
             family_seen[family_key] = row
@@ -1557,6 +1617,307 @@ def get_dify_candidates(payload, limit=DIFY_CANDIDATE_LIMIT):
         candidates.extend(diy_kept[:limit])
 
     return candidates[:limit]
+
+
+EXPERIENCE_TYPES = {
+    "演唱会": ("演唱会",),
+    "音乐会": ("音乐会",),
+    "livehouse": ("livehouse",),
+    "音乐节": ("音乐节",),
+    "话剧音乐剧": ("话剧", "音乐剧"),
+    "喜剧脱口秀": ("脱口秀", "喜剧演出"),
+    "舞蹈芭蕾": ("芭蕾", "舞蹈演出"),
+    "展览": ("展览",),
+    "电影": ("电影", "观影"),
+}
+LIVE_MUSIC_TYPES = {"演唱会", "音乐会", "livehouse", "音乐节"}
+LIVE_MUSIC_TERMS = ("现场音乐演出", "现场音乐", "音乐演出")
+TITLE_EVENT_KEYWORDS = ("音乐节", "演唱会")
+EXPERIENCE_TIMEZONE = timezone(timedelta(hours=8))
+_EXPERIENCE_STOPWORDS = {"礼物", "朋友", "生日", "纪念", "推荐", "适合", "喜欢", "想要", "想看", "参加", "门票", "一张", "两张"}
+
+
+def _strip_city_suffix(text):
+    s = str(text or "").strip()
+    return s[:-1] if s.endswith("市") else s
+
+
+def _parse_iso_datetime(text):
+    """Parse ISO-8601 date/datetime strings with Python 3.6 compatibility."""
+    raw = str(text or "").strip()
+    if not raw:
+        raise ValueError("empty datetime")
+    if hasattr(datetime, "fromisoformat"):
+        return datetime.fromisoformat(raw)
+    normalized = raw[:-1] + "+00:00" if raw.endswith("Z") else raw
+    tz_info = None
+    tz_match = re.search(r"([+-])(\d{2}):(\d{2})$", normalized)
+    if tz_match:
+        sign = 1 if tz_match.group(1) == "+" else -1
+        tz_info = timezone(timedelta(hours=int(tz_match.group(2)), minutes=int(tz_match.group(3))) * sign)
+        normalized = normalized[:tz_match.start()]
+    normalized = normalized.replace("T", " ")
+    for fmt in ("%Y-%m-%d %H:%M:%S.%f", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            dt = datetime.strptime(normalized, fmt)
+            return dt.replace(tzinfo=tz_info) if tz_info else dt
+        except ValueError:
+            continue
+    raise ValueError(f"Invalid isoformat string: {raw!r}")
+
+
+def _read_damai_experience_rows(path):
+    try:
+        with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as connection:
+            rows = connection.execute(
+                "SELECT kind, payload FROM records WHERE kind IN ('product', 'session') ORDER BY key"
+            ).fetchall()
+        return [(kind, json.loads(payload)) for kind, payload in rows]
+    except (OSError, sqlite3.Error, ValueError):
+        return []
+
+
+@lru_cache(maxsize=1)
+def _load_experiences():
+    workspace = ROOT.joinpath("..", "..", "..").resolve()
+    packaged_data = ROOT / "experience_data"
+    path = packaged_data / "filtered_data.json"
+    if not path.is_file():
+        path = workspace / "outputs" / "cleaned_review" / "filtered_data.json"
+    try:
+        with path.open(encoding="utf-8-sig") as source:
+            sheets = {sheet["name"]: sheet["rows"] for sheet in json.load(source)["sheets"]}
+        products = {row["item_id"]: row for row in sheets["商品表"]}
+        sessions = list(sheets["活动场次表"])
+    except (OSError, ValueError, TypeError, KeyError):
+        products, sessions = {}, []
+    damai_path = packaged_data / "damai_history.sqlite3"
+    if not damai_path.is_file():
+        damai_path = workspace / "damai_history.sqlite3"
+    for kind, row in _read_damai_experience_rows(damai_path):
+        if kind == "product":
+            products[row["item_id"]] = row
+        else:
+            sessions.append(row)
+
+    events = {}
+    for session in sessions:
+        item_id = session.get("item_id", "")
+        url = session.get("event_source_url") or ""
+        parsed_url = urlparse(url)
+        if parsed_url.scheme != "https":
+            continue
+        platform = {
+            "www.showstart.com": "秀动",
+            "showstart.com": "秀动",
+            "detail.damai.cn": "大麦",
+            "www.maoyan.com": "猫眼",
+        }.get(parsed_url.hostname)
+        product = products.get(item_id)
+        if not platform or not product or not product.get("title"):
+            continue
+        event_type = session.get("event_type")
+        if event_type == "话剧歌剧":
+            event_type = "话剧音乐剧"
+        if platform == "大麦":
+            title = product["title"]
+            if re.search("舞台剧|儿童剧|魔法剧|话剧|音乐剧|歌剧", title):
+                event_type = "话剧音乐剧"
+            elif re.search("舞剧|芭蕾", title):
+                event_type = "舞蹈芭蕾"
+            elif "音乐会" in title:
+                event_type = "音乐会"
+        if event_type not in EXPERIENCE_TYPES and not any(
+            keyword in product["title"] for keyword in TITLE_EVENT_KEYWORDS
+        ):
+            continue
+        status = session.get("event_status")
+        if status in {"cancelled", "canceled"}:
+            continue
+        ticket_status = session.get("ticket_status")
+
+        metadata_only = platform == "猫眼" and session.get("record_kind") == "film_metadata"
+        city = _strip_city_suffix(session.get("service_city"))
+        raw_start = session.get("event_start_datetime") or ""
+        if metadata_only:
+            if event_type != "电影" or not parsed_url.path.startswith("/films/"):
+                continue
+            starts_at = None
+            city, date_time, price = "", "", None
+            price_note = "电影目录参考，未核实当地场次及票价，请到猫眼选城查询"
+            date_range = False
+        else:
+            if not city or city == "unknown":
+                continue
+            try:
+                starts_at = _parse_iso_datetime(raw_start)
+                price = float(product["price"])
+            except (ValueError, TypeError, KeyError):
+                continue
+            if product.get("currency") != "CNY" or not math.isfinite(price) or price <= 0:
+                continue
+            starts_at = starts_at.replace(tzinfo=starts_at.tzinfo or EXPERIENCE_TIMEZONE)
+            end = str(session.get("event_end_datetime") or "")
+            date_range = platform == "大麦" and bool(end and end[:10] != raw_start[:10])
+            date_time = starts_at.strftime("%Y-%m-%d %H:%M") if len(raw_start) > 10 else raw_start
+            if platform == "大麦":
+                date_time = session.get("event_date_text") or date_time
+                price_note = f"采集时展示起价 {price:g} 元，具体场次、实际票价及余票以大麦为准"
+            else:
+                price_note = f"采集时展示价 {price:g} 元，实际票价及余票以平台为准"
+
+        key = (platform, item_id, city, starts_at)
+        if key in events:
+            continue
+        product_id = f"{platform}:{item_id}:{city}:{starts_at.isoformat()}" if starts_at else item_id
+        events[key] = {
+            "product_id": product_id,
+            "name": product["title"],
+            "title": product["title"],
+            "category": event_type,
+            "price": price,
+            "currency": "CNY",
+            "gift_type": "purchased",
+            "status": "unknown" if status == "unknown" else "active",
+            "source": platform,
+            "source_url": url,
+            "experience": {
+                "platform": platform,
+                "city": city,
+                "venue": session.get("venue") or "",
+                "starts_at": starts_at.isoformat() if starts_at else "",
+                "ends_at": str(session.get("event_end_datetime") or ""),
+                "event_status": status,
+                "date_time": date_time,
+                "date_range": date_range,
+                "date_only": bool(raw_start and len(raw_start) == 10),
+                "directory_only": metadata_only,
+                "ticket_status": ticket_status,
+                "observed_date": str(product.get("observed_at") or "")[:10],
+                "price_note": price_note,
+            },
+        }
+    return tuple(sorted(events.values(), key=lambda event: (
+        event["experience"]["starts_at"] or "9999",
+        event["product_id"],
+    )))
+
+
+def _matching_experiences(payload, limit, *, include_directory=True, include_history=True):
+    if limit <= 0 or payload.get("gift_mode") == "diy":
+        return []
+    notes = str(payload.get("free_text") or "").strip().casefold()
+    notes = re.sub(r"(?:不要|不想|不看|不考虑|不推荐|排除|避开)[^，。；,;\n]*", "", notes).strip()
+    region = str(payload.get("recipient_region") or "").strip()
+    if not notes:
+        return []
+    try:
+        budget_min = float(payload.get("budget_min") or 0)
+        raw_max = payload.get("budget_max")
+        budget_max = float(raw_max) if raw_max not in (None, "") else math.inf
+    except (TypeError, ValueError, KeyError):
+        return []
+    if not math.isfinite(budget_min) or math.isnan(budget_max) or budget_max < budget_min:
+        return []
+    platforms = {
+        platform for platform, aliases in {
+            "秀动": ("秀动", "showstart"),
+            "大麦": ("大麦", "damai"),
+            "猫眼": ("猫眼", "maoyan"),
+        }.items()
+        if any(re.search(re.escape(alias) + r"(?!茶|石)", notes) for alias in aliases)
+    }
+    event_types = {
+        kind for kind, terms in EXPERIENCE_TYPES.items() if any(term in notes for term in terms)
+    }
+    title_keywords = set(TITLE_EVENT_KEYWORDS).intersection(event_types)
+    if not event_types and any(term in notes for term in LIVE_MUSIC_TERMS):
+        event_types = LIVE_MUSIC_TYPES
+    date_pattern = r"(?<!\d)(?:(\d{4})\s*[年/.-]\s*)?(\d{1,2})\s*[月/.-]\s*(\d{1,2})\s*日?(?!\d)"
+    dates = re.findall(date_pattern, notes)
+    query = re.sub(date_pattern, " ", notes)
+    if region:
+        query = query.replace(_strip_city_suffix(region), " ")
+    query = re.sub(
+        r"秀动|showstart|大麦|damai|猫眼|maoyan|想要|想看|想听|想找|想参加|帮我找|推荐|搜索|查找|参加|门票|票$",
+        " ",
+        query,
+    )
+    query_terms = {
+        token for token in re.findall(r"[\u4e00-\u9fff]{2,}|[a-z][a-z0-9]{2,}", query)
+        if token not in LIVE_MUSIC_TERMS
+        and token not in _EXPERIENCE_STOPWORDS
+        and not any(token == term for terms in EXPERIENCE_TYPES.values() for term in terms)
+    }
+    if not platforms and not event_types and not query_terms:
+        return []
+    avoid_terms = _avoid_terms(payload)
+    now = datetime.now(EXPERIENCE_TIMEZONE)
+    matches = []
+    directory = []
+    for event in _load_experiences():
+        experience = event["experience"]
+        title = event["title"].casefold()
+        if event_types and not (
+            event["category"] in (event_types - title_keywords)
+            or any(keyword in title for keyword in title_keywords)
+        ):
+            continue
+        if platforms and experience["platform"] not in platforms:
+            continue
+        if _avoided_by_user(event, avoid_terms):
+            continue
+        venue = experience["venue"].casefold()
+        score = sum(2 * len(term) for term in query_terms if term in title)
+        score += sum(len(term) for term in query_terms if term in venue)
+        if not event_types and not score and (query_terms or not platforms):
+            continue
+        if experience["directory_only"]:
+            if include_directory and not dates:
+                directory.append((score, event))
+            continue
+        if not budget_min <= event["price"] <= budget_max:
+            continue
+        city = re.escape(experience["city"])
+        if region and not re.fullmatch(r"(?:[\u4e00-\u9fff]{2,6}省?\s*)?" + city + r"市?", region):
+            continue
+        starts_at = _parse_iso_datetime(experience["starts_at"])
+        end_text = experience["ends_at"]
+        try:
+            ends_at = _parse_iso_datetime(end_text) if end_text else starts_at
+        except ValueError:
+            ends_at = starts_at
+        ends_at = ends_at.replace(tzinfo=ends_at.tzinfo or EXPERIENCE_TIMEZONE)
+        past = ends_at.date() < now.date() if len(end_text) == 10 or (
+            not end_text and experience["date_only"]
+        ) else ends_at < now
+        historical = past or experience["event_status"] in {"ended", "finished", "expired"}
+        if historical and not include_history:
+            continue
+        if not historical and (
+            experience["event_status"] not in {"unknown", "upcoming_or_ongoing", "active"}
+            or experience["ticket_status"] not in {"unknown", "available", "on_sale"}
+        ):
+            continue
+        if dates and (
+            experience["date_range"] or not any(
+                (int(year or starts_at.year), int(month), int(day))
+                == (starts_at.year, starts_at.month, starts_at.day)
+                for year, month, day in dates
+            )
+        ):
+            continue
+        if historical:
+            experience = {**experience, "historical": True}
+            experience["price_note"] = (
+                f"采集时展示{'起' if event['source'] == '大麦' else ''}价 {event['price']:g} 元"
+            )
+            event = {**event, "experience": experience}
+        matches.append((score, event))
+    matches.sort(key=lambda match: (bool(match[1]["experience"].get("historical")), -match[0]))
+    directory.sort(key=lambda match: -match[0])
+    selected = [event for _, event in matches[:limit]]
+    return selected + [event for _, event in directory[:min(4, limit - len(selected))]]
 
 
 def get_preview_candidates(payload, limit=PREVIEW_CANDIDATE_LIMIT):
@@ -1619,6 +1980,7 @@ def get_preview_candidates(payload, limit=PREVIEW_CANDIDATE_LIMIT):
             for key in ("title", "category", "collection_query")
         ).lower()
         score = sum(2 for term in terms if term in text)
+        score += _beauty_car_penalty(request_text, text, payload)
         if payload.get("occasion_label") and str(payload["occasion_label"]).lower() in text:
             score += 3
         # 关系匹配：目录里 3034 条带 relation_tags（如「导师/朋友/同事」），
@@ -1657,8 +2019,8 @@ def get_preview_candidates(payload, limit=PREVIEW_CANDIDATE_LIMIT):
         diy_pool = _diy_within_budget(payload, budget_min, budget_max)
         diy_target = min(max(0, limit - max(1, int(round(limit * 0.7)))), len(diy_pool))
         purchased_target = max(1, limit - diy_target)
-    selected_rows = _select_diverse_rows(ranked, purchased_target)
-    candidates = []
+    candidates = _matching_experiences(payload, min(limit, purchased_target))
+    selected_rows = _select_diverse_rows(ranked, purchased_target - len(candidates))
     for row in selected_rows:
         family_key = _product_family_key(row)
         candidate = _real_product_candidate(row)
@@ -1706,6 +2068,7 @@ def _compact_dify_candidate(product):
         "risk_notes",
         "safety_notes",
         "allergens",
+        "experience",
     )
     compact = {field: product.get(field) for field in required_fields}
     # Catalog DIY entries use id/name; Dify rules and ranker require
@@ -2009,14 +2372,26 @@ def maybe_call_dify(payload):
             if not retryable or attempt >= DIFY_MAX_RETRIES:
                 return None
         except urllib.error.URLError as error:
+            reason = getattr(error, "reason", error)
+            # TCP 握手超时或连接被断开时（如跨国网络偶发抖动 WinError 10060），在未超限时安全重试一次
+            is_conn_jitter = (
+                "10060" in str(reason)
+                or "timed out" in str(reason).lower()
+                or "timeout" in str(reason).lower()
+                or "connection reset" in str(reason).lower()
+            )
+            retryable = is_conn_jitter and (attempt < DIFY_MAX_RETRIES)
             DIFY_LAST_ERROR = {
                 "code": "network_error",
-                "retryable": False,
+                "retryable": retryable,
                 "attempt": attempt + 1,
-                "message": str(getattr(error, "reason", error)),
+                "message": str(reason),
                 "at": datetime.now().isoformat(timespec="seconds"),
             }
-            return None
+            if not retryable:
+                return None
+            time.sleep(min(2 ** attempt, 3))
+            continue
         except TimeoutError:
             DIFY_LAST_ERROR = {
                 "code": "timeout",
@@ -3247,8 +3622,10 @@ def _build_fast_preview_inner(payload):
             why_parts.append("没有命中已知的送礼忌讳")
         reason = "；".join(why_parts) + "。"
         watch_out = product.get("risk_notes") or product.get("safety_notes") or ""
+        experience = product.get("experience")
         cards.append(
             {
+                **({"experience": experience} if experience else {}),
                 "product_id": str(
                     product.get("product_id")
                     or product.get("id")
@@ -3577,6 +3954,8 @@ def _scene_taboo_summary(payload, llm_answer=None, llm_used=False):
         note = str(row.get("reason") or "").strip()
         if not keyword or not note or keyword in seen_keywords:
             continue
+        if "羽毛球" in question_lower and "羽毛" in keyword and "羽绒" not in question_lower:
+            continue
         seen_keywords.add(keyword)
         items.append({"keyword": keyword, "note": note, "source": "知识库"})
         if len(items) >= 6:
@@ -3587,7 +3966,11 @@ def _scene_taboo_summary(payload, llm_answer=None, llm_used=False):
     # 「节庆日期可能不同」重复挂上去。改成走 regional_variation 的场合
     # 语义，并且每轮只出一条合并后的说明。
     region = str(payload.get("recipient_region") or "").strip()
-    if region:
+    custom_hint_text = f"{payload.get('free_text') or ''} {payload.get('avoid_custom') or ''}"
+    wants_local_customs = bool(payload.get("local_customs")) or bool(
+        re.search(r"习俗|风俗|讲究|传统|老家|本地|客家|潮汕|广府|方言", custom_hint_text)
+    )
+    if region and wants_local_customs:
         regional_notes = [n for n in _regional_notes({"recipient_region": region})
                           if n.get("topic") != "no_specific_match"]
         if regional_notes:
@@ -3605,6 +3988,7 @@ def _scene_taboo_summary(payload, llm_answer=None, llm_used=False):
                 for scope in scopes:
                     if text.startswith(scope):
                         text = text[len(scope):].lstrip("：: ")
+                text = text.rstrip("。；;，,、 ")
                 if text:
                     cleaned.append(text)
             key = f"{region}地方习俗"
@@ -3612,7 +3996,7 @@ def _scene_taboo_summary(payload, llm_answer=None, llm_used=False):
                 seen_keywords.add(key)
                 items.append({
                     "keyword": key,
-                    "note": f"{'；'.join(cleaned)}（该条来源只覆盖{'、'.join(scopes)}，不代表全国）",
+                    "note": f"{'；'.join(cleaned)}。（该条来源只覆盖{'、'.join(scopes)}，不代表全国）",
                     "source": "知识库地区条目",
                 })
 
@@ -3671,10 +4055,14 @@ def _scene_taboo_question(payload, candidates=None):
     relation = payload.get("relation_custom") or payload.get("relation_label") or ""
     region = payload.get("recipient_region") or ""
     avoid = payload.get("avoid_custom") or ""
+    custom_hint_text = f"{payload.get('free_text') or ''} {avoid}"
+    wants_local_customs = bool(payload.get("local_customs")) or bool(
+        re.search(r"习俗|风俗|讲究|传统|老家|本地|客家|潮汕|广府|方言", custom_hint_text)
+    )
     parts = [f"给{relation}送{occasion}礼物".replace("送送礼", "送礼")]
-    if region:
-        parts.append(f"对方在{region}")
-    question = "，".join(parts) + "，有什么忌讳、寓意和注意事项需要留意？"
+    if region and wants_local_customs:
+        parts.append(f"对方有{region}当地送礼习惯")
+    question = "，".join(parts) + "，有什么忌讳、寓意和注意事项需要留意？请分点作答，每点之间空一行，语言简洁明了。"
     if avoid:
         question += f"（我已经确定不要：{avoid}）"
     # 候选摘要：最多列 3 件，让顾问的回答基于同一组候选。
@@ -3722,6 +4110,7 @@ def _final_hard_filter(candidates, payload, intent=None):
     except Exception:
         pass
     pool_rows.extend(_load_real_catalog())
+    pool_rows.extend(_matching_experiences(payload, PREVIEW_CANDIDATE_LIMIT))
     try:
         pool_rows.extend(_load_kb_product_cards())
     except Exception:
@@ -3941,6 +4330,7 @@ def merge_dify_with_preview(dify_result, payload, advisor=None):
         merged = dict(card)
         for field in (
             "title",
+            "experience",
             "gift_type",
             "gift_type_label",
             "category",

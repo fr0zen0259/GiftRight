@@ -731,7 +731,8 @@ class GiftRightEngineTests(unittest.TestCase):
         self.assertTrue(refusal["refusal"])
         unrelated = answer_gift_chat("帮我写一段与礼物无关的诗")
         self.assertTrue(unrelated["refusal"])
-        answer = answer_gift_chat("手工黄油曲奇需要什么材料？")
+        with patch("app.maybe_call_dify_chat", return_value=None):
+            answer = answer_gift_chat("手工黄油曲奇需要什么材料？")
         self.assertFalse(answer["refusal"])
         self.assertTrue(answer["related_gifts"])
 
