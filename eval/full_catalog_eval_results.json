@@ -1,0 +1,208 @@
+{
+  "catalog_version": 4,
+  "catalog_rows": 8218,
+  "eligible_rows": 8217,
+  "scenario_count": 24,
+  "total_candidates_audited": 566,
+  "latency_p50_ms": 14.2,
+  "latency_p95_ms": 60.1,
+  "budget_violation_count": 0,
+  "budget_violation_rate": 0.0,
+  "avoid_violation_count": 0,
+  "avoid_violation_rate": 0.0,
+  "avg_top8_distinct_categories": 6.25,
+  "scenarios": [
+    {
+      "id": "S01_badminton_grad",
+      "latency_ms": 60.1,
+      "returned": 11,
+      "top8_distinct_categories": 4,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S02_pourover_bday",
+      "latency_ms": 21.4,
+      "returned": 30,
+      "top8_distinct_categories": 5,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S03_photo_bday",
+      "latency_ms": 30.0,
+      "returned": 30,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S04_teacher_thanks",
+      "latency_ms": 31.4,
+      "returned": 30,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S05_elder_housewarming",
+      "latency_ms": 11.0,
+      "returned": 20,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S06_halal_colleague",
+      "latency_ms": 25.1,
+      "returned": 30,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S07_no_fragrance_visit",
+      "latency_ms": 12.2,
+      "returned": 26,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S08_low_budget_student",
+      "latency_ms": 26.0,
+      "returned": 30,
+      "top8_distinct_categories": 7,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S09_no_thermos_office",
+      "latency_ms": 15.0,
+      "returned": 30,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S10_vegetarian_friend",
+      "latency_ms": 17.5,
+      "returned": 30,
+      "top8_distinct_categories": 7,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S11_no_animal_vegan",
+      "latency_ms": 11.1,
+      "returned": 20,
+      "top8_distinct_categories": 7,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S12_allergy_nut_free",
+      "latency_ms": 150.9,
+      "returned": 30,
+      "top8_distinct_categories": 8,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S13_painting_lover",
+      "latency_ms": 10.1,
+      "returned": 21,
+      "top8_distinct_categories": 7,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S14_reading_commute",
+      "latency_ms": 13.5,
+      "returned": 30,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S15_fitness_runner",
+      "latency_ms": 17.6,
+      "returned": 30,
+      "top8_distinct_categories": 7,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S16_couple_anniversary",
+      "latency_ms": 32.0,
+      "returned": 30,
+      "top8_distinct_categories": 7,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S17_wedding_friend",
+      "latency_ms": 8.5,
+      "returned": 14,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S18_diy_graduation",
+      "latency_ms": 8.5,
+      "returned": 12,
+      "top8_distinct_categories": 8,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S19_diy_teacher",
+      "latency_ms": 11.9,
+      "returned": 29,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S20_diy_coffee",
+      "latency_ms": 4.8,
+      "returned": 2,
+      "top8_distinct_categories": 2,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S21_camping_weekend",
+      "latency_ms": 11.0,
+      "returned": 23,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S22_music_lover",
+      "latency_ms": 21.6,
+      "returned": 30,
+      "top8_distinct_categories": 7,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S23_tea_boss",
+      "latency_ms": 8.2,
+      "returned": 13,
+      "top8_distinct_categories": 6,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    },
+    {
+      "id": "S24_cat_owner_bday",
+      "latency_ms": 9.2,
+      "returned": 15,
+      "top8_distinct_categories": 8,
+      "budget_violations": 0,
+      "avoid_violations": 0
+    }
+  ]
+}

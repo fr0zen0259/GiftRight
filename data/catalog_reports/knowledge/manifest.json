@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-12-14",
+  "source_rows": {
+    "节日知识": 100,
+    "场合知识": 100,
+    "场合规则": 100,
+    "时效规则": 60,
+    "地域差异": 100,
+    "禁忌表": 100,
+    "中国资料证据": 50,
+    "证据条目": 500,
+    "来源文档": 120,
+    "规则证据映射": 260,
+    "数据质量检查": 50
+  },
+  "diy_sources_pending": [],
+  "taboos_added": [
+    "T101",
+    "T102",
+    "T103",
+    "T104",
+    "T105"
+  ],
+  "evidence": {
+    "claims": 500,
+    "sources": 120,
+    "source_urls": 32,
+    "checks": 50,
+    "mappings": 260,
+    "missing_source_id": 440,
+    "source_match": {
+      "仅按网址推断": 175,
+      "同网址有多份来源": 32,
+      "原编号与网址一致": 46,
+      "缺少网址": 211,
+      "来源编号与网址冲突": 14,
+      "网址未登记": 22
+    },
+    "source_conflicts": 14,
+    "origin_collisions": 100,
+    "traceable": 20,
+    "claim_review": 480,
+    "mapping_review": 260,
+    "mapping_missing": 129,
+    "mapping_reasons": {
+      "尚未关联证据": 129,
+      "关联证据待复核": 108,
+      "规则自身理由不能作为独立来源": 10,
+      "自动关联未确认语义及适用范围": 13
+    },
+    "verification_conflicts": [
+      "E040"
+    ]
+  },
+  "price_checks": {
+    "索引价一致": 172,
+    "索引价变动": 19,
+    "页面报价待确认": 12,
+    "未采用较旧或不匹配的索引": 1
+  },
+  "exports": {
+    "02_diy.md": {
+      "cards": 102,
+      "max_chars": 973
+    },
+    "06_selection_guide.md": {
+      "cards": 156,
+      "max_chars": 213,
+      "chars": 27069
+    },
+    "03_occasions.md": {
+      "cards": 282,
+      "max_chars": 194
+    },
+    "04_regional.md": {
+      "cards": 314,
+      "max_chars": 217
+    },
+    "05_sources.md": {
+      "cards": 47,
+      "max_chars": 344
+    }
+  },
+  "local_rules_without_mapping": [],
+  "t101_t105_grounding": {
+    "T101": "通用送礼原则与软提醒（宗教饰品需先确认个人意愿，不作地区硬推断）",
+    "T102": "通用送礼原则与软提醒（玉/翡翠寓意仅作个人偏好线索，防止玉米等词误触发）",
+    "T103": "通用送礼原则与软提醒（贴身饰品需先确认关系边界与尺码）",
+    "T104": "通用送礼原则与软提醒（银饰偏好与日常护理提示）",
+    "T105": "通用送礼原则与软提醒（美妆香水色号与香型偏好核实）"
+  },
+  "evidence_policy": {
+    "02_diy.md": "每张手作卡均附具体教程/说明书来源链接与核对日期",
+    "03_occasions.md": "场合与通用送礼原则，民间习惯统一标为软提醒、不作全国硬禁忌",
+    "04_regional.md": "地域礼俗软提醒与过敏/饮食/物理风险硬护栏，T101-T105已归类为软提醒原则",
+    "05_sources.md": "47张中国民俗公开出处底稿，2026-12-18已将8条偶发超时链接替换为国家级非遗网/新华网/央广网稳定源",
+    "06_selection_guide.md": "134张买手选品决策卡（77.2%品类覆盖率），用于推荐理由与买前核对"
+  },
+  "diy_as_of": "2026-12-17",
+  "kb_merged_as_of": "2026-12-17",
+  "kb_cleaned_as_of": "2026-12-18",
+  "kb_phase2_cleaned_as_of": "2026-12-18",
+  "kb_final_cleanup_as_of": "2026-12-18",
+  "manifest_synced_as_of": "2026-12-21",
+  "standard_taxonomy_categories": 24,
+  "buyer_card_coverage_pct": 100.0
+}

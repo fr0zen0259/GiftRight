@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="324" viewBox="0 0 432 324">
+  <g transform="translate(6 19) rotate(-17)" stroke-linejoin="round">
+    <path d="M-26-14H78V38H-26Z" fill="#774621" opacity=".18"/>
+    <path d="M-26-19H76V34H-26Z" fill="#fff3da" stroke="#a07b59" stroke-width=".7"/>
+    <path d="M-19-15H72V30H-19Z" fill="none" stroke="#ba9553" stroke-width=".65"/>
+    <path d="M12 1Q25 3 33 11Q44 5 56 2M11 24L29 9M36 9L56 24" stroke="#b29366" stroke-width=".9" fill="none"/>
+    <path d="M-16 28L25 13L72 27" fill="none" stroke="#c4a069" stroke-width=".8"/>
+    <path d="M-19-10L23 16Q26 18 29 15L72-9" fill="#f8e7c9" stroke="#b89964" stroke-width=".8"/>
+    <circle cx="26" cy="15" r="7" fill="#a85b41"/><circle cx="26" cy="15" r="5.1" fill="#cc7750" stroke="#80352a" stroke-width=".8"/>
+    <path d="M26 11L27 14L30 15L27 16L26 19L25 16L22 15L25 14Z" fill="#f5c483"/>
+  </g>
+  <g transform="translate(417 278) rotate(-15)">
+    <circle r="38" cy="5" fill="#594523" opacity=".18"/>
+    <circle r="37" fill="#946044"/><circle r="34" cy="-3" fill="#dfaa6d" stroke="#774b39" stroke-width=".7"/>
+    <circle r="29" cy="-4" fill="#f9cd84" stroke="#975a37" stroke-width=".9"/>
+    <circle r="23" cy="-4" fill="#ffedc6" stroke="#991" stroke-width=".7"/>
+    <circle r="10" cy="-4" fill="#7c5037"/><circle cx="0" cy="-1" r="8" fill="#432b21"/>
+    <path d="M-11-34q-18 6-21 24m47 33q11-5 15-17" stroke="#ffe08a" fill="none" stroke-width="1.5"/>
+    <path d="M0-18l3-1m-16 10h-4M16-6h2m-21 14v3" stroke="#a67a4b" stroke-width=".9"/>
+    <path d="M-33 3c-5 24-52 2-59 32q-8 21 30 20c28 0 23-26 0-25q-32-2-76 41" fill="none" stroke="#a85c29" stroke-width="1.8"/>
+    <path d="M-33 2c-5 24-52 2-59 32q-8 21 30 20c28 0 23-26 0-25q-32-2-76 41" fill="none" stroke="#fff4bd" stroke-width="1.1"/>
+  </g>
+  <g transform="translate(-14 296) rotate(6)">
+    <path d="M0 24Q47-3 68-53M32-4Q48-8 67-15M24 7Q21-14 14-26" fill="none" stroke="#5b6b41" stroke-width="1.1"/>
+    <path d="M47-17Q48-26 41-43Q31-22 47-17M60-36Q59-49 75-61Q76-43 60-36M51-22Q59-35 83-30Q70-19 51-22M38-6Q55-6 62 6Q45 11 38-6M25 4Q29-15 24-30Q10-11 25 4" fill="#81945d" stroke="#5b693c" stroke-width=".6"/>
+    <path d="M43-11L41-36M62-39L72-55M55-24L78-29M39-5L57 4M24 0L23-24" fill="none" stroke="#bec684" stroke-width=".8"/>
+    <path d="M38 0C40-20 28-18 32-5Q16-19 20-4L29 0Q12 7 30 9L34 3Q37 19 43 10Q45 8 39 3Q56 7 48-4Q46-7 38 0" stroke="#b89c66" stroke-width=".55" fill="#fffbe9"/>
+    <circle cx="35" cy="1" r="4" fill="#e1a53f"/>
+  </g>
+</svg>

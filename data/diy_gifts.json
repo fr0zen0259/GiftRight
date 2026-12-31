@@ -1,0 +1,6751 @@
+[
+  {
+    "id": "diy-001",
+    "name": "手工黄油曲奇礼袋",
+    "category": "自制食品",
+    "gift_type": "diy",
+    "cost": 45,
+    "price": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "低筋面粉",
+      "黄油",
+      "糖粉",
+      "鸡蛋",
+      "可选巧克力豆",
+      "食品级包装袋"
+    ],
+    "steps": [
+      "黄油软化后与糖粉打匀",
+      "分次加入蛋液并筛入面粉",
+      "挤出或切出形状",
+      "烘烤至边缘微黄并完全冷却",
+      "分装并标注制作时间与配料"
+    ],
+    "preservation": "密封、阴凉干燥处短期保存；自制食品不承诺固定保质期，建议尽快食用。",
+    "allergens": [
+      "小麦",
+      "鸡蛋",
+      "乳制品",
+      "可能含大豆或坚果"
+    ],
+    "safety_notes": "需要确认收礼人对小麦、鸡蛋和乳制品是否过敏；避免与含坚果食品共用器具；包装上写明制作日期和主要配料。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "holiday",
+      "graduation"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate",
+      "colleague",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "food",
+      "personal",
+      "low_key",
+      "portable",
+      "allergen",
+      "customizable"
+    ],
+    "description": "可以用模具、糖霜或小卡片做出专属造型，适合表达熟悉关系中的具体心意。",
+    "risk_notes": "食品安全、过敏原和保存期限需要主动说明，不能把家庭制作等同于无风险。",
+    "source_url": "https://home.panasonic.cn/support/attachments/auld/manual/NU-SC9BMBXPE.pdf#page=54",
+    "source_title": "松下 NU-SC9BMBXPE 说明书 · 黄油曲奇（基础烘焙方法）",
+    "source_type": "manufacturer_recipe",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "曲奇",
+      "黄油曲奇",
+      "饼干",
+      "烘焙"
+    ]
+  },
+  {
+    "id": "diy-002",
+    "name": "水果果酱小罐",
+    "category": "自制食品",
+    "gift_type": "diy",
+    "cost": 38,
+    "price": 38,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "新鲜水果",
+      "砂糖或冰糖",
+      "柠檬汁",
+      "干净玻璃罐",
+      "标签贴"
+    ],
+    "steps": [
+      "清洗并处理水果",
+      "加入糖和柠檬汁静置",
+      "小火熬煮并撇去浮沫",
+      "趁热装入洁净容器并冷却",
+      "标注原料、制作日期和保存条件"
+    ],
+    "preservation": "家庭自制版本优先冷藏并尽快食用；开封后使用干燥洁净勺具，出现异味、胀气或霉变立即丢弃。",
+    "allergens": [
+      "可能含柑橘类成分"
+    ],
+    "safety_notes": "不要用外观或甜度推断安全和保质期；需确认是否适合糖分限制人群，并明确这是家庭自制食品。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "holiday",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "partner",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "food",
+      "personal",
+      "customizable",
+      "portable"
+    ],
+    "description": "可根据收礼人的口味选草莓、蓝莓或柑橘，并配一张写有食用搭配建议的小卡。",
+    "risk_notes": "水分活度、卫生、容器洁净度和冷藏条件都会影响保存，不能承诺常温长期保存。",
+    "source_url": "https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/kpxt/content/post_7831099.html",
+    "source_title": "深圳市市场监督管理局：关于果酱的消费提示",
+    "source_type": "official_food_safety_guidance",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "果酱",
+      "水果果酱"
+    ]
+  },
+  {
+    "id": "diy-003",
+    "name": "手作茶包礼盒",
+    "category": "冲泡饮品",
+    "gift_type": "diy",
+    "cost": 52,
+    "price": 52,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "可核验来源的茶叶",
+      "干燥花草或陈皮",
+      "食品级茶包袋",
+      "封口贴",
+      "小纸盒"
+    ],
+    "steps": [
+      "确认每种原料的食品用途和来源",
+      "按口味分组并称量",
+      "装入食品级茶包袋",
+      "封口并写明配料",
+      "将不同口味分格装盒"
+    ],
+    "preservation": "密封、干燥、避光保存；原料的日期和保存要求不同，不能统一写成长期有效。",
+    "allergens": [
+      "可能含花草或柑橘类成分"
+    ],
+    "safety_notes": "不要把药材、精油或未经确认的植物混入食品茶包；对咖啡因、花粉或特定植物敏感者需先确认。",
+    "occasions": [
+      "thank_you",
+      "holiday",
+      "onboarding",
+      "graduation"
+    ],
+    "relations": [
+      "mentor",
+      "colleague",
+      "family",
+      "friend"
+    ],
+    "tags": [
+      "diy",
+      "food",
+      "tea",
+      "non_alcoholic",
+      "low_key",
+      "portable",
+      "customizable"
+    ],
+    "description": "用几种日常茶叶做成小份组合，既有手作痕迹，又比单一口味更容易适配不同饮茶习惯。",
+    "risk_notes": "这是冲泡食品组合，不提供疾病预防或治疗功效；原料标签和过敏信息要随礼说明。",
+    "source_url": "https://www.beijing.gov.cn/hudong/bmwd/jsjbmyyt/2022jmwd/spaq2022/spaqwt2022/202210/t20221027_2845870.html",
+    "source_title": "北京市政府 · 餐饮门店自制饮品标签问答（仅参考标注项目，不等同于家庭茶包制作标准）",
+    "source_type": "official_food_safety_guidance",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "茶包",
+      "花茶"
+    ]
+  },
+  {
+    "id": "diy-004",
+    "name": "端午艾草香囊",
+    "category": "传统手作",
+    "gift_type": "diy",
+    "cost": 28,
+    "price": 28,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "棉布或缎布",
+      "干艾草或合规香料",
+      "针线",
+      "彩绳",
+      "流苏"
+    ],
+    "steps": [
+      "裁两块大小相近的布片",
+      "缝合三边并翻面",
+      "装入干燥填充物",
+      "缝合开口并加挂绳",
+      "写明香料组成和接触注意事项"
+    ],
+    "preservation": "保持干燥；香味减弱或受潮后更换填充物，避免贴身长时间接触敏感皮肤。",
+    "allergens": [
+      "艾草、花草或香料可能引起个体敏感"
+    ],
+    "safety_notes": "不宣称驱病、治疗或替代防护；对香味敏感、孕期、婴幼儿或有呼吸道问题的人群应先确认是否接受。",
+    "occasions": [
+      "holiday",
+      "thank_you",
+      "family",
+      "celebration"
+    ],
+    "relations": [
+      "family",
+      "friend",
+      "colleague",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "fragrance",
+      "traditional",
+      "personal",
+      "customizable"
+    ],
+    "description": "适合端午或带有地方民俗意味的场合，布料、挂饰和祝福文字都可以个性化。",
+    "risk_notes": "香囊属于文化手作和气味物件，不应包装成医疗用品；地区和家庭对香味、药材的接受度可能不同。",
+    "source_url": "https://www.hbqj.gov.cn/sslhhbj/xwzx/gzdt/202606/t20260619_5961406.html",
+    "source_title": "潜江市水利和湖泊局 · 端午节主题手作活动（香囊缝合与填充）",
+    "source_type": "local_government_culture",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "艾草",
+      "香囊",
+      "端午"
+    ]
+  },
+  {
+    "id": "diy-005",
+    "name": "香囊布艺挂饰",
+    "category": "传统手作",
+    "gift_type": "diy",
+    "cost": 35,
+    "price": 35,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "进阶",
+    "materials": [
+      "印花布",
+      "棉绳",
+      "填充棉",
+      "干燥香料",
+      "木珠或流苏"
+    ],
+    "steps": [
+      "设计图案并裁片",
+      "缝制袋体",
+      "加入少量干燥填充物",
+      "安装挂绳和装饰",
+      "检查线头、牢固度和香料说明"
+    ],
+    "preservation": "干燥保存，避免高温、潮湿和儿童误食；香料应使用独立内袋，便于替换。",
+    "allergens": [
+      "植物香料可能引起敏感"
+    ],
+    "safety_notes": "不建议把未核验的中药材混入；如果送给儿童或宠物家庭，应避免可脱落的小配件和强烈气味。",
+    "occasions": [
+      "holiday",
+      "birthday",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "fragrance",
+      "traditional",
+      "distinctive",
+      "customizable"
+    ],
+    "description": "比普通香囊更强调布艺和挂饰设计，适合喜欢国风、手工和小物件的收礼人。",
+    "risk_notes": "装饰件需要检查牢固度；香味偏好差异大，不能因为传统寓意就默认适合所有人。",
+    "source_url": "https://www.dengfeng.gov.cn/bmdt/7573911.jhtml",
+    "source_title": "巧手制作香囊 传承中华文化",
+    "source_type": "local_government_culture",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "香囊",
+      "布艺",
+      "挂饰"
+    ]
+  },
+  {
+    "id": "diy-006",
+    "name": "手写信与回忆卡片盒",
+    "category": "纸品纪念",
+    "gift_type": "diy",
+    "cost": 25,
+    "price": 25,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "卡纸",
+      "信封",
+      "照片或票根",
+      "中性笔",
+      "小纸盒"
+    ],
+    "steps": [
+      "按关系和场合列出回忆主题",
+      "每张卡只写一个具体片段",
+      "加入照片、票根或手绘小图",
+      "按时间或主题装盒",
+      "在盒面写收礼人的称呼和日期"
+    ],
+    "preservation": "纸品需避光、防潮；涉及他人照片或私人信息时，先确认收礼人是否愿意保存和公开。",
+    "allergens": [],
+    "safety_notes": "内容应避免未经许可披露隐私、工作信息或合照中的第三人信息。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "family",
+      "classmate",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "memory"
+    ],
+    "description": "成本低但个性密度高，适合把共同经历转成只有收礼人看得懂的具体表达。",
+    "risk_notes": "情绪表达过重或内容涉及隐私时可能造成压力，建议根据关系控制篇幅和语气。",
+    "source_url": "https://www.unforgettable-anniversary-ideas.com/memory-cards.html",
+    "source_title": "Unforgettable Anniversary Ideas《Memory Cards》（手写回忆卡与纪念盒实例）",
+    "source_type": "craft_example",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "手写信",
+      "信件",
+      "回忆",
+      "卡片盒"
+    ]
+  },
+  {
+    "id": "diy-007",
+    "name": "干花相框",
+    "category": "家居手作",
+    "gift_type": "diy",
+    "cost": 58,
+    "price": 58,
+    "prep_days": 3,
+    "delivery_days": 3,
+    "difficulty": "进阶",
+    "materials": [
+      "压花或干花",
+      "相框",
+      "卡纸",
+      "透明胶或无酸胶",
+      "祝福卡"
+    ],
+    "steps": [
+      "选择含义和颜色适合场合的花材",
+      "确保花材完全干燥",
+      "排版并固定在卡纸上",
+      "装入相框并检查密封",
+      "附上花材名称和保存建议"
+    ],
+    "preservation": "避开潮湿、阳光直射和高温；花材会自然褪色，不能承诺长期保持原色。",
+    "allergens": [
+      "花粉或植物材料可能引起敏感"
+    ],
+    "safety_notes": "慰问、庄重场合和不同家庭对花材、颜色的联想可能不同，送出前应确认。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "partner",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "flower",
+      "personal",
+      "distinctive",
+      "memory",
+      "customizable"
+    ],
+    "description": "可以把花材、日期和一句短祝福组合成一件可长期摆放的纪念物，适合重视审美和回忆的人。",
+    "risk_notes": "花材寓意并不全国统一，白花、菊花和单一花材在不同语境可能有不同联想。",
+    "source_url": "https://scbg.cas.cn/kp/202307/t20230704_6805128.html",
+    "source_title": "中国科学院华南植物园 · 花艺时光（干花相框材料与制作）",
+    "source_type": "public_science_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "相框",
+      "干花"
+    ]
+  },
+  {
+    "id": "diy-008",
+    "name": "桌面植物微景观",
+    "category": "植物手作",
+    "gift_type": "diy",
+    "cost": 68,
+    "price": 68,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "进阶",
+    "materials": [
+      "透明容器",
+      "小型耐阴植物",
+      "颗粒基质",
+      "苔藓或装饰石",
+      "小铲"
+    ],
+    "steps": [
+      "清洁容器并铺排水层",
+      "加入基质和植物",
+      "调整高度与留白",
+      "铺苔藓或装饰石",
+      "附上光照、浇水和通风说明"
+    ],
+    "preservation": "按植物品种提供光照和浇水说明；密闭容器需要观察积水和霉变。",
+    "allergens": [
+      "植物、土壤或霉菌可能引起敏感"
+    ],
+    "safety_notes": "需要确认收礼人是否有宠物、植物过敏或办公空间限制；不要把植物寓意写成保证。",
+    "occasions": [
+      "onboarding",
+      "thank_you",
+      "birthday",
+      "graduation"
+    ],
+    "relations": [
+      "colleague",
+      "mentor",
+      "friend",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "plant",
+      "low_key",
+      "personal",
+      "customizable"
+    ],
+    "description": "把养护说明、容器尺寸和桌面风格一起考虑，适合希望礼物能持续陪伴的收礼人。",
+    "risk_notes": "植物是需要持续照料的活体礼物，办公空间、宠物安全和收礼人时间都要先确认。",
+    "source_url": "https://ylj.fuzhou.gov.cn/zwgk/dtxx/202608/t20260806_5355189.htm",
+    "source_title": "福州市园林中心 · 方寸藏绿意 指尖造秘境（微景观制作与布景）",
+    "source_type": "public_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "绿植",
+      "微景观",
+      "植物"
+    ]
+  },
+  {
+    "id": "diy-009",
+    "name": "免碱基底手工皂",
+    "category": "生活手作",
+    "gift_type": "diy",
+    "cost": 48,
+    "price": 48,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "可追溯的皂基",
+      "模具",
+      "少量合规添加物",
+      "包装纸",
+      "配料标签"
+    ],
+    "steps": [
+      "切碎皂基并隔水加热",
+      "加入少量已确认适用的颜色或香味",
+      "倒入模具并静置凝固",
+      "脱模后检查表面和边缘",
+      "标注配料与使用注意事项"
+    ],
+    "preservation": "阴凉干燥处保存；香味和颜色会随时间变化，使用前确认皮肤耐受。",
+    "allergens": [
+      "香精、精油、植物粉末可能引起皮肤敏感"
+    ],
+    "safety_notes": "本条仅适合免碱皂基玩法；冷制皂涉及强碱、加热和化学反应，不建议无经验者在家操作。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "fragrance",
+      "personal",
+      "customizable"
+    ],
+    "description": "通过模具和简洁包装做出低成本的小礼物，但必须明确成分和皮肤使用边界。",
+    "risk_notes": "香味和护肤功效不能凭手作身份推断；对敏感肌、儿童和孕期人群应先确认。",
+    "source_url": "https://www.lg.gov.cn/bmzz/btjdb/btdt/tpxw/content/post_13092050.html",
+    "source_title": "深圳市龙岗区坂田街道办事处《坂田街道南坑社区开展手工皂制作体验活动》",
+    "source_type": "local_government_culture",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "手工皂",
+      "皂基"
+    ]
+  },
+  {
+    "id": "diy-010",
+    "name": "无明火香薰蜡片",
+    "category": "香氛手作",
+    "gift_type": "diy",
+    "cost": 42,
+    "price": 42,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "大豆蜡或植物蜡",
+      "模具",
+      "少量干花",
+      "挂绳",
+      "香味原料"
+    ],
+    "steps": [
+      "隔水融化蜡材",
+      "在模具中摆放干花",
+      "按产品说明加入少量香味原料",
+      "倒入蜡液并放凉脱模",
+      "安装挂绳并标注远离火源"
+    ],
+    "preservation": "避光、避热保存；只作装饰或香味挂片，不用于食用，不放在儿童或宠物可触及处。",
+    "allergens": [
+      "香味原料和花材可能引起敏感"
+    ],
+    "safety_notes": "本演示限定为无明火蜡片；不推荐自制蜡烛作为新手礼物，必须明确远离火源和高温表面。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "fragrance",
+      "distinctive",
+      "personal",
+      "customizable"
+    ],
+    "description": "适合喜欢空间氛围但不一定需要实用品的人，可按颜色、花材和香味做小幅定制。",
+    "risk_notes": "香味是强主观偏好；对气味敏感、家中有婴幼儿或宠物的人群需先确认。",
+    "source_url": "https://www.gl.gov.cn/xjwz/zwgkml/gzdt/sqdt/sqdt_tmsq/202304/t20230411_4583804.htm",
+    "source_title": "福州市鼓楼区汤门社区 DIY 香薰蜡活动（融蜡、干花装饰、脱模与悬挂）",
+    "source_type": "local_government_culture",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "香薰",
+      "蜡片"
+    ]
+  },
+  {
+    "id": "diy-011",
+    "name": "手绘帆布袋",
+    "category": "绘画手作",
+    "gift_type": "diy",
+    "cost": 36,
+    "price": 36,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "materials": [
+      "纯棉帆布袋",
+      "纺织颜料",
+      "画笔",
+      "铅笔",
+      "垫纸"
+    ],
+    "steps": [
+      "先用铅笔确定构图",
+      "用纺织颜料分层上色",
+      "完全干燥后按说明固色",
+      "检查掉色和边缘",
+      "附上清洗方式"
+    ],
+    "preservation": "反面轻柔清洗，避免长时间浸泡和高温烘干；不同颜料的固色方式要按包装说明执行。",
+    "allergens": [
+      "颜料或胶黏剂可能引起皮肤敏感"
+    ],
+    "safety_notes": "绘画内容要避免未经许可使用他人肖像、商标或敏感符号；送出前确认收礼人是否实际使用布袋。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "personal",
+      "low_key"
+    ],
+    "description": "可以把对方喜欢的城市、宠物或共同记忆画成可日常使用的图案，个性化程度高。",
+    "risk_notes": "颜料耐洗和气味取决于具体产品，不能把“手绘”直接等同于永久不掉色。",
+    "source_url": "https://ipp.cas.cn/xwdt/zhxw/202207/t20220725_371655.html",
+    "source_title": "中科院等离子体物理研究所 DIY 手绘帆布袋活动（构图、调色、勾线与风干）",
+    "source_type": "public_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "帆布袋",
+      "手绘",
+      "画画"
+    ]
+  },
+  {
+    "id": "diy-012",
+    "name": "编织杯垫与小收纳篮",
+    "category": "编织手作",
+    "gift_type": "diy",
+    "cost": 62,
+    "price": 62,
+    "prep_days": 3,
+    "delivery_days": 3,
+    "difficulty": "进阶",
+    "materials": [
+      "棉绳或编织线",
+      "剪刀",
+      "针线",
+      "木牌或标签",
+      "纸盒"
+    ],
+    "steps": [
+      "确定尺寸和颜色",
+      "按基础编法完成底部",
+      "逐圈加高或收边",
+      "剪线并藏好线头",
+      "清理表面后包装"
+    ],
+    "preservation": "保持干燥，局部清洁；不要承诺承重或防火性能，使用说明要写清楚。",
+    "allergens": [
+      "棉麻或染料可能引起个体敏感"
+    ],
+    "safety_notes": "不适合承重、接触明火或高温锅具；尺寸和颜色应尽量符合收礼人的家居环境。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "thank_you",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "low_key",
+      "personal",
+      "customizable",
+      "home"
+    ],
+    "description": "实用性比纯装饰手作更高，适合乔迁、入职或希望礼物不过分私密的关系。",
+    "risk_notes": "编织物容易积尘和受潮，送出时应附上清洁方式和使用限制。",
+    "source_url": "https://www.bowers.org/images/pdf/Guide2_First_Californians_FINAL.pdf#page=24",
+    "source_title": "Bowers Museum《Coil Basketry》（绳编收纳篮底部、逐圈增高与收尾）",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "编织",
+      "杯垫",
+      "收纳篮"
+    ]
+  },
+  {
+    "id": "diy-013",
+    "name": "个性化照片书",
+    "category": "纪念手作",
+    "gift_type": "diy",
+    "cost": 78,
+    "price": 78,
+    "prep_days": 3,
+    "delivery_days": 3,
+    "difficulty": "入门",
+    "materials": [
+      "照片",
+      "相册本或装订纸",
+      "照片角贴",
+      "彩笔",
+      "文字卡"
+    ],
+    "steps": [
+      "筛选有共同记忆的照片",
+      "按时间或主题排序",
+      "每页补充一条具体回忆",
+      "留出收礼人可继续记录的空白页",
+      "检查隐私和图片清晰度"
+    ],
+    "preservation": "避光、防潮保存；涉及合照、聊天截图和第三人信息时，先征得同意。",
+    "allergens": [],
+    "safety_notes": "不要未经许可展示第三人的姓名、联系方式、学校或工作信息；关系不够亲密时避免过度私密内容。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "memory",
+      "personal",
+      "customizable",
+      "distinctive"
+    ],
+    "description": "把照片、文字和时间线组合起来，比单张照片更能解释这份礼物为什么只适合这个人。",
+    "risk_notes": "纪念感很强，但情绪浓度也更高，需要根据关系选择照片内容和文字力度。",
+    "source_url": "https://www.extension.purdue.edu/county/white/4-h/_docs/scrapbook-resource-book-2024.pdf#page=5",
+    "source_title": "Purdue Extension《White County 4-H Scrapbooking Resource Guide》（照片编排与故事记录）",
+    "source_type": "university_extension",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "照片书",
+      "相册",
+      "摄影"
+    ]
+  },
+  {
+    "id": "diy-014",
+    "name": "主题祝福礼盒",
+    "category": "混合手作",
+    "gift_type": "diy",
+    "cost": 88,
+    "price": 88,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "materials": [
+      "纸盒",
+      "手写卡",
+      "一件非食品手作",
+      "一份可核验的小食品或茶",
+      "填充纸"
+    ],
+    "steps": [
+      "先确定一个主题而不是堆很多物品",
+      "分别检查食品标签和非食品材料",
+      "写出每件物品与收礼人的关联",
+      "按使用顺序摆放",
+      "在盒内附完整的制作日期和注意事项"
+    ],
+    "preservation": "不同内容分开保存；食品按标签和冷藏要求处理，非食品按材料说明使用。",
+    "allergens": [
+      "取决于组合内食品和香味材料"
+    ],
+    "safety_notes": "组合礼盒不能用一个笼统标签代替每件物品的配料、制作日期和风险说明；不确定的内容不要写成安全。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "holiday",
+      "housewarming",
+      "graduation"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague",
+      "mentor",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "food",
+      "customizable",
+      "personal",
+      "distinctive",
+      "low_key"
+    ],
+    "description": "把自制卡片、手作小物和少量可核验商品放进同一个主题，适合想要丰富但不想失控的送礼需求。",
+    "risk_notes": "组合越多，材料、过敏原、保存和忌讳的核对项越多；建议控制在三到四个内容以内。",
+    "source_url": "https://ecodici.ca/en/diy-gift-box-soap-candle/",
+    "source_title": "Écodici《Building a DIY Gift Box (Soap, Candle, Tea)》（主题选择、搭配、包装与标签）",
+    "source_type": "craft_tutorial",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "keywords": [
+      "祝福礼盒",
+      "组合礼物"
+    ]
+  },
+  {
+    "id": "diy-015",
+    "name": "双色纸编书签",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 9,
+    "price": 9,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "两色薄卡纸",
+      "纸条",
+      "透明自粘膜",
+      "剪刀",
+      "铅笔"
+    ],
+    "steps": [
+      "选与封面呼应的两种颜色，裁成等宽纸条",
+      "将一组纸条并排固定，让另一组按上一下交替穿过",
+      "下一行反向穿插，推紧后修边",
+      "背面写上想和对方一起读的一页，贴膜并剪圆四角",
+      "夹入废纸试用，检查厚度和掉色"
+    ],
+    "preservation": "保持干燥，装入较硬的纸封套防折。",
+    "allergens": [],
+    "safety_notes": "先确认纸边平整、没有外露的黏胶，勿将胶面贴在书上。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "teacher_day"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "mentor",
+      "family",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "practical"
+    ],
+    "description": "把你们讨论过的一页留给爱读书的人。 预计动手 25–40 分钟，材料费按已有常用文具估算。",
+    "risk_notes": "薄纸书宜做窄而薄的版本，别让书页被撑开。",
+    "source_url": "https://sccld.org/wp-content/uploads/sites/66/2024/09/Staff-Day-Craft-Paper-Weaving-Bookmark.pdf#page=1",
+    "source_title": "圣克拉拉县图书馆《Paper Weaving Bookmarks》（参考纸艺方法，主题内容、时间和成本为本地设计估算）",
+    "source_type": "public_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "diy-016",
+    "name": "手冲咖啡风味记录折册",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 14,
+    "price": 14,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "长条绘图纸",
+      "铅笔和直尺",
+      "薄卡纸",
+      "细字笔",
+      "纸封套"
+    ],
+    "steps": [
+      "将长纸条折成六格，沿折线交替正反折叠",
+      "首格画上对方常用的壶，封底写日期",
+      "中间四格各留研磨、用水、时间、风味四栏",
+      "写下你们一起喝过的一杯，余页留给收礼人",
+      "反复展开后检查文字方向，套上纸封"
+    ],
+    "preservation": "保持干燥，装入较硬的纸封套防折。",
+    "allergens": [],
+    "safety_notes": "纸册放在冲泡区外，记录完成后再收起。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "new_job"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "practical"
+    ],
+    "description": "每一页都可以比较一杯手冲的变化，只送记录本。 预计动手 30–45 分钟，材料费按已有常用文具估算。",
+    "risk_notes": "先问对方是否习惯手写记录。只含文具，不包含饮品或器具。",
+    "source_url": "https://clyffordstillmuseum.org/educators-families/educator-resources-and-development/create-an-accordion-book/",
+    "source_title": "克利福德·斯蒂尔博物馆《Create an Accordion Book》（参考纸艺方法，主题内容、时间和成本为本地设计估算）",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "diy-017",
+    "name": "羽毛球搭档约球小册",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 12,
+    "price": 12,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "A4 纸",
+      "铅笔",
+      "细字笔",
+      "剪刀",
+      "纸封套"
+    ],
+    "steps": [
+      "横放纸张，折成两行四列的八格后展开",
+      "在横向中线的中间两格剪出一道开口，保留两端",
+      "沿横线折起，两端向中间轻推成十字，顺势合成八页",
+      "封面写你们的队名，内页画三组双页，左边写想约的时段，右边留给对方填",
+      "加一页封底短句，翻一遍确认页序"
+    ],
+    "preservation": "保持干燥，装入较硬的纸封套防折。",
+    "allergens": [],
+    "safety_notes": "不印个人电话、住址或固定行程，剪裁后收好工具。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "practical"
+    ],
+    "description": "毕业后也能约一场球。内页留三次邀请，让搭档自己选时间。 预计动手 25–40 分钟，材料费按已有常用文具估算。",
+    "risk_notes": "约球时间留给对方选。小册不含场地券或已预订的场次。",
+    "source_url": "https://www.chandra.si.edu/make/index.html",
+    "source_title": "史密松天体物理台 Chandra《Make Your Own Zine》（参考纸艺方法，主题内容、时间和成本为本地设计估算）",
+    "source_type": "public_science_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "diy-018",
+    "name": "摄影散步任务口袋书",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 15,
+    "price": 15,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "A4 纸",
+      "水性笔",
+      "铅笔",
+      "剪刀",
+      "纸封套"
+    ],
+    "steps": [
+      "把纸横放，折成二行四列，展开标记中线",
+      "沿中线剪开中间两格，首尾两格不断开",
+      "沿中线对折，推拢短边成十字，再依次压平折成八页",
+      "封面画一处街角，六个内页各出一个题目，例如倒影、同色或圆形",
+      "封底留给对方出题，邀请下次一起散步"
+    ],
+    "preservation": "保持干燥，装入较硬的纸封套防折。",
+    "allergens": [],
+    "safety_notes": "不放未经同意的人像和定位信息。",
+    "occasions": [
+      "graduation",
+      "birthday",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "practical"
+    ],
+    "description": "不必猜镜头型号。写下六个观察题，让朋友用现有设备拍一组照片。 预计动手 35–50 分钟，材料费按已有常用文具估算。",
+    "risk_notes": "以邀请为主，避开限制拍摄的场地，不要求限时交作业。",
+    "source_url": "https://www.getty.edu/education/k-12-learning/make-a-zine/",
+    "source_title": "Getty Education《Make a Zine》（参考纸艺方法，主题内容、时间和成本为本地设计估算）",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "diy-019",
+    "name": "毕业路线手风琴纪念册",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 26,
+    "price": 26,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "长条卡纸",
+      "两块封面纸板",
+      "自绘小图或自有照片",
+      "纸胶带",
+      "签字笔"
+    ],
+    "steps": [
+      "挑三处共同走过的地方，画成小图或打印获准使用的照片",
+      "把长卡纸等宽交替折叠，先标注展开时的阅读方向",
+      "依次贴上图片，每幅配一句只属于那一天的话",
+      "在末页留一个空白站点，邀请对方补上下一站",
+      "加封面封底，合拢检查折痕能否自由展开"
+    ],
+    "preservation": "保持干燥，装入较硬的纸封套防折。",
+    "allergens": [],
+    "safety_notes": "合照应先征得同意，裁去学号、门牌和联系方式。",
+    "occasions": [
+      "graduation",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "practical"
+    ],
+    "description": "展开就能看完一条校园路线，最后一站留到下次重逢时再填。 预计动手 50–80 分钟，材料费按已有常用文具估算。",
+    "risk_notes": "临近毕业又来不及印照片时，用自己画的路标代替。",
+    "source_url": "https://www.brandywine.org/museum/blog/accordion-memory-book",
+    "source_title": "布兰迪万艺术博物馆《Accordion Memory Book》（参考纸艺方法，主题内容、时间和成本为本地设计估算）",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "diy-101",
+    "name": "小猫藏页角书签",
+    "category": "折纸手作",
+    "gift_type": "diy",
+    "cost": 6,
+    "price": 6,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 15,
+    "waiting_note": "无须晾干。",
+    "materials": [
+      "12 厘米正方形薄色纸 2 张",
+      "彩铅 2 支",
+      "旧杂志 1 本"
+    ],
+    "steps": [
+      "把一张纸沿对角线对折，直角朝上。",
+      "将底边两角分别向顶点折，压出折痕后展开。",
+      "只把顶点的上层纸向下折到长边中点，形成口袋。",
+      "再次提起底角，把两枚角分别塞进口袋，压平。",
+      "用彩铅画猫耳与胡须，在旧杂志页角试套。另一张可做配对书签。"
+    ],
+    "preservation": "无须晾干。平夹在纸套中，避免淋湿掉色。",
+    "allergens": [],
+    "safety_notes": "先在废纸上检查彩铅是否蹭色，别把胶贴在书页上。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "family",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "portable"
+    ],
+    "keywords": [
+      "书签",
+      "读书",
+      "阅读",
+      "小说",
+      "猫",
+      "折纸",
+      "便携"
+    ],
+    "description": "爱看纸书的人能随时夹住读到的一页，猫耳只露出一点，合书也能认出来。",
+    "risk_notes": "厚卡纸会撑开薄书，收藏本宜先在普通纸上试夹。",
+    "source_url": "https://www.aclib.us/blog/diy-corner-bookmarks",
+    "source_title": "阿拉楚阿县图书馆 · 纸角书签",
+    "source_type": "craft_tutorial",
+    "source_note": "参考折纸书签的套角结构与纸面装饰。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-102",
+    "name": "一日街拍口袋小志",
+    "category": "摄影手作",
+    "gift_type": "diy",
+    "cost": 24,
+    "price": 24,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 55,
+    "waiting_note": "摊平放置约 20 分钟，胶层干透再折。",
+    "materials": [
+      "A3 普通纸 1 张",
+      "6 张 6×7 厘米照片副本",
+      "胶棒 1 支",
+      "尺子和圆头手工剪各 1 把",
+      "细笔 1 支"
+    ],
+    "steps": [
+      "把纸横放，上下对折压痕，展开后把长边折成四等份，得到八格。",
+      "左右对折，从折边中点沿横向中线剪到第一条竖折痕，展开后中间两格相通。",
+      "上下对折，握住左右两端向中心推，让开口张成菱形再合成十字，顺势折成小册。",
+      "给内页标页码和朝上方向，展开在背面画路线，避开中缝。",
+      "将照片按清晨到傍晚排进六个内页，薄涂胶粘好，封面写相约那天的天气。"
+    ],
+    "preservation": "摊平放置约 20 分钟，胶层干透再折。套入纸袋，照片不要跨越折线。",
+    "allergens": [],
+    "safety_notes": "选获准使用的照片，隐去精确住址、证件与陌生人面部。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "celebration",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "classmate",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "memory",
+      "portable"
+    ],
+    "keywords": [
+      "摄影",
+      "街拍",
+      "胶片",
+      "城市漫步",
+      "迷你书",
+      "旅行",
+      "纪念册"
+    ],
+    "description": "把一次共同散步做成六张连续镜头，展开纸背还能看见那天的路线。",
+    "risk_notes": "先试折再粘，内页方向易倒置，厚相纸也会撑开书脊。",
+    "source_url": "https://photoworks.org.uk/learn/how-to/single-sheet-zine/",
+    "source_title": "Photoworks · 单张纸摄影小志",
+    "source_type": "craft_tutorial",
+    "source_note": "参考单张纸折叠开缝后收拢成册、内页配照片的方法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-103",
+    "name": "四季小诗经折本",
+    "category": "手工装帧",
+    "gift_type": "diy",
+    "cost": 32,
+    "price": 32,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 70,
+    "waiting_note": "隔干净垫纸平压约 30 分钟，粘牢后再翻。",
+    "materials": [
+      "长条书写纸 64×12 厘米 1 张",
+      "8×12 厘米封面纸板 2 片",
+      "花纹纸 2 张",
+      "胶棒 1 支",
+      "彩笔 3 支"
+    ],
+    "steps": [
+      "沿长边每隔 8 厘米做记号，折成八个等宽小页，折痕一正一反。",
+      "用花纹纸包住两块封面纸板，反面折边粘牢。",
+      "首尾各空出一页，分别贴到封面内面，再展开确认四边对齐。",
+      "在四个连续内页分别写一行原创季节短诗，画一枚月相或花苞。",
+      "剩余两页留给对方续写，在封底标上年份。"
+    ],
+    "preservation": "隔干净垫纸平压约 30 分钟，粘牢后再翻。保持合拢平放，勿在潮湿处展开陈列。",
+    "allergens": [],
+    "safety_notes": "粗糙纸板边缘用花纹纸包齐，墨迹干后再接触对页。",
+    "occasions": [
+      "thank_you",
+      "graduation",
+      "birthday",
+      "holiday"
+    ],
+    "relations": [
+      "family",
+      "mentor",
+      "friend",
+      "partner",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "traditional"
+    ],
+    "keywords": [
+      "手账",
+      "读书",
+      "诗歌",
+      "书法",
+      "文具",
+      "装帧",
+      "摘抄"
+    ],
+    "description": "展开后四季相连，留两页空白，适合送给有随手写诗或画小景习惯的人。",
+    "risk_notes": "避免冒用名家诗句，压痕太浅时连续折页会自行弹开。",
+    "source_url": "https://education.asianart.org/resources/make-an-orihon-japanese-accordion-book/",
+    "source_title": "旧金山亚洲艺术博物馆 · 经折装小书",
+    "source_type": "craft_tutorial",
+    "source_note": "参考连续风琴折页与两端硬封面的装订方式。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-104",
+    "name": "三站旅行旗帜书",
+    "category": "手工装帧",
+    "gift_type": "diy",
+    "cost": 48,
+    "price": 48,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 90,
+    "waiting_note": "使用双面胶，无须晾干。",
+    "materials": [
+      "32×16 厘米卡纸 1 张",
+      "封面卡 12×16 厘米 2 张",
+      "照片副本 10×14 厘米 3 张",
+      "双面胶 1 卷",
+      "尺与圆头手工剪各 1 把"
+    ],
+    "steps": [
+      "卡纸沿长边折成八段等宽的折扇状书脊。",
+      "两端各用一段贴住封面内边，留出中间三个凸向自己的折峰。",
+      "把三张风景照横向平分，按地点给上下半片各编号。",
+      "每个折峰的右侧上部贴对应照片的上半片，左侧下部贴下半片。只粘靠峰约 1 厘米宽的边，不压住折线。",
+      "合起检查照片在封面内，展开时上下能交错翻动，背面再写站名。"
+    ],
+    "preservation": "使用双面胶，无须晾干。合起来放入硬纸信封，避免旗页弯折。",
+    "allergens": [],
+    "safety_notes": "只用副本，去掉照片中车票编号与乘客信息。",
+    "occasions": [
+      "graduation",
+      "celebration",
+      "birthday"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "classmate",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "memory",
+      "distinctive"
+    ],
+    "keywords": [
+      "旅行",
+      "风景",
+      "毕业",
+      "摄影",
+      "翻页",
+      "立体书",
+      "火车"
+    ],
+    "description": "轻拉封面，三座城市的上半幅和下半幅会朝不同方向展开，适合一起远行过的朋友。",
+    "risk_notes": "方向容易装反，先用临时纸条试一组，保证翻页顺畅再粘其余两组。",
+    "source_url": "https://lib.utah.edu/collections/book-arts/flag-book-demo.php",
+    "source_title": "犹他大学马里奥特图书馆 · 旗帜书",
+    "source_type": "craft_tutorial",
+    "source_note": "参考八折书脊、上下半图分贴相反折面的旗帜书结构。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-105",
+    "name": "奇想动物换装折页",
+    "category": "纸艺玩具",
+    "gift_type": "diy",
+    "cost": 16,
+    "price": 16,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 75,
+    "waiting_note": "彩铅和纸胶带无须晾干。",
+    "materials": [
+      "40×12 厘米书写纸条 1 张",
+      "彩铅 6 支",
+      "尺和圆头手工剪各 1 把",
+      "薄卡纸 1 张",
+      "纸胶带 1 卷"
+    ],
+    "steps": [
+      "把纸条折成八个等宽的风琴页，再铺平。",
+      "沿纸条画两道横向分界线，把各页分成三层，在每条分界线的相同位置标颈部和腰部接点。",
+      "在每格画一种原创小动物，所有头部、身体与脚都对应同一组接点。",
+      "沿两条横线分开三个纸条，把各条第一格按原位置固定在同一张硬背卡上。",
+      "分别左右展开三个折条，试出三组有趣的搭配，在背卡写下第一只动物的名字。"
+    ],
+    "preservation": "彩铅和纸胶带无须晾干。将三条折页分别合拢，外套纸腰封。",
+    "allergens": [],
+    "safety_notes": "操作前把长纸铺在平整桌面，纸边起毛时换纸再做。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "portable"
+    ],
+    "keywords": [
+      "插画",
+      "漫画",
+      "动物",
+      "画画",
+      "折页",
+      "互动",
+      "手绘"
+    ],
+    "description": "让喜欢涂鸦的朋友拼出穿雨鞋的鲸鱼或背着书包的小熊，还能在空白处添自己的角色。",
+    "risk_notes": "头身接点不齐会出现断层，第一格别粘住第二格。",
+    "source_url": "https://www.metmuseum.org/perspectives/accordion-book-il-sung-na",
+    "source_title": "大都会艺术博物馆 · 混搭折页书",
+    "source_type": "craft_tutorial",
+    "source_note": "参考八格折页与头、身体、腿部三层可换的角色设计。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-106",
+    "name": "压哨进球手翻本",
+    "category": "绘画手作",
+    "gift_type": "diy",
+    "cost": 22,
+    "price": 22,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 60,
+    "waiting_note": "无须晾干。",
+    "materials": [
+      "8×12 厘米薄白卡 24 张",
+      "纸夹 1 个",
+      "铅笔和橙色彩铅各 1 支",
+      "封面卡 1 张"
+    ],
+    "steps": [
+      "把所有白卡横放，在左下角编上从 1 到 24 的页码，留出左边 2 厘米夹口。",
+      "把篮筐画在第一张右下方，逐张对齐描摹，让篮筐位置保持不动。",
+      "在第 1、10、18、24 页分别画出出手、最高点、入筐和落下的球。",
+      "补齐中间页，让球在弧顶移动得慢一些，落下时逐渐加大间距。",
+      "统一填橙色，封面写球衣号，左侧夹紧，从右侧试翻。"
+    ],
+    "preservation": "无须晾干。保持纸边平整，随封面套袋。",
+    "allergens": [],
+    "safety_notes": "纸夹由成人操作，夹合时手指避开受力边。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "celebration",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "portable"
+    ],
+    "keywords": [
+      "篮球",
+      "运动",
+      "球迷",
+      "动画",
+      "手翻书",
+      "手绘",
+      "球队"
+    ],
+    "description": "拨动右边书页，篮球从场外飞入篮筐。适合给球友纪念一场投篮，也能画上对方的球衣号。",
+    "risk_notes": "不要把关键画面画在左侧夹口附近，翻动时会被挡住。",
+    "source_url": "https://www.nma.gov.au/learn/diy/animated-flipbook",
+    "source_title": "澳大利亚国家博物馆 · 手翻动画册",
+    "source_type": "craft_tutorial",
+    "source_note": "参考逐页位移、透光描摹与整叠纸夹合的手翻书做法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-107",
+    "name": "星球与光环双面转片",
+    "category": "纸艺玩具",
+    "gift_type": "diy",
+    "cost": 12,
+    "price": 12,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 25,
+    "waiting_note": "无须晾干。",
+    "materials": [
+      "直径 8 厘米浅色圆卡 2 张",
+      "粗纸吸管 1 根",
+      "彩铅 3 支",
+      "双面胶 1 卷"
+    ],
+    "steps": [
+      "在两片圆卡背面各标一条垂直中轴，上缘各点一个定位点。",
+      "第一片正中画一颗直径约 3 厘米的星球。",
+      "第二片只画椭圆光环，中心对准圆心，留出与星球同宽的空隙。",
+      "两张卡图案朝外、上缘对齐，将吸管顺着中轴夹在中间，用双面胶固定。",
+      "轻轻搓动纸柄检查位置，转动时两个图案应当重合。"
+    ],
+    "preservation": "无须晾干。平放硬纸盒，避免压扁纸柄。",
+    "allergens": [],
+    "safety_notes": "在空旷桌面上轻转，和眼睛保持距离，出现不适即停止。",
+    "occasions": [
+      "birthday",
+      "onboarding",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "family",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "low_key"
+    ],
+    "keywords": [
+      "太空",
+      "天文",
+      "星球",
+      "科普",
+      "视觉",
+      "光学",
+      "互动"
+    ],
+    "description": "正面一颗星球，背面一圈星尘。用手指转动纸柄，两面就会在视线里相遇。",
+    "risk_notes": "背面旋转后左右相反，避免写字，轴心偏移会让光环抖动。",
+    "source_url": "https://www.exploratorium.edu/tinkering/projects/two-frame-animation",
+    "source_title": "旧金山探索馆 · 双帧视觉实验",
+    "source_type": "craft_tutorial",
+    "source_note": "参考纸片两面分画图像、沿中轴转动叠景的玩法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-108",
+    "name": "毕业季瀑布拉页相册",
+    "category": "摄影手作",
+    "gift_type": "diy",
+    "cost": 45,
+    "price": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 90,
+    "waiting_note": "双面胶固定后即可试拉。",
+    "materials": [
+      "8×30 厘米卡纸带 1 条",
+      "8×8 厘米照片卡 5 张",
+      "2×12 厘米横纸带 1 条",
+      "12×20 厘米底卡 1 张",
+      "双面胶 1 卷",
+      "尺与笔各 1 支"
+    ],
+    "steps": [
+      "长卡纸带竖放，从顶端量 8、9、10、11、12 厘米，各横压一道折痕。",
+      "把最后一张照片卡粘在顶端 8 厘米的整格，再由下到上逆序安装其余四张。每次只把卡片短边粘到相邻的 1 厘米格，照片下边朝向起量的纸带顶端。",
+      "沿 12 厘米处反折，让余下长带从照片背后垂下。翻转整组方向，使照片正向、固定端在下，拉带从底部伸出。",
+      "底卡上横放横纸带，仅将两端各 2 厘米粘到底卡。把长带从横带下穿过，照片组在横带上方。",
+      "把 8 厘米整格的自由端固定在横带正中，保持背后长带可滑动，缓缓试拉并标出停止线。"
+    ],
+    "preservation": "双面胶固定后即可试拉。平放于硬纸袋，不要在翻页时折压拉带。",
+    "allergens": [],
+    "safety_notes": "只用获准分享的照片副本，敏感人物可换成物件和建筑。",
+    "occasions": [
+      "graduation",
+      "birthday",
+      "celebration",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "memory",
+      "distinctive"
+    ],
+    "keywords": [
+      "毕业季",
+      "合照",
+      "拉页",
+      "相册",
+      "校园",
+      "摄影",
+      "友情"
+    ],
+    "description": "轻拉纸尾，五张校园瞬间会依次翻过，适合用食堂、图书馆、操场等日常画面讲一段同窗故事。",
+    "risk_notes": "用废卡先打样，横带涂满胶会令拉带卡死。",
+    "source_url": "https://harn.ufl.edu/resources/adventures-with-bookmaking/",
+    "source_title": "佛罗里达大学哈恩艺术博物馆 · 创意装帧",
+    "source_type": "craft_tutorial",
+    "source_note": "参考拉带、等距折痕与重叠卡片组成的瀑布书机关。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-109",
+    "name": "开门见喜乔迁卡",
+    "category": "立体贺卡",
+    "gift_type": "diy",
+    "cost": 9,
+    "price": 9,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 25,
+    "waiting_note": "纸胶带无须晾干，笔迹干后合起。",
+    "materials": [
+      "浅色 A4 卡纸 1 张",
+      "彩笔 3 支",
+      "圆头手工剪 1 把",
+      "5×7 厘米门形色纸 1 片",
+      "纸胶带 1 卷"
+    ],
+    "steps": [
+      "把 A4 卡纸左右对折，在正面画带三角屋顶的房子，让左墙贴着折边。",
+      "保持左侧连着，只修出屋顶和右墙轮廓。",
+      "画一个坐在门口的小动物和一盆绿植，留出打开小门的空间。",
+      "用纸胶带把门形色纸的左侧固定在图案旁，让它能盖住小动物，试着开合。",
+      "在内页留一句具体祝愿，例如“愿你从明天起，晒到窗边第一束光”。"
+    ],
+    "preservation": "纸胶带无须晾干，笔迹干后合起。放入略大的信封，以免门角勾住封口。",
+    "allergens": [],
+    "safety_notes": "只画想象中的空间，不写新居地址或门锁信息。",
+    "occasions": [
+      "housewarming",
+      "family",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "home"
+    ],
+    "keywords": [
+      "乔迁",
+      "搬家",
+      "房子",
+      "门窗",
+      "贺卡",
+      "新居"
+    ],
+    "description": "翻开门看到一只打盹的猫或一张小餐桌，祝新家的第一个周末过得舒心。",
+    "risk_notes": "房子轮廓要留足相连折边，剪断时可改用纸胶带连接。",
+    "source_url": "https://georgiamuseum.org/art-at-home/paper-houses/",
+    "source_title": "佐治亚大学艺术博物馆 · 纸房子",
+    "source_type": "craft_tutorial",
+    "source_note": "参考保留折边的房屋形卡片与可以打开的门窗。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-110",
+    "name": "跃起的羽毛球立体卡",
+    "category": "立体贺卡",
+    "gift_type": "diy",
+    "cost": 14,
+    "price": 14,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 35,
+    "waiting_note": "把卡片半开静置约 20 分钟，胶干再翻。",
+    "materials": [
+      "A5 内页和封面卡各 1 张",
+      "白色小卡 1 张",
+      "圆头手工剪 1 把",
+      "胶棒 1 支",
+      "尺和彩笔各 1 套"
+    ],
+    "steps": [
+      "两张 A5 卡各沿短边对齐对折，把内页折线横放。",
+      "从内页折边中央向内剪两条长 2 厘米、相距 2 厘米的平行短口。",
+      "连接两个短口末端做折痕，打开内页把中间的小纸台反折推入。",
+      "画球场边线和球网，再把一枚 4 厘米高的纸羽毛球贴到纸台朝前的一面。",
+      "试合后将内页其余部分粘到封面上，纸台下方留空，写下约球日期。"
+    ],
+    "preservation": "把卡片半开静置约 20 分钟，胶干再翻。合拢后装进硬纸信封。",
+    "allergens": [],
+    "safety_notes": "纸球宜圆润，别在折边加硬质配件。",
+    "occasions": [
+      "birthday",
+      "celebration",
+      "thank_you",
+      "graduation"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "distinctive"
+    ],
+    "keywords": [
+      "羽毛球",
+      "打球",
+      "球友",
+      "运动",
+      "比赛",
+      "立体卡",
+      "球场"
+    ],
+    "description": "送给常约球的搭档。摊开卡片，纸球立在球网上方，背后可以写下一场约球邀请。",
+    "risk_notes": "球太大合拢会探出卡外，粘封面前先试合一次。",
+    "source_url": "https://maam.massart.edu/animate-with-pop-up",
+    "source_title": "麻省艺术与设计学院美术馆 · 弹起式纸卡",
+    "source_type": "craft_tutorial",
+    "source_note": "参考在内折边做两段平行切口、折出纸台并安装角色的机关。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-111",
+    "name": "窗台猫咪翻盖贺卡",
+    "category": "纸艺贺卡",
+    "gift_type": "diy",
+    "cost": 10,
+    "price": 10,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 30,
+    "waiting_note": "彩铅画完即可装袋。",
+    "materials": [
+      "10×24 厘米浅色卡纸 1 张",
+      "彩铅 4 支",
+      "直尺 1 把",
+      "信封 1 个"
+    ],
+    "steps": [
+      "竖放卡纸，从顶端量 8 厘米，沿横线把上段向下折成翻盖。",
+      "翻盖合起后，在外侧画垂下来的窗帘，剩下的下段画窗台与一截猫尾巴。",
+      "定位尾巴接点，翻开上盖，在刚才被遮住的区域接着画猫与花纹。",
+      "在上盖内侧写一个家人熟悉的小梗，开合核对图案衔接。",
+      "背面写日期和称呼，合起放入信封。"
+    ],
+    "preservation": "彩铅画完即可装袋。不折压翻盖以外的位置。",
+    "allergens": [],
+    "safety_notes": "采用自己的插画，朋友发来的私密照片只作本人同意的参考。",
+    "occasions": [
+      "birthday",
+      "holiday",
+      "family",
+      "thank_you"
+    ],
+    "relations": [
+      "partner",
+      "family",
+      "friend",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "portable"
+    ],
+    "keywords": [
+      "猫咪",
+      "宠物",
+      "节日",
+      "圣诞",
+      "卡片",
+      "彩铅"
+    ],
+    "description": "按对方家猫的花色画一个躲在窗帘后的小脑袋，揭开窗帘才看见祝福。",
+    "risk_notes": "若不了解对方宠物近况，可改画喜欢的风景，避免勾起难过的回忆。",
+    "source_url": "https://www.vam.ac.uk/articles/make-a-beatrix-potter-christmas-card",
+    "source_title": "维多利亚与艾尔伯特博物馆 · 折页节庆卡",
+    "source_type": "craft_tutorial",
+    "source_note": "参考翻盖遮住画面、打开后揭晓内容的结构，图案为自行设计。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-112",
+    "name": "交织色块桌面笔记垫",
+    "category": "编纸手作",
+    "gift_type": "diy",
+    "cost": 23,
+    "price": 23,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 40,
+    "waiting_note": "双面胶固定，无须晾干。",
+    "materials": [
+      "20×16 厘米底卡 1 张",
+      "16×12 厘米厚纸 1 张",
+      "1×16 厘米对比色纸条 10 根",
+      "双面胶 1 卷",
+      "尺与圆头手工剪各 1 把"
+    ],
+    "steps": [
+      "厚纸长边横放，上下对折。在折边每隔 1 厘米剪一条平行短口，离外缘 1 厘米停下，左右均留边。",
+      "打开纸片，使切口竖直。第一条横纸沿相邻竖条一上一下交替穿过。",
+      "第二条反向穿，逐条推紧，最后把两端压在边框上。",
+      "用双面胶固定纸条边缘，将编片居中贴到底卡。",
+      "在上下空边写星期和姓名缩写，配上自己的便签本试放。"
+    ],
+    "preservation": "双面胶固定，无须晾干。平铺使用，避免沾水，勿用作杯垫。",
+    "allergens": [],
+    "safety_notes": "桌面上的纸垫不要盖住设备散热口。",
+    "occasions": [
+      "onboarding",
+      "graduation",
+      "thank_you",
+      "housewarming"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "home",
+      "low_key"
+    ],
+    "keywords": [
+      "桌搭",
+      "文具",
+      "办公",
+      "笔记",
+      "手账",
+      "编纸",
+      "书桌"
+    ],
+    "description": "将部门色或毕业班配色编成一块小垫，垫在便签本下，也给新工位留一处醒目的记事区。",
+    "risk_notes": "编片有凹凸纹理，写单张纸时应先垫硬本。",
+    "source_url": "https://maam.massart.edu/weaving-with-paper?type=news",
+    "source_title": "麻省艺术与设计学院美术馆 · 纸条编织",
+    "source_type": "craft_tutorial",
+    "source_note": "参考纸质经纬条交替挑压与局部变换编法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-113",
+    "name": "小狐狸拆信套装",
+    "category": "纸艺文具",
+    "gift_type": "diy",
+    "cost": 16,
+    "price": 16,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 35,
+    "waiting_note": "无须晾干。",
+    "materials": [
+      "18 厘米正方形彩纸 3 张",
+      "9×6 厘米信卡 3 张",
+      "彩笔 2 支",
+      "点状可移胶 9 枚"
+    ],
+    "steps": [
+      "将一张方纸摆成菱形，把信卡横放在纸中心，四周预留约半厘米松量。",
+      "按信卡轮廓依次向内折左右两角，取出信卡。",
+      "向上折底角，只把底角与左右翼重叠处用两枚胶点固定。",
+      "贴近信卡上方折下顶角，在顶盖画狐狸鼻尖，信封主体画胡须。",
+      "塞入信卡试抽，另配一枚备用封口胶，重复做出另外两只。"
+    ],
+    "preservation": "无须晾干。信封分别平放，胶点保留离型纸。",
+    "allergens": [],
+    "safety_notes": "留白给收件人使用，不预填住址或电话。",
+    "occasions": [
+      "thank_you",
+      "graduation",
+      "onboarding",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "portable"
+    ],
+    "keywords": [
+      "书信",
+      "文具",
+      "手账",
+      "信封",
+      "感谢",
+      "纸艺",
+      "狐狸"
+    ],
+    "description": "把三只狐狸信封分别留作答谢、报平安和约下次见面的回信，适合爱写信的朋友。",
+    "risk_notes": "适合当面递送，若要寄出请另套符合邮寄要求的外封。",
+    "source_url": "https://halsey.charleston.edu/learn-blog/art-activity-mail-art-envelope/",
+    "source_title": "查尔斯顿学院哈尔西当代艺术研究所 · 邮件艺术信封",
+    "source_type": "craft_tutorial",
+    "source_note": "参考折纸信封加动物图纹的个性化设计。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-114",
+    "name": "专属图案包装纸与名签",
+    "category": "纸艺包装",
+    "gift_type": "diy",
+    "cost": 27,
+    "price": 27,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 45,
+    "waiting_note": "摊开约 20 分钟，待笔迹干透再卷。",
+    "materials": [
+      "50×70 厘米素色包装纸 2 张",
+      "可重复使用的镂空模板 1 片",
+      "水性彩笔 2 支",
+      "纸胶带 1 卷",
+      "空白名签 4 张"
+    ],
+    "steps": [
+      "在纸角描两枚图案，等干后检查有没有透到背面。",
+      "沿一条长边每隔 8 厘米做一个铅笔定位点，摆上模板，用低黏纸胶固定。",
+      "描出主图案，每移一次模板先擦净背面。第二行从两枚图案的中间开始，让上下行错开。",
+      "换一种颜色添加小圆点或缩写，在四张名签上各重画一个主图。",
+      "保留一张整纸，另一张试包一本书，找到图案最完整的一面再定名签位置。"
+    ],
+    "preservation": "摊开约 20 分钟，待笔迹干透再卷。卷在干净的纸筒外，远离潮湿处。",
+    "allergens": [],
+    "safety_notes": "纸下垫废纸，包装时让有颜色的一面朝外。",
+    "occasions": [
+      "birthday",
+      "holiday",
+      "celebration",
+      "thank_you"
+    ],
+    "relations": [
+      "colleague",
+      "friend",
+      "partner",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "low_key"
+    ],
+    "keywords": [
+      "包装",
+      "礼物纸",
+      "吊牌",
+      "图案",
+      "模板",
+      "手账"
+    ],
+    "description": "把对方常画的小星星或乐器图案印成一套礼物纸，拆开后还能留下一枚同图案名签。",
+    "risk_notes": "图案太密会抢走名签的注意力，留一块素面写名字。",
+    "source_url": "https://www.vam.ac.uk/articles/make-your-own-va-inspired-wrapping-paper",
+    "source_title": "维多利亚与艾尔伯特博物馆 · 手作包装纸",
+    "source_type": "craft_tutorial",
+    "source_note": "参考利用模板设计重复图案的包装纸思路。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-115",
+    "name": "城市天际线小版画",
+    "category": "版画手作",
+    "gift_type": "diy",
+    "cost": 52,
+    "price": 52,
+    "prep_days": 2,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 70,
+    "waiting_note": "按颜料说明平放晾干，建议留一夜再装框。",
+    "materials": [
+      "10×15 厘米手工泡沫印版 1 张",
+      "水性版画颜料 1 色",
+      "海绵 1 块",
+      "圆头压线笔 1 支",
+      "A5 版画纸 3 张",
+      "无玻璃纸质画框 1 个"
+    ],
+    "steps": [
+      "选三处高低不同的建筑，先在纸背草绘剪影，去掉招牌文字。",
+      "用圆头笔在印版上轻压屋顶与窗框，检查凹线清楚且没有压穿。",
+      "用海绵薄拍一层颜色，避免把凹线填满。",
+      "把印版扣在纸上，按稳不滑动，从背面均匀轻压后揭下。",
+      "根据试印效果调色量再印两张，挑出线条干净的一张签日期、装入纸框。"
+    ],
+    "preservation": "按颜料说明平放晾干，建议留一夜再装框。避免阳光直晒，纸框背面保持干燥。",
+    "allergens": [],
+    "safety_notes": "使用文具用圆头工具和水性材料，桌面先铺保护纸。",
+    "occasions": [
+      "housewarming",
+      "graduation",
+      "birthday",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "family",
+      "classmate",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "home",
+      "memory"
+    ],
+    "keywords": [
+      "城市",
+      "建筑",
+      "旅行",
+      "版画",
+      "乔迁",
+      "家乡",
+      "风景"
+    ],
+    "description": "选一段对方认得的桥和屋顶，印成可以带去新城市的小画，适合搬家或毕业。",
+    "risk_notes": "印出后左右会相反，地标方位重要时先画镜像草稿。",
+    "source_url": "https://georgiamuseum.org/art-at-home/styrofoam-plate-cityscapes/",
+    "source_title": "佐治亚大学艺术博物馆 · 泡沫版城市风景",
+    "source_type": "craft_tutorial",
+    "source_note": "参考在软版上压出凹线、薄涂颜色后转印城市轮廓。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-116",
+    "name": "手冲角落单版画",
+    "category": "版画手作",
+    "gift_type": "diy",
+    "cost": 39,
+    "price": 39,
+    "prep_days": 2,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 50,
+    "waiting_note": "平放晾至颜料彻底干透，装袋前留一夜。",
+    "materials": [
+      "平整铝箔绘画板 1 块",
+      "A5 厚纸 3 张",
+      "可水洗水粉颜料 3 色",
+      "平头画笔 1 支",
+      "纸胶带 1 卷",
+      "纸质画托 1 个"
+    ],
+    "steps": [
+      "把两三件空器具排成高低错落的一组，先用纸勾出大概轮廓。",
+      "在四边包好胶带的箔面上，用两种颜色画出壶与滤杯的色块。",
+      "添一笔桌面和阴影，趁颜料仍湿，将纸从一侧缓慢覆上。",
+      "用手掌轻抚纸背，揭起一角确认图案已转印，再把整张纸提起。",
+      "待干后在下方写上这段日常的时间，放入画托。"
+    ],
+    "preservation": "平放晾至颜料彻底干透，装袋前留一夜。用硬纸夹保存，颜料面不要直接贴塑料膜。",
+    "allergens": [],
+    "safety_notes": "用预包边绘画板，器具只作观察对象，远离颜料。",
+    "occasions": [
+      "birthday",
+      "housewarming",
+      "thank_you",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "home"
+    ],
+    "keywords": [
+      "咖啡",
+      "手冲咖啡",
+      "咖啡器具",
+      "静物",
+      "绘画",
+      "版画",
+      "桌搭"
+    ],
+    "description": "只借用滤杯、手冲壶和分享壶的轮廓，把每天熟悉的冲煮角落做成一张小画。",
+    "risk_notes": "单版画每次效果不同，颜色过稀会积成水珠，可先小面积试印。",
+    "source_url": "https://georgiamuseum.org/art-at-home/foil-print-still-life/",
+    "source_title": "佐治亚大学艺术博物馆 · 铝箔静物印画",
+    "source_type": "craft_tutorial",
+    "source_note": "参考先摆静物、在平整箔面绘画，再趁湿转印到纸上的方法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-117",
+    "name": "私人图书角藏书票",
+    "category": "版画手作",
+    "gift_type": "diy",
+    "cost": 36,
+    "price": 36,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 60,
+    "waiting_note": "先平放约 30 分钟，印色干透再叠放。",
+    "materials": [
+      "4 厘米方形手工泡沫片 2 块",
+      "圆头压线笔 1 支",
+      "描图纸 1 张",
+      "小木块 1 个",
+      "双面胶 1 卷",
+      "水性印台 1 个",
+      "6×9 厘米空白纸票 7 张"
+    ],
+    "steps": [
+      "设计一个代表对方的图案，例如一座山和一轮月，避免使用正式姓名印。",
+      "先画在描图纸上，再把图翻到背面，紧贴泡沫片。",
+      "沿图案轻压凹线，取下描图纸检查线条，把泡沫片贴在木块平面。",
+      "用水性印台试盖一张，观察方向与线条，再在六张票上逐一压印。",
+      "等干后在图案下方写“读于”和日期空格，装成一套。"
+    ],
+    "preservation": "先平放约 30 分钟，印色干透再叠放。附纸袋独立保存，夹用前试蹭是否掉色。",
+    "allergens": [],
+    "safety_notes": "选平整木块，用装饰图案，不复制机构印章或签名。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "mentor",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "traditional"
+    ],
+    "keywords": [
+      "读书",
+      "藏书票",
+      "书店",
+      "篆印",
+      "图书",
+      "印章",
+      "书法"
+    ],
+    "description": "适合喜欢整理书架的人。一枚自创图案配六张小票，夹进书里就能标记是哪年读到的。",
+    "risk_notes": "藏书票别直接粘在珍贵书本上，慎用可能透色的纸。",
+    "source_url": "https://education.asianart.org/resources/make-your-own-seal-script-stamp/",
+    "source_title": "旧金山亚洲艺术博物馆 · 自制篆印",
+    "source_type": "craft_tutorial",
+    "source_note": "参考泡沫印面、文字反向处理与将印记盖到卡纸上的方法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-118",
+    "name": "一枝春日手绘小挂轴",
+    "category": "绘画手作",
+    "gift_type": "diy",
+    "cost": 55,
+    "price": 55,
+    "prep_days": 2,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 90,
+    "waiting_note": "预留一夜干燥与整平时间。",
+    "materials": [
+      "12×24 厘米画纸 1 张",
+      "18×40 厘米装饰衬纸 1 张",
+      "长 22 厘米圆头细木杆 2 根",
+      "棉绳 40 厘米",
+      "水性画笔 2 支",
+      "双面胶 1 卷"
+    ],
+    "steps": [
+      "在画纸下部画出斜向枝条，用第二种颜色点出小芽，在上方留出呼吸空间。",
+      "等画面干透，将画心摆在衬纸正中，确认上下左右留边均衡。",
+      "固定画心四边，把衬纸上下各约 4 厘米折到背面，分别包住一根木杆粘牢。",
+      "把棉绳两端固定在上杆两头，试挂在低处，调整画面水平。",
+      "收起后在背面写赠语，附一张挂放提示。"
+    ],
+    "preservation": "预留一夜干燥与整平时间。轻卷在宽纸筒外或平放，勿折画心。",
+    "allergens": [],
+    "safety_notes": "使用无毛刺的轻质圆杆，悬挂点避开床头和儿童活动区。",
+    "occasions": [
+      "holiday",
+      "housewarming",
+      "thank_you",
+      "family"
+    ],
+    "relations": [
+      "mentor",
+      "family",
+      "friend",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "traditional",
+      "home"
+    ],
+    "keywords": [
+      "国画",
+      "书法",
+      "水墨",
+      "画画",
+      "卷轴",
+      "桌搭",
+      "春节"
+    ],
+    "description": "给喜欢书画或刚搬家的人画一枝春芽，墙上占地不大，落款可以写送出的节气。",
+    "risk_notes": "先了解对方能否悬挂，租房不便固定时可改为平放展示。",
+    "source_url": "https://education.asianart.org/resources/create-your-own-hanging-scroll-and-name-seal/",
+    "source_title": "旧金山亚洲艺术博物馆 · 手制挂轴",
+    "source_type": "craft_tutorial",
+    "source_note": "参考将画心贴在衬纸中央、上下包杆并在顶端系挂绳的做法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-119",
+    "name": "出发那天的天空三联画",
+    "category": "水彩手作",
+    "gift_type": "diy",
+    "cost": 64,
+    "price": 64,
+    "prep_days": 2,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 75,
+    "waiting_note": "每层彻底干透再叠色，完成后平放一夜。",
+    "materials": [
+      "10×15 厘米水彩纸 3 张",
+      "水彩颜料 4 色",
+      "平头笔和细笔各 1 支",
+      "清水杯 1 个",
+      "纸胶带 1 卷",
+      "三联纸画托 1 个"
+    ],
+    "steps": [
+      "把三张纸横向排开，用纸胶带留出同宽白边，铅笔轻点同一高度的地平线。",
+      "先给第一张的天空刷清水，纸面发亮但不积水时点入晨光颜色。",
+      "另外两张分别晕染晚霞和夜色，让相邻两幅共用一种过渡色。",
+      "等三张全干，用细笔在干纸上画相连的山脊或屋顶剪影。",
+      "揭去纸胶，对齐地平线固定进画托，在画背标记三个时刻。"
+    ],
+    "preservation": "每层彻底干透再叠色，完成后平放一夜。避光干燥处展示，分装时夹一层干净衬纸。",
+    "allergens": [],
+    "safety_notes": "水杯与饮用容器分开，颜料按标签使用。",
+    "occasions": [
+      "graduation",
+      "onboarding",
+      "birthday",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "classmate",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "memory",
+      "home"
+    ],
+    "keywords": [
+      "水彩",
+      "天空",
+      "旅行",
+      "徒步",
+      "摄影",
+      "风景画",
+      "毕业"
+    ],
+    "description": "从一次旅行的清晨、傍晚和入夜各选一组颜色。三幅画排在一起，就能认出那一天。",
+    "risk_notes": "湿纸会自然扩散，先用废纸试色，不必追求与照片完全一致。",
+    "source_url": "https://www.okeeffemuseum.org/resources/learning-activity-exploring-watercolor-with-different-techniques/",
+    "source_title": "乔治亚·欧姬芙博物馆 · 水彩技法探索",
+    "source_type": "craft_tutorial",
+    "source_note": "参考湿纸上晕染与干纸上刻画的不同效果。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-120",
+    "name": "云层藏字祝福明信片",
+    "category": "水彩手作",
+    "gift_type": "diy",
+    "cost": 21,
+    "price": 21,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 30,
+    "waiting_note": "平放约 40 分钟，以背面摸不到潮气为准。",
+    "materials": [
+      "白色厚水彩明信片 3 张",
+      "白色蜡笔 1 支",
+      "蓝色水彩 1 盒",
+      "宽画笔 1 支",
+      "清水杯 1 个"
+    ],
+    "steps": [
+      "先在第一张角落用白蜡笔压出一段短线，刷淡蓝试验留白。",
+      "在第二张正面写短句，例如“多谢那盏灯”，斜对光线检查笔画。",
+      "给字旁添几朵小云，用宽笔蘸淡蓝从一侧轻刷到另一侧。",
+      "趁湿让深浅两种蓝自然相接，欣赏显出的字，不要来回擦。",
+      "晾干后在背面补上具体感谢，第三张留作备用或重写。"
+    ],
+    "preservation": "平放约 40 分钟，以背面摸不到潮气为准。避免重压或高温，以免蜡层擦到别的纸。",
+    "allergens": [],
+    "safety_notes": "水彩只用于纸面，桌面垫纸，笔洗单独使用。",
+    "occasions": [
+      "thank_you",
+      "birthday",
+      "graduation",
+      "holiday"
+    ],
+    "relations": [
+      "mentor",
+      "friend",
+      "colleague",
+      "classmate",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "distinctive"
+    ],
+    "keywords": [
+      "明信片",
+      "隐藏留言",
+      "蜡笔",
+      "水彩",
+      "祝福",
+      "贺卡"
+    ],
+    "description": "正面看似一片蓝天，细看能读到留白的短句。适合把一句感谢藏进云层里。",
+    "risk_notes": "细字和浅痕不易读，先试显色，重要内容在背面另写清楚。",
+    "source_url": "https://harn.ufl.edu/resources/watercolor-resist-painting/",
+    "source_title": "佛罗里达大学哈恩艺术博物馆 · 水彩防染画",
+    "source_type": "craft_tutorial",
+    "source_note": "参考白色蜡笔绘制文字后用水彩显影的方式。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-121",
+    "name": "散步拾纹自然观察卡",
+    "category": "拓印手作",
+    "gift_type": "diy",
+    "cost": 17,
+    "price": 17,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 40,
+    "waiting_note": "胶干后约 20 分钟再叠放，视实际情况延长。",
+    "materials": [
+      "已确认可接触的干燥落叶 4 片",
+      "薄纸 4 张",
+      "A6 空白卡 4 张",
+      "粗蜡笔 2 支",
+      "胶棒 1 支",
+      "铅笔 1 支"
+    ],
+    "steps": [
+      "选叶脉凸起、表面干燥的落叶，轻拂浮尘。",
+      "叶背向上放平，盖一张薄纸，一手按住边缘防滑。",
+      "把蜡笔侧放，沿同一方向轻擦，叶脉显出后换一色补边。",
+      "每张拓纹贴到一张卡上，背面记月份、天气和一个观察。",
+      "按叶形从圆到尖排好，不附原叶，用纸条环绕固定。"
+    ],
+    "preservation": "胶干后约 20 分钟再叠放，视实际情况延长。薄纸隔开各张拓纹，远离热源。",
+    "allergens": [],
+    "safety_notes": "不采摘、不碰不明植物。对植物敏感时改用瓦楞纸或编纹垫拓印。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "family",
+      "graduation"
+    ],
+    "relations": [
+      "family",
+      "friend",
+      "partner",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "memory",
+      "portable"
+    ],
+    "keywords": [
+      "植物",
+      "自然",
+      "徒步",
+      "散步",
+      "叶脉",
+      "拓印",
+      "观察",
+      "日记"
+    ],
+    "description": "沿同一条散步路线收集四种纹理，背后写下相遇的月份。成品只保留拓纹，不夹带叶片。",
+    "risk_notes": "无法确认树种就描述形状，不写未经核实的学名。",
+    "source_url": "https://www.grinnell.edu/campus-life/arts-culture/museum/educational-resources/textures-nature",
+    "source_title": "格林内尔学院美术馆 · 自然纹理",
+    "source_type": "craft_tutorial",
+    "source_note": "参考将纸覆盖在叶片上拓纹，并以简短观察记录补充画面。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-122",
+    "name": "水面游鱼透色撕纸画",
+    "category": "拼贴手作",
+    "gift_type": "diy",
+    "cost": 29,
+    "price": 29,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 55,
+    "waiting_note": "平放约 30 分钟，贴合牢固后再立起。",
+    "materials": [
+      "A5 白底卡 1 张",
+      "蓝绿半透明薄纸 3 张",
+      "橙色与白色薄纸各 1 张",
+      "胶棒 1 支",
+      "细笔 1 支",
+      "桌面纸画架 1 个"
+    ],
+    "steps": [
+      "在底卡上轻画一条弧形游动路线，预留鱼头和尾巴的位置。",
+      "用手撕出长短不一的蓝绿纸条，交叠铺成波纹，再少量点胶。",
+      "分别撕出鱼身、尾鳍和小块白色高光，从下至上叠好。",
+      "添上眼睛与两三圈涟漪，用一条浅色纸略盖住尾巴，做出潜入水面的效果。",
+      "检查起翘处，待干后立在纸画架上。"
+    ],
+    "preservation": "平放约 30 分钟，贴合牢固后再立起。避开直射光和水源，不放在鱼缸边沿。",
+    "allergens": [],
+    "safety_notes": "薄纸容易掉色，用干手操作并及时收好碎纸。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "holiday",
+      "celebration"
+    ],
+    "relations": [
+      "family",
+      "friend",
+      "partner",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "home",
+      "distinctive"
+    ],
+    "keywords": [
+      "金鱼",
+      "水族",
+      "撕纸",
+      "拼贴",
+      "手绘",
+      "乔迁",
+      "鱼缸"
+    ],
+    "description": "为爱看鱼的人做一幅不用维护的小池塘，薄纸重叠的地方自然变成水波阴影。",
+    "risk_notes": "胶涂太多会令薄纸起皱，先干摆再从大块开始点粘。",
+    "source_url": "https://education.asianart.org/resources/teamlab-inspired-chigiri-e/",
+    "source_title": "旧金山亚洲艺术博物馆 · 撕纸拼画",
+    "source_type": "craft_tutorial",
+    "source_note": "参考手撕薄纸并从背景向前景逐层叠色的做法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-123",
+    "name": "口袋里的远山摄影拼贴",
+    "category": "摄影手作",
+    "gift_type": "diy",
+    "cost": 49,
+    "price": 49,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 65,
+    "waiting_note": "平压约 40 分钟，胶干透再装框。",
+    "materials": [
+      "A4 自摄影背景副本 1 张",
+      "背包、山景、云层照片副本各 1 张",
+      "A4 厚卡 1 张",
+      "圆头手工剪 1 把",
+      "胶棒 1 支",
+      "纸画框 1 个"
+    ],
+    "steps": [
+      "将背景副本贴到厚卡上，挑出一只画面足够大的背包。",
+      "顺轮廓分离山峰和背包，将背包前袋另外留作最上层。",
+      "先摆背包，再摆山峰，最后把前袋盖到山脚，调整大小让山看起来从口袋里冒出。",
+      "在山顶添一小片云，拍下试排位置，依次从背景向前粘好。",
+      "背面写照片拍摄的两段旅程，标明这是创作拼贴，装入纸框。"
+    ],
+    "preservation": "平压约 40 分钟，胶干透再装框。避光平放或立放，避免潮湿卷边。",
+    "allergens": [],
+    "safety_notes": "只用自摄或获准改作的副本，别剪原版照片。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "celebration",
+      "housewarming"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "classmate",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "memory",
+      "distinctive"
+    ],
+    "keywords": [
+      "摄影",
+      "蒙太奇",
+      "登山",
+      "旅行",
+      "露营",
+      "相框",
+      "风景"
+    ],
+    "description": "把对方拍过的一座山放进旅行背包的口袋。两段不同旅程可以在一幅画里相遇。",
+    "risk_notes": "用清楚的创作说明避免将合成图误作真实拍摄地点。",
+    "source_url": "https://www.bmoa.org/art-project-surreal-photomontage",
+    "source_title": "贝克斯菲尔德艺术博物馆 · 超现实摄影蒙太奇",
+    "source_type": "craft_tutorial",
+    "source_note": "参考从照片中选择背景与不同尺度物象，重组为想象场景。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-124",
+    "name": "一首歌的双色唱片封套",
+    "category": "纸艺文具",
+    "gift_type": "diy",
+    "cost": 18,
+    "price": 18,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 35,
+    "waiting_note": "双面胶无须晾干。",
+    "materials": [
+      "12 厘米方形深色卡 2 张",
+      "浅色卡纸 1 张",
+      "直径 10 厘米圆卡 1 张",
+      "窄双面胶 1 卷",
+      "圆头手工剪和笔各 1 件"
+    ],
+    "steps": [
+      "选一首共同熟悉的歌，画几根代表节拍长短的竖线作草稿。",
+      "用浅色纸做圆片和短条，在一张深卡正面排成强弱不一的节奏，留下深色间隙。",
+      "固定几何图形，再把两张深卡沿左、右、下三边用窄胶相连，上口不粘。",
+      "圆卡一面画同色圆心，背面写三首歌的曲名与一段共同回忆。",
+      "把圆卡插回封套，轻晃检查是否容易滑落。"
+    ],
+    "preservation": "双面胶无须晾干。纸套保持干燥，圆卡不要长时间弯折。",
+    "allergens": [],
+    "safety_notes": "使用原创封面，记录曲名即可，不复制歌词或专辑图片。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "partner",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "portable"
+    ],
+    "keywords": [
+      "音乐",
+      "听歌",
+      "乐队",
+      "播放列表",
+      "唱片",
+      "拼贴",
+      "几何设计"
+    ],
+    "description": "给爱分享音乐的朋友做一只迷你纸封套，抽出的圆卡背面是你陪他听过的三首歌。",
+    "risk_notes": "这是纸质歌单，赠送时讲清用途，不用它收纳实际唱片。",
+    "source_url": "https://georgiamuseum.org/art-at-home/two-color-collage/",
+    "source_title": "佐治亚大学艺术博物馆 · 双色拼贴",
+    "source_type": "craft_tutorial",
+    "source_note": "参考只用两色与大小不同的几何形状组织画面。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-125",
+    "name": "故乡山色分层风景卡",
+    "category": "拼贴手作",
+    "gift_type": "diy",
+    "cost": 20,
+    "price": 20,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 50,
+    "waiting_note": "待胶层黏稳后平压约半小时。",
+    "materials": [
+      "13×18 厘米浅色卡 1 张",
+      "深浅不同的彩纸 4 张",
+      "蜡笔 3 支",
+      "圆头手工剪 1 把",
+      "胶棒 1 支"
+    ],
+    "steps": [
+      "选择熟悉的远景，把山脊、山腰和近处树丛各概括为一条轮廓线。",
+      "用浅色画短线表示远山雾气，用深色点和圈表示近处树叶。",
+      "把画好纹理的纸顺着轮廓分成高低不同的三层，放到底卡上试排。",
+      "先贴最高最浅的远山，再贴山腰和树丛，留出足够的天空。",
+      "用一块亮色纸点出路口，背面写下最想一起再走的那条路。"
+    ],
+    "preservation": "待胶层黏稳后平压约半小时。夹在干净衬纸之间保存，避免摩擦蜡笔表面。",
+    "allergens": [],
+    "safety_notes": "选公共风景作参考，避开能定位家庭住址的细节。",
+    "occasions": [
+      "graduation",
+      "onboarding",
+      "family",
+      "holiday"
+    ],
+    "relations": [
+      "family",
+      "friend",
+      "colleague",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "memory",
+      "portable"
+    ],
+    "keywords": [
+      "山景",
+      "家乡",
+      "旅行",
+      "远行",
+      "老家",
+      "风景",
+      "拼贴"
+    ],
+    "description": "送给准备离开熟悉城市的人，把老家天际线、树林和路口压进一张可以随行的风景卡。",
+    "risk_notes": "景物越近颜色越重，遮挡太多会失去远山层次。",
+    "source_url": "https://georgiamuseum.org/art-at-home/layered-paper-landscapes/",
+    "source_title": "佐治亚大学艺术博物馆 · 叠纸风景",
+    "source_type": "craft_tutorial",
+    "source_note": "参考先画重复纹理后分层剪贴，表现树木、山坡和天空的远近。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-126",
+    "name": "中秋四面月相纸灯摆件",
+    "category": "节令纸艺",
+    "gift_type": "diy",
+    "cost": 28,
+    "price": 28,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 45,
+    "waiting_note": "纸面笔迹干后再折合，约等 15 分钟。",
+    "materials": [
+      "34×14 厘米半透明描图纸 1 张",
+      "1×14 厘米纸板条 4 根",
+      "银色和深蓝彩笔各 1 支",
+      "双面胶 1 卷",
+      "直尺 1 把"
+    ],
+    "steps": [
+      "横放描图纸，沿长边依次量 8、16、24、32 厘米并做竖折痕，最后 2 厘米作粘口。",
+      "在四个等宽面上按同一高度分别画月形或归舟，底端连成一条水线。",
+      "在各面内侧靠折线处粘一根纸板条，避开画面中央。",
+      "沿折线围成方筒，把粘口固定在第一面背后，上下保持敞开。",
+      "放到平整桌面，检查四角直立，在底边注明“纯纸装饰”。"
+    ],
+    "preservation": "纸面笔迹干后再折合，约等 15 分钟。摆在有自然光的干燥位置，避免挤压。",
+    "allergens": [],
+    "safety_notes": "仅作纸摆件，不放蜡烛、灯泡、电源或发热物品。",
+    "occasions": [
+      "holiday",
+      "housewarming",
+      "family"
+    ],
+    "relations": [
+      "family",
+      "friend",
+      "colleague",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "traditional",
+      "home"
+    ],
+    "keywords": [
+      "中秋",
+      "月亮",
+      "月相",
+      "灯笼",
+      "纸艺",
+      "天文",
+      "家居"
+    ],
+    "description": "在四面分别画弯月、半月、满月和归舟，转一下，就能换一幅窗前的夜景。",
+    "risk_notes": "切勿把它当照明灯使用，运输时可先留粘口不封，附组装说明。",
+    "source_url": "https://education.asianart.org/resources/fire-wrapped-in-paper-make-your-own-paper-lantern/",
+    "source_title": "旧金山亚洲艺术博物馆 · 自制纸灯笼",
+    "source_type": "craft_tutorial",
+    "source_note": "参考四面折合与纸板加固的纸灯笼结构，本案只制作无光源摆件。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-127",
+    "name": "两面风景手绘纸扇",
+    "category": "传统纸艺",
+    "gift_type": "diy",
+    "cost": 19,
+    "price": 19,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 40,
+    "waiting_note": "粘合后平放约 20 分钟，干透再折。",
+    "materials": [
+      "薄彩纸 40×18 厘米 2 张",
+      "彩铅 4 支",
+      "胶棒 1 支",
+      "宽纸胶带 20 厘米",
+      "直尺 1 把"
+    ],
+    "steps": [
+      "将两张彩纸横放，一张画简化山线，另一张画海浪，底边各空出 4 厘米。",
+      "让画面朝外，对齐两张纸的背面，薄薄粘合边缘。",
+      "等胶干后，从短边开始每 1 厘米正反交替折到末尾，逐条压平。",
+      "把底部 4 厘米捏紧，用纸胶带绕稳成握柄。",
+      "轻拉两边展开扇面，检查图画方向，在握柄末端写年份。"
+    ],
+    "preservation": "粘合后平放约 20 分钟，干透再折。合起用纸环固定，防潮避压。",
+    "allergens": [],
+    "safety_notes": "纸边压平，勿朝人脸快速挥动。",
+    "occasions": [
+      "holiday",
+      "thank_you",
+      "graduation",
+      "family"
+    ],
+    "relations": [
+      "family",
+      "mentor",
+      "friend",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "traditional",
+      "portable"
+    ],
+    "keywords": [
+      "夏天",
+      "扇子",
+      "手绘",
+      "山水",
+      "国风",
+      "旅行",
+      "折纸"
+    ],
+    "description": "一面画山，一面画海，适合在夏日谢师或毕业聚会上作为轻便的小纪念。",
+    "risk_notes": "对方在意扇子谐音或不喜欢此类礼物时，可改赠山水卡。",
+    "source_url": "https://education.asianart.org/resources/decorate-and-fold-a-paper-fan/",
+    "source_title": "旧金山亚洲艺术博物馆 · 装饰与折叠纸扇",
+    "source_type": "craft_tutorial",
+    "source_note": "参考双面绘饰、均匀正反折及用纸带固定握柄的做法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-128",
+    "name": "双色纸莲桌面花",
+    "category": "折纸手作",
+    "gift_type": "diy",
+    "cost": 16,
+    "price": 16,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 50,
+    "waiting_note": "无须晾干。",
+    "materials": [
+      "13×7 厘米折纸 12 张，深粉、浅粉、绿色各 4 张",
+      "棉线 30 厘米",
+      "小纸盒 1 个"
+    ],
+    "steps": [
+      "每张纸沿长边对折再打开，把四角分别向长中线折。",
+      "两条长边也向中线折入，再顺原中线合拢，得到窄长的折件。",
+      "用一绿一浅粉一深粉套成一束，绿色居内，做出四束。",
+      "将四束中点对齐用棉线绑稳，绿色朝下，向四周分开形成八个方向。",
+      "先挑相隔的粉色尖端向中心轻翻，逐层翻出花瓣，最后把绿色叶片向下展开。",
+      "调匀瓣间空隙，用纸盒护住花形。"
+    ],
+    "preservation": "无须晾干。平放在宽松纸盒中，避免花瓣被压扁。",
+    "allergens": [],
+    "safety_notes": "用棉线代替橡皮圈，余线收进花底，不加硬质花芯。",
+    "occasions": [
+      "housewarming",
+      "family",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "family",
+      "mentor",
+      "friend",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "traditional",
+      "flower",
+      "home"
+    ],
+    "keywords": [
+      "莲花",
+      "折纸",
+      "纸花",
+      "桌面",
+      "植物",
+      "荷花",
+      "赏花"
+    ],
+    "description": "用有深浅变化的纸瓣做一朵桌花，适合喜欢花卉、又不想在桌面养护鲜花的人。",
+    "risk_notes": "翻瓣时过度拉扯会撕裂纸角，先从中段松开再翻起。",
+    "source_url": "https://education.asianart.org/resources/fold-a-paper-lotus-flower/",
+    "source_title": "旧金山亚洲艺术博物馆 · 折纸莲花",
+    "source_type": "craft_tutorial",
+    "source_note": "参考十二张矩形纸分四束组合、分层翻瓣与展开叶片的折法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-129",
+    "name": "绽放纸花礼盒顶饰",
+    "category": "纸艺包装",
+    "gift_type": "diy",
+    "cost": 18,
+    "price": 18,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 25,
+    "waiting_note": "无须晾干。",
+    "materials": [
+      "15×15 厘米彩色薄纸 8 张",
+      "棉线 40 厘米",
+      "3×55 厘米纸带 1 条",
+      "圆头手工剪 1 把",
+      "双面胶 1 卷"
+    ],
+    "steps": [
+      "把八张薄纸叠齐，从一侧开始以 1.5 厘米为一折正反折完。",
+      "用棉线绑住折扇中心，把两头的尖角修成圆弧。",
+      "展开两侧，逐张提起薄纸，靠近中心的几层立起，外层稍低。",
+      "将棉线余端固定在纸带背面，朝礼盒外侧整理花形。",
+      "量着小礼盒的周长用双面胶接合纸带两端，试试能否整条滑下。"
+    ],
+    "preservation": "无须晾干。套盒时最后安装，携带时在纸花上方留出空间。",
+    "allergens": [],
+    "safety_notes": "不加金属丝和亮粉，避免小零件掉落到礼盒中。",
+    "occasions": [
+      "birthday",
+      "celebration",
+      "holiday",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "partner",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "flower",
+      "distinctive"
+    ],
+    "keywords": [
+      "礼盒",
+      "包装",
+      "纸花",
+      "花球",
+      "派对",
+      "生日",
+      "手工花"
+    ],
+    "description": "把一朵蓬松的纸花绑到可拆卸的纸带上，打开礼盒后还能把整条装饰移到别处。",
+    "risk_notes": "薄纸受潮容易染色，与浅色织物之间加隔纸。",
+    "source_url": "https://georgiamuseum.org/art-at-home/art-at-home-paper-nature-sculptures/",
+    "source_title": "佐治亚大学艺术博物馆 · 薄纸自然雕塑",
+    "source_type": "craft_tutorial",
+    "source_note": "参考多层薄纸叠合、折扇、修边及逐层展开的方法，用软线替代金属固定件。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-130",
+    "name": "骑行路线纸雕桌摆",
+    "category": "立体纸艺",
+    "gift_type": "diy",
+    "cost": 42,
+    "price": 42,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 70,
+    "waiting_note": "双面胶无须晾干。",
+    "materials": [
+      "20×20 厘米硬底卡 1 张",
+      "2×30 厘米彩色纸带 4 条",
+      "双面胶 1 卷",
+      "铅笔和彩笔各 1 支",
+      "深纸盒 1 个"
+    ],
+    "steps": [
+      "把骑行路线简化成三段，用铅笔在底卡上标出起点、桥、坡顶和终点。",
+      "第一条纸带弯成低拱，两端各折出 2 厘米粘脚，分别贴在起点和桥的位置。",
+      "第二条做一个更高的缓弯，一端接上桥面，另一端以小段折成的纸柱托住。",
+      "第三条接到坡顶，顺势弯回终点，固定后用剩下的纸带做路标。",
+      "在路旁写一句难忘的对话，确认最高点低于纸盒内沿再装好。"
+    ],
+    "preservation": "双面胶无须晾干。用有足够高度的纸盒保存，不在上方堆物。",
+    "allergens": [],
+    "safety_notes": "用地标代替具体住址，画的是纪念示意图，不作导航。",
+    "occasions": [
+      "birthday",
+      "celebration",
+      "graduation",
+      "housewarming"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "home"
+    ],
+    "keywords": [
+      "自行车",
+      "骑行",
+      "运动",
+      "旅行",
+      "山路",
+      "立体纸雕",
+      "公路车"
+    ],
+    "description": "让一条弯曲的纸带从平地爬坡、过桥再下山，纪念第一次一起骑完的路线。",
+    "risk_notes": "坡度陡、纸条过长会塌下，先试摆再固定，中段可补纸柱。",
+    "source_url": "https://georgiamuseum.org/art-at-home/kevin-cole-paper-sculptures/",
+    "source_title": "佐治亚大学艺术博物馆 · 纸条立体构成",
+    "source_type": "craft_tutorial",
+    "source_note": "参考卷曲、扭转、弯折纸条并将端点固定在底板上的技法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-131",
+    "name": "花枝对称剪纸窗卡",
+    "category": "传统纸艺",
+    "gift_type": "diy",
+    "cost": 13,
+    "price": 13,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "time_minutes": 35,
+    "waiting_note": "隔一层干净纸平压约 20 分钟，待胶干透。",
+    "materials": [
+      "14 厘米红色正方形纸 2 张",
+      "16 厘米半透明方卡 1 张",
+      "铅笔 1 支",
+      "圆头手工剪 1 把",
+      "胶棒 1 支"
+    ],
+    "steps": [
+      "沿中线把红纸左右对折，折边放在左边。",
+      "从折边画出半朵花和两片侧叶，花心和枝干各留一段较宽的连桥。",
+      "从外缘沿轮廓剪出起伏，保留连桥，只在折边的小段做浅缺口。",
+      "慢慢展开，先看花瓣是否成对，再在几个连接点薄涂胶固定到半透明卡。",
+      "第二张纸留作备用，在卡片下缘写上新年祝福。"
+    ],
+    "preservation": "隔一层干净纸平压约 20 分钟，待胶干透。放在纸套中，勿直接粘住玻璃或家具。",
+    "allergens": [],
+    "safety_notes": "使用圆头手工剪，细小纸屑及时收拾，复杂缝隙可直接画出来。",
+    "occasions": [
+      "holiday",
+      "housewarming",
+      "family",
+      "celebration"
+    ],
+    "relations": [
+      "family",
+      "friend",
+      "colleague",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "traditional",
+      "portable"
+    ],
+    "keywords": [
+      "春节",
+      "新年",
+      "窗花",
+      "剪纸",
+      "国风",
+      "花卉",
+      "对称",
+      "乔迁"
+    ],
+    "description": "给喜欢年节装饰的人留一张可平放的窗花卡，光从纸背透过时能看见对称的花枝。",
+    "risk_notes": "若连桥过细，展开会断。选择简单轮廓，先用备用纸试做。",
+    "source_url": "https://afe.easia.columbia.edu/elementary/china/rscs/paper_cutting.pdf#page=2",
+    "source_title": "哥伦比亚大学东亚教育资源 · 中国剪纸",
+    "source_type": "craft_tutorial",
+    "source_note": "参考纸张对折形成对称轮廓和花卉纹样的范例。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-132",
+    "name": "四色桌面折纸小格",
+    "category": "折纸手作",
+    "gift_type": "diy",
+    "cost": 22,
+    "price": 22,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "time_minutes": 45,
+    "waiting_note": "无须晾干。",
+    "materials": [
+      "24 厘米方形中等厚度彩纸 4 张",
+      "直尺 1 把",
+      "纸质标签 4 枚",
+      "铅笔 1 支"
+    ],
+    "steps": [
+      "把一张方纸沿两条对角线分别折后展开，四个角折到中心。",
+      "在新正方形的横、纵两个方向各压出三等份折线，展开成九宫格，四角仍朝中心。",
+      "拉开上下两个相对的角，保留左右角。沿格线竖起左右侧壁。",
+      "捏拢上侧两个角格，使多出的部分朝内收，把上尖端翻过盒沿覆到底面。下侧重复。",
+      "整理四个角，确认盒底平稳，再用其余三张折好。",
+      "四格并排或拼成方阵，按对方习惯贴上标签。"
+    ],
+    "preservation": "无须晾干。只装干燥轻物，移动时托住盒底。",
+    "allergens": [],
+    "safety_notes": "纸盒不盛液体，不放重物或尖锐物。",
+    "occasions": [
+      "onboarding",
+      "housewarming",
+      "graduation",
+      "birthday"
+    ],
+    "relations": [
+      "colleague",
+      "friend",
+      "classmate",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "home",
+      "low_key"
+    ],
+    "keywords": [
+      "收纳",
+      "文具",
+      "桌搭",
+      "书桌",
+      "折纸",
+      "方盒",
+      "整理"
+    ],
+    "description": "爱做手账的朋友可以把常用贴纸、索引条与小纸片分开收好，四个格子也能单独取走。",
+    "risk_notes": "纸太厚时折角会弹开，先用普通纸练一次再用正式彩纸。",
+    "source_url": "https://buildit-db.sdsu.edu/origami-box/",
+    "source_title": "圣迭戈州立大学图书馆 · 折纸方盒",
+    "source_type": "craft_tutorial",
+    "source_note": "参考正方形纸向中心折角、划分九格、收拢侧边形成盒身的方法。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-201",
+    "name": "拼色棉布发圈",
+    "category": "布艺配饰",
+    "gift_type": "diy",
+    "cost": 15,
+    "price": 15,
+    "time_minutes": 35,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "扎发",
+      "发饰",
+      "运动",
+      "发圈",
+      "余布",
+      "发绳"
+    ],
+    "materials": [
+      "棉布 12×28 厘米两片",
+      "宽 0.6 厘米的包芯松紧带 22 厘米",
+      "针线一套",
+      "穿带器一个"
+    ],
+    "steps": [
+      "两块布短边正面相对，留 1 厘米缝份相接，在布条一端向内折 1 厘米。",
+      "长边正面相对折好，沿长边缝成筒，两端不封。",
+      "翻到正面，固定带尾，把松紧带从筒中穿过。",
+      "趁还没封口试一下松紧，带头重叠 2 厘米缝两遍。",
+      "将布筒毛边塞进已折好的另一端，绕一圈缝合，整理褶皱。"
+    ],
+    "preservation": "不用胶，缝好即可送。冷水轻洗，平铺晾干。",
+    "allergens": [
+      "松紧带可能含天然乳胶"
+    ],
+    "safety_notes": "确认松紧带材质，检查接头不会露出硬线头。",
+    "risk_notes": "细发、厚发需要的圈数不同，先询问常用发圈尺寸。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "low_key",
+      "personal"
+    ],
+    "description": "把两块不同颜色的余布拼在一起，扎起头发时会露出另一种颜色。",
+    "source_url": "https://blog.treasurie.com/how-to-make-a-scrunchie-diy/",
+    "source_title": "TREASURIE · 布艺发圈",
+    "source_type": "craft_tutorial",
+    "source_note": "长条布缝成筒，穿入松紧带后接合开口。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-202",
+    "name": "双面针织运动发带",
+    "category": "布艺配饰",
+    "gift_type": "diy",
+    "cost": 24,
+    "price": 24,
+    "time_minutes": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "运动",
+      "跑步",
+      "瑜伽",
+      "发带",
+      "健身",
+      "头带"
+    ],
+    "materials": [
+      "弹力针织布 60×16 厘米一片",
+      "软尺一把",
+      "针织针与弹力线一套",
+      "布夹四只"
+    ],
+    "steps": [
+      "让布料更能拉伸的方向沿长边，按常用发带周长多留 2 厘米。",
+      "沿长边正面对折，用弹性针迹缝合长边，翻出布筒。",
+      "把接缝移到背面，短边一端折入 1 厘米。",
+      "另一端套入约 1 厘米，先用布夹对好，确认没有扭转。",
+      "缝牢接头，轻拉几次检查针迹是否能随面料伸展。"
+    ],
+    "preservation": "预洗并晾干后再做，成品无需等待固化，运动后单独清洗。",
+    "allergens": [],
+    "safety_notes": "不要用过紧的尺寸或在内侧留装饰硬件。",
+    "risk_notes": "请对方量常用发带的平放长度，按两倍换算周长。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "personal",
+      "practical"
+    ],
+    "description": "一面印花，一面素色，晨跑和日常整理刘海都能用。",
+    "source_url": "https://blog.treasurie.com/how-to-make-a-headband/",
+    "source_title": "TREASURIE · 弹力发带",
+    "source_type": "craft_tutorial",
+    "source_note": "利用面料横向弹性、弹性缝线和布筒接头制作发带。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-203",
+    "name": "双抽绳随身收纳袋",
+    "category": "布艺收纳",
+    "gift_type": "diy",
+    "cost": 18,
+    "price": 18,
+    "time_minutes": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "旅行",
+      "整理",
+      "耳机",
+      "抽绳袋",
+      "随身小物",
+      "桌搭"
+    ],
+    "materials": [
+      "薄棉布 16×22 厘米两片",
+      "细棉绳 42 厘米两根",
+      "针线一套",
+      "穿带器一个"
+    ],
+    "steps": [
+      "把两片布上端两角的侧边各内折 0.5 厘米，固定 4 厘米长。",
+      "上边先折入 0.5 厘米，再折入 2 厘米，沿折边缝出通道。",
+      "两片布正面相对，从通道下沿开始缝两侧和袋底，翻正。",
+      "两根绳分别由左、右侧出发，依次穿过前后两道，各自回到起点。",
+      "绳端两两打结，试拉袋口，确认通道没有被缝住。"
+    ],
+    "preservation": "当天可用。空袋轻洗，完全晾干后再放电子配件。",
+    "allergens": [],
+    "safety_notes": "绳头保持短小，远离婴幼儿。",
+    "risk_notes": "单层布袋不防撞、不防水，耳机宜先装入硬壳。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "holiday",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate",
+      "partner",
+      "colleague",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "low_key",
+      "practical"
+    ],
+    "description": "用两色抽绳区分袋口方向，放有保护壳的耳机或钥匙都好找。",
+    "source_url": "https://sewguide.com/make-drawstring-pouch-purse/",
+    "source_title": "SewGuide · 抽绳小袋",
+    "source_type": "craft_tutorial",
+    "source_note": "折边形成穿绳通道，用两股绳从相反方向收口。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-204",
+    "name": "带书袋的沙发靠枕",
+    "category": "家居布艺",
+    "gift_type": "diy",
+    "cost": 68,
+    "price": 68,
+    "time_minutes": 95,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "进阶",
+    "keywords": [
+      "阅读",
+      "小说",
+      "读书",
+      "沙发",
+      "靠枕",
+      "搬家",
+      "书房"
+    ],
+    "materials": [
+      "40×40 厘米枕芯一个",
+      "棉布正片 42×42 厘米一片",
+      "背片 42×29 厘米两片",
+      "口袋布 42×48 厘米一片",
+      "针线与布夹一套"
+    ],
+    "steps": [
+      "确认枕芯尺寸。将口袋布对折成 42×24 厘米，折边朝上。",
+      "正片正面朝上，口袋贴齐底边，左右和底边以大针脚暂固定。",
+      "两张背片各选一条 42 厘米边，向里折两次各 1 厘米，缝平。",
+      "背片正面朝下分贴正片上下两端，包边在中间重叠。",
+      "沿四边留 1 厘米缝份缝一圈，从背面翻正，装枕芯，试放平装书。"
+    ],
+    "preservation": "预留一天预洗和晾干棉布。清洗枕套前取出枕芯和书。",
+    "allergens": [
+      "枕芯填充材质需核对"
+    ],
+    "safety_notes": "书袋只装轻薄读物，靠坐前先取出。",
+    "risk_notes": "大开本可能露出较多，可按常读书籍调整袋深。",
+    "occasions": [
+      "birthday",
+      "housewarming",
+      "thank_you",
+      "family"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "partner",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "practical",
+      "personal"
+    ],
+    "description": "把读到一半的书收在枕套前袋，适合在客厅有固定阅读角的人。",
+    "source_url": "https://blog.treasurie.com/reading-pillow-pattern/",
+    "source_title": "TREASURIE · 阅读靠枕",
+    "source_type": "craft_tutorial",
+    "source_note": "正面加阅读口袋，背面以两片包边布交叠开口。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-205",
+    "name": "双口袋通勤卡夹",
+    "category": "布艺收纳",
+    "gift_type": "diy",
+    "cost": 19,
+    "price": 19,
+    "time_minutes": 55,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "通勤",
+      "地铁",
+      "工牌",
+      "校园卡",
+      "入职",
+      "名片",
+      "卡包"
+    ],
+    "materials": [
+      "厚棉布 16×11 厘米两片",
+      "袋片 11×11 厘米两片",
+      "软薄衬 14×9 厘米一片",
+      "针线一套",
+      "空白卡一张"
+    ],
+    "steps": [
+      "将软衬在外布背面居中疏缝。把两张袋片各自对折成 5.5×11 厘米。",
+      "里布正面向上，两侧分别摆一个袋片，折边朝中央，毛边朝外。",
+      "外布正面向下盖好，沿四边留 0.7 厘米缝份，长边中间留 4 厘米开口。",
+      "从开口翻正，缝合开口，沿中心线对折定形。",
+      "用空白卡检查两侧取放是否顺畅，给两侧加不同颜色的线记号。"
+    ],
+    "preservation": "缝好即可送。取出卡片后再清洁，平铺阴干。",
+    "allergens": [],
+    "safety_notes": "不要借用真实门禁卡拍照或展示个人信息。",
+    "risk_notes": "多卡同时靠近读卡器可能干扰识别，使用时抽出所需卡片。",
+    "occasions": [
+      "onboarding",
+      "graduation",
+      "thank_you",
+      "birthday"
+    ],
+    "relations": [
+      "colleague",
+      "friend",
+      "family",
+      "mentor",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "practical",
+      "low_key"
+    ],
+    "description": "两个相对的插袋分别放交通卡和门禁卡，外面配一小块辨认色。",
+    "source_url": "https://blog.treasurie.com/diy-business-card-holder/",
+    "source_title": "TREASURIE · 布制卡夹",
+    "source_type": "craft_tutorial",
+    "source_note": "折叠袋片分放在两端，叠合表里布后留口翻面。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-206",
+    "name": "长杆画笔拉链袋",
+    "category": "布艺收纳",
+    "gift_type": "diy",
+    "cost": 32,
+    "price": 32,
+    "time_minutes": 85,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "绘画",
+      "画笔",
+      "文具",
+      "铅笔袋",
+      "速写",
+      "水彩",
+      "写字"
+    ],
+    "materials": [
+      "厚棉布与里布各两片 26×12 厘米",
+      "牙长 24 厘米尼龙拉链一条",
+      "针线一套",
+      "布夹六只"
+    ],
+    "steps": [
+      "将干净的笔放在布片上试长，四周至少留足 1 厘米缝份。",
+      "拉链正面朝外布正面，盖里布，沿长边缝住拉链一侧。",
+      "另一组布采用同样方法缝住拉链另一侧，两侧布摊开后沿边压线。",
+      "拉链拉开一半，外布对外布、里布对里布，绕四周缝合，里布底留 6 厘米。",
+      "翻正后封口，将里布推回，来回拉两遍检查是否夹布。"
+    ],
+    "preservation": "无需晾胶。画笔洗净、干透并加笔帽后再收纳。",
+    "allergens": [],
+    "safety_notes": "避免让尖笔头直接顶住薄布或拉链。",
+    "risk_notes": "长柄油画笔可能超过袋长，先量工具，再选拉链。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "onboarding",
+      "thank_you"
+    ],
+    "relations": [
+      "classmate",
+      "friend",
+      "family",
+      "colleague",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "practical",
+      "personal"
+    ],
+    "description": "按最长的一支画笔确定袋长，浅色内衬能让深色笔杆更好找。",
+    "source_url": "https://sewguide.com/diy-pencil-case/",
+    "source_title": "SewGuide · 扁平拉链笔袋",
+    "source_type": "craft_tutorial",
+    "source_note": "表里布夹接拉链，分开缝合并从里布留口翻出。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-207",
+    "name": "布面分格桌上盒",
+    "category": "环保再造",
+    "gift_type": "diy",
+    "cost": 21,
+    "price": 21,
+    "time_minutes": 40,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "keywords": [
+      "桌搭",
+      "收纳",
+      "文具",
+      "工位",
+      "旧物改造",
+      "分格",
+      "整理"
+    ],
+    "materials": [
+      "干净硬纸盒约 21×15×5 厘米一个",
+      "棉布 38×32 厘米一片",
+      "硬卡纸 18×4 厘米两条",
+      "水性手工胶约 15 毫升",
+      "直尺一把"
+    ],
+    "steps": [
+      "以盒底为中心，沿四边向外各画出盒高和 2 厘米内折量。",
+      "保留一侧搭角，将布裁成十字形，试包后再薄涂胶固定盒底。",
+      "依次包两条长边和短边，将布角压平，余量折入盒口。",
+      "按盒内实宽调整两条隔片，两端各留约 1.5 厘米向外折成贴脚。",
+      "按用品尺寸分三格粘好隔片，通风干燥过夜再试放。"
+    ],
+    "preservation": "按胶的说明等到完全干透，干布除尘，避免水洗。",
+    "allergens": [
+      "手工胶成分"
+    ],
+    "safety_notes": "使用有明确材料标识的手工胶，操作时保持通风。",
+    "risk_notes": "只适合干燥轻小物件，不要装液体或重物。",
+    "occasions": [
+      "housewarming",
+      "onboarding",
+      "thank_you",
+      "graduation"
+    ],
+    "relations": [
+      "colleague",
+      "classmate",
+      "friend",
+      "family",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "low_key",
+      "practical"
+    ],
+    "description": "把浅纸盒改成适合工位抽屉的三格盒，便利贴和夹子都有固定位置。",
+    "source_url": "https://sewguide.com/diy-fabric-storage-boxes/",
+    "source_title": "SewGuide · 旧盒包布法",
+    "source_type": "craft_tutorial",
+    "source_note": "用旧盒描出底面和侧面，预留折边后包覆面料。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-208",
+    "name": "叠口式随身纸巾套",
+    "category": "布艺收纳",
+    "gift_type": "diy",
+    "cost": 12,
+    "price": 12,
+    "time_minutes": 25,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "通勤",
+      "纸巾套",
+      "便携",
+      "随身",
+      "收纳",
+      "出差"
+    ],
+    "materials": [
+      "棉布 18×14 厘米两片",
+      "未拆封迷你纸巾约 10×5×2 厘米一包",
+      "针线一套",
+      "布夹两只"
+    ],
+    "steps": [
+      "两片布正面相对，将两条 14 厘米的短边各留 0.6 厘米缝好。",
+      "把布翻正并压平边缘，正面朝上横放。",
+      "把左右两侧向中间折，重叠约 1 厘米，用纸巾包对比尺寸。",
+      "沿上下两边各留 0.8 厘米缝好并包边，翻至正面。",
+      "把整包未拆纸巾放进去，确认中间开口便于取换。"
+    ],
+    "preservation": "可当天完成。取出内装后单独轻洗，彻底晾干。",
+    "allergens": [],
+    "safety_notes": "保留纸巾原包装，布套不直接接触散装纸巾。",
+    "risk_notes": "各地便携纸巾尺寸不一，厚包需要增大布片。",
+    "occasions": [
+      "thank_you",
+      "onboarding",
+      "graduation",
+      "holiday"
+    ],
+    "relations": [
+      "classmate",
+      "colleague",
+      "friend",
+      "family",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "practical",
+      "low_key"
+    ],
+    "description": "小包纸巾有了耐用外套，换芯时保留原包装，适合做同事间的小谢礼。",
+    "source_url": "https://blog.treasurie.com/tissue-cover-pattern/",
+    "source_title": "TREASURIE · 随身纸巾套",
+    "source_type": "craft_tutorial",
+    "source_note": "双层布先缝短边，再将两侧折到中央形成抽取口。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-209",
+    "name": "柔棉旅行眼罩",
+    "category": "旅行布艺",
+    "gift_type": "diy",
+    "cost": 29,
+    "price": 29,
+    "time_minutes": 55,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "进阶",
+    "keywords": [
+      "旅行",
+      "午休",
+      "遮光",
+      "出差",
+      "飞机",
+      "眼罩"
+    ],
+    "materials": [
+      "预洗棉布 24×12 厘米两片",
+      "薄棉衬 24×12 厘米一片",
+      "柔软弹力带约 40 厘米",
+      "针线一套",
+      "合身旧眼罩一个作样",
+      "可洗划粉一支"
+    ],
+    "steps": [
+      "沿合身眼罩描出轮廓，表里布各向外留 0.7 厘米，薄衬按原尺寸裁。",
+      "把棉衬疏缝在表布背面，按旧眼罩测量弹力带，各端加 1 厘米。",
+      "将带两端分别固定在表布正面左右边缘，带身向内收好。",
+      "盖里布使两面正面相对，绕轮廓缝合，上边留 5 厘米开口。",
+      "翻正后以藏针缝收口，摸一圈确认贴脸面平滑、带子没有扭转。"
+    ],
+    "preservation": "预留一天把布料洗净晾干再制作。清洗后彻底晾干。",
+    "allergens": [
+      "松紧带可能含天然乳胶"
+    ],
+    "safety_notes": "贴脸面不加硬饰或香味材料，松紧不合适时不要佩戴。",
+    "risk_notes": "需要确认尺寸与材质偏好，不能承诺完全遮光或改善睡眠。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "holiday"
+    ],
+    "relations": [
+      "partner",
+      "family",
+      "friend"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "practical",
+      "personal"
+    ],
+    "description": "用对方喜欢的图案做外层，内层选柔软素棉，适合常坐长途交通工具的人。",
+    "source_url": "https://blog.treasurie.com/diy-sleep-mask",
+    "source_title": "TREASURIE · 旅行眼罩",
+    "source_type": "craft_tutorial",
+    "source_note": "表里布夹入薄衬与松紧带，沿轮廓留口缝合后翻面。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-210",
+    "name": "旧队服变身轻便袋",
+    "category": "环保再造",
+    "gift_type": "diy",
+    "cost": 10,
+    "price": 10,
+    "time_minutes": 30,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "旧衣",
+      "环保",
+      "运动",
+      "球队",
+      "毕业",
+      "纪念",
+      "T恤",
+      "购物袋"
+    ],
+    "materials": [
+      "经同意使用的干净厚棉旧 T 恤一件",
+      "直尺一把",
+      "布剪一把",
+      "可水洗划粉一支"
+    ],
+    "steps": [
+      "把衣服前后铺齐，标出要保留的背号和图案。",
+      "沿两侧袖窿和领口留出提把，肩部每侧至少留 5 厘米宽。",
+      "将衣服翻到反面，在下摆上方约 10 厘米处画一条线。",
+      "从下摆向标线裁出宽约 2 厘米的布条，前后对齐。",
+      "每对前后布条打两次结，再取相邻结的一根带子相互打结，缩小空隙。",
+      "翻回正面，试装一件轻衣物，查看底部有无大缝。"
+    ],
+    "preservation": "用提前洗净的衣服当天可做完，冷水轻洗后自然晾干。",
+    "allergens": [],
+    "safety_notes": "先取得物主同意，不动仍在使用的制服，避免露出姓名学号。",
+    "risk_notes": "针织布会拉伸，适合装衣物，不适合重物或散落的小件。",
+    "occasions": [
+      "graduation",
+      "birthday",
+      "holiday",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "memory",
+      "practical"
+    ],
+    "description": "让一件不再合身的旧队服继续陪着主人，保留背号和颜色作纪念。",
+    "source_url": "https://mommypotamus.com/no-sew-t-shirt-tote-bag-tutorial/",
+    "source_title": "Mommypotamus · 免缝旧衣袋",
+    "source_type": "craft_tutorial",
+    "source_note": "用袖口和领口改出提把，将下摆分条交叉打结封底。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-211",
+    "name": "双口袋牛仔布挂袋",
+    "category": "环保再造",
+    "gift_type": "diy",
+    "cost": 28,
+    "price": 28,
+    "time_minutes": 80,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "宿舍",
+      "牛仔裤",
+      "旧物改造",
+      "衣柜",
+      "眼镜",
+      "收纳",
+      "挂袋"
+    ],
+    "materials": [
+      "旧牛仔裤后袋连底布两片约 15×16 厘米",
+      "帆布底片 40×28 厘米一片",
+      "棉织带 12 厘米两段",
+      "厚布针线一套"
+    ],
+    "steps": [
+      "保留后袋原来的底布，沿口袋外圈多留 1 厘米，底片四边卷折缝好。",
+      "后袋毛边向背面折入，左右并排摆在底片上，两袋之间留 2 厘米。",
+      "沿两侧和底部回针缝固定，袋口两角各加固几针。",
+      "将织带对折成挂耳，缝在底片上缘左右两端，各缝一个方框。",
+      "挂在衣柜现有挂钩上，放入软尺等轻物测试平整度。"
+    ],
+    "preservation": "材料已清洗时当日可做，深色牛仔布与浅色织物分开洗。",
+    "allergens": [],
+    "safety_notes": "清除旧铆钉、断线和尖锐配件，完工后检查是否遗留针。",
+    "risk_notes": "先量挂钩间距。旧牛仔布可能掉色，避免直接装浅色织物。",
+    "occasions": [
+      "housewarming",
+      "graduation",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate",
+      "colleague"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "low_key",
+      "practical"
+    ],
+    "description": "用深浅两个旧口袋区分日常小件，适合宿舍或新家的衣柜侧边。",
+    "source_url": "https://sewguide.com/reuse-recycle-jeans/",
+    "source_title": "SewGuide · 旧牛仔口袋挂袋",
+    "source_type": "craft_tutorial",
+    "source_note": "从旧牛仔裤保留口袋部件，组合为衣柜里的挂式收纳。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-212",
+    "name": "七面纪念日布旗",
+    "category": "家居布艺",
+    "gift_type": "diy",
+    "cost": 32,
+    "price": 32,
+    "time_minutes": 75,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "派对",
+      "生日",
+      "毕业",
+      "纪念日",
+      "布旗",
+      "搬家",
+      "布置"
+    ],
+    "materials": [
+      "三角棉布片 14 片，底 12 厘米高 15 厘米",
+      "预折包边带 1.6 米",
+      "针线与布夹一套",
+      "三色棉绣线各 50 厘米"
+    ],
+    "steps": [
+      "将三角片两两正面相对，沿两斜边留 0.6 厘米缝份，底边敞开。",
+      "翻正并把尖角轻轻整理好，按回忆顺序排七面。",
+      "包边带两端各留约 24 厘米，旗与旗间留 5 厘米。",
+      "把每面旗的底边夹在包边带中，从一端连续缝到另一端。",
+      "用短针脚在旗角绣一到两个简写字母，检查悬挂方向。"
+    ],
+    "preservation": "干布制作无需晾胶，折叠收纳前确认干燥。",
+    "allergens": [],
+    "safety_notes": "挂在稳固位置，远离热源和婴幼儿可触及的床边。",
+    "risk_notes": "公开场合用昵称或符号，避免展示住址、校号等个人信息。",
+    "occasions": [
+      "birthday",
+      "celebration",
+      "graduation",
+      "holiday",
+      "housewarming"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "memory",
+      "distinctive"
+    ],
+    "description": "把共同经历的七个地点化成七面小旗，聚会后还能收起留到下一年。",
+    "source_url": "https://blog.treasurie.com/how-to-make-bunting-template/",
+    "source_title": "TREASURIE · 布艺串旗",
+    "source_type": "craft_tutorial",
+    "source_note": "成对三角布片缝好两侧、翻面，再用包边带串联。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-213",
+    "name": "三朵褶花包挂",
+    "category": "布艺配饰",
+    "gift_type": "diy",
+    "cost": 16,
+    "price": 16,
+    "time_minutes": 40,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "布花",
+      "背包",
+      "余布",
+      "小花",
+      "包挂",
+      "配饰"
+    ],
+    "materials": [
+      "圆棉布直径 10、8、6 厘米各一片",
+      "直径 6 厘米不织布一片",
+      "宽 2 厘米棉带 15 厘米",
+      "可缝式粘扣带一对",
+      "针线一套"
+    ],
+    "steps": [
+      "把圆布反面朝上，绕外圈边折入约 0.5 厘米，边缝疏针。",
+      "抽紧线头，让褶皱朝中心聚拢，压扁后在中心回针固定。",
+      "完成另外两朵，错落摆在不织布正面，沿各花心和边缘缝牢。",
+      "棉带两端相反面缝上粘扣带，先试绕提带，再将中点固定在不织布背面。",
+      "扣上后轻拉每朵花，确保花朵稳固且粘扣带不刮衣服。"
+    ],
+    "preservation": "不需等胶干，摘下后轻柔手洗，摊平晾干。",
+    "allergens": [],
+    "safety_notes": "花心用线固定，不加容易脱落的珠子。",
+    "risk_notes": "先问背包带宽，厚提手需要加长棉带。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you"
+    ],
+    "relations": [
+      "classmate",
+      "friend",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "distinctive",
+      "personal"
+    ],
+    "description": "把三块剩布收成不同大小的圆花，夹在帆布包的提带上，换包时也能取下。",
+    "source_url": "https://blog.treasurie.com/how-to-make-fabric-yo-yos-fabric-flowers/",
+    "source_title": "TREASURIE · 褶皱布花",
+    "source_type": "craft_tutorial",
+    "source_note": "将圆布沿边折入、疏缝抽紧，形成小圆形布花。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-214",
+    "name": "八瓣小南瓜针插",
+    "category": "缝纫工具",
+    "gift_type": "diy",
+    "cost": 17,
+    "price": 17,
+    "time_minutes": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "缝纫",
+      "拼布",
+      "手工",
+      "刺绣",
+      "针插",
+      "针线包"
+    ],
+    "materials": [
+      "直径 13 厘米棉布两片",
+      "聚酯填充棉约 20 克",
+      "粗绣线 1.5 米",
+      "缝纫线与长针一套"
+    ],
+    "steps": [
+      "圆布正面相对，沿边留 0.7 厘米缝份，空出 3 厘米翻口。",
+      "翻到正面，小团多次填入填充棉，压实后藏针缝合。",
+      "标出上下中心和圆周八个等分点，粗绣线从下中心穿至上中心。",
+      "绣线沿第一个等分点绕到底部，再穿回中心，依次先绕相对方向。",
+      "八瓣均匀后在底面固定线尾，检查表面和底面，空针插交付。"
+    ],
+    "preservation": "当天可用，放在收纳盒里防尘，受潮后彻底晾干再用。",
+    "allergens": [
+      "聚酯填充纤维"
+    ],
+    "safety_notes": "不随礼放散针，制作过程点清针数。针插不是密闭针具盒。",
+    "risk_notes": "长针可能从底部穿出，使用时选择合适针长并置于硬托盘上。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "mentor",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "practical",
+      "distinctive"
+    ],
+    "description": "给经常做拼布的人一个放在手边的针插，八个分瓣可以区分不同颜色的珠针。",
+    "source_url": "https://blog.treasurie.com/diy-pin-cushion/",
+    "source_title": "TREASURIE · 南瓜形针插",
+    "source_type": "craft_tutorial",
+    "source_note": "两片圆布留口缝合，填充后用绣线从中心穿出分瓣。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-215",
+    "name": "可拆洗帆布盆套",
+    "category": "植物周边",
+    "gift_type": "diy",
+    "cost": 36,
+    "price": 36,
+    "time_minutes": 95,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "进阶",
+    "keywords": [
+      "绿植",
+      "阳台",
+      "园艺",
+      "花盆",
+      "办公桌",
+      "乔迁",
+      "盆栽"
+    ],
+    "materials": [
+      "预洗帆布约 55×40 厘米一片",
+      "棉绳 60 厘米",
+      "软尺和厚布针线一套",
+      "直径约 12 厘米的花盆及托盘作样"
+    ],
+    "steps": [
+      "量花盆连托盘最宽处和总高。底片直径比最大直径多 4 厘米，含 1 厘米缝份。",
+      "围片长度取底片缝合线周长加 2 厘米，高度比实测多 5 厘米。",
+      "围片上边卷折出 2 厘米通道，两端收边，短边从通道下方缝成筒。",
+      "底片与围片各标四等分点，对齐后正面相对，留 1 厘米绕缝。",
+      "翻正穿入棉绳，将干燥托盘和花盆一起放入，只收拢到盆沿下方。"
+    ],
+    "preservation": "预留一天清洗并晾干面料。浇水前取出内盆，盆底及托盘干燥后再套回。",
+    "allergens": [],
+    "safety_notes": "盆套不能替代托盘，勿遮住排水孔，绳子不用来吊盆。",
+    "risk_notes": "底部尺寸应按最宽处估算，先量托盘，避免上宽下窄装不进去。",
+    "occasions": [
+      "housewarming",
+      "onboarding",
+      "thank_you",
+      "birthday"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "plant",
+      "home",
+      "low_key",
+      "practical"
+    ],
+    "description": "把现有素色小盆和托盘藏在帆布外套里，送给家中已有绿植、不想再添一盆的人。",
+    "source_url": "https://media.craftscouncil.org.uk/documents/Plant_Pot_Cover_updated_5.pdf#page=2",
+    "source_title": "英国工艺委员会 · 布制花盆套",
+    "source_type": "craft_tutorial",
+    "source_note": "厚布裁底片及围片，拼缝后在上沿做穿绳通道。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-216",
+    "name": "分类标签理线筒三件套",
+    "category": "环保再造",
+    "gift_type": "diy",
+    "cost": 18,
+    "price": 18,
+    "time_minutes": 35,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "keywords": [
+      "数码",
+      "充电线",
+      "耳机",
+      "数据线",
+      "工位",
+      "整理",
+      "桌搭",
+      "理线"
+    ],
+    "materials": [
+      "干净包装纸筒三只，各长约 6 厘米、内径约 4 厘米",
+      "三色棉布各 9×16 厘米",
+      "织带标签三枚",
+      "水性手工胶约 10 毫升",
+      "针线一套"
+    ],
+    "steps": [
+      "量纸筒周长，布片长度留 2 厘米搭边，宽度比筒长多 3 厘米。",
+      "把写有用途的织带分别缝在布片中央，先试包，确认标签朝外。",
+      "布片背面薄涂胶，沿筒身滚贴，再将搭边折入压平。",
+      "两端余布折进筒口固定，平放通风处，等胶完全干透。",
+      "取一根已拔下的线松松成圈，确认插头能穿过，线材不会急折。"
+    ],
+    "preservation": "按胶的说明预留一晚干燥。筒体不能水洗，保持干燥。",
+    "allergens": [
+      "手工胶成分"
+    ],
+    "safety_notes": "只收纳已断开连接的线缆，使用时取出并展开，别包住通电设备。",
+    "risk_notes": "厚接头、硬线和长线要更大口径，先确认收礼人的线材。",
+    "occasions": [
+      "onboarding",
+      "thank_you",
+      "graduation",
+      "housewarming"
+    ],
+    "relations": [
+      "colleague",
+      "friend",
+      "family",
+      "classmate",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "practical",
+      "home",
+      "low_key"
+    ],
+    "description": "给经常带着几根相似数据线出门的人做一组不同布色的收纳筒。",
+    "source_url": "https://weallsew.com/phoneipodcomputer-cord-keepers/",
+    "source_title": "BERNINA WeAllSew · 线材收纳套",
+    "source_type": "craft_tutorial",
+    "source_note": "用布包住空筒并加上分类标识，分别收纳闲置线材。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-217",
+    "name": "夜空星点棉手帕",
+    "category": "刺绣手作",
+    "gift_type": "diy",
+    "cost": 23,
+    "price": 23,
+    "time_minutes": 50,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "keywords": [
+      "星空",
+      "天文",
+      "星空摄影",
+      "手帕",
+      "小星星",
+      "刺绣",
+      "纪念"
+    ],
+    "materials": [
+      "素色棉手帕一条",
+      "三色绣线各 60 厘米",
+      "绣针与小绣绷一套",
+      "可洗描笔一支"
+    ],
+    "steps": [
+      "先在纸上标出五到七个星点，选手帕一角约 5 厘米见方的位置。",
+      "将手帕绷平，试验描笔能否在边角洗去，再轻点星位。",
+      "用两股线自星点上方出针、下方入针，绣出 4 毫米直线。",
+      "在中心横穿一根略短的直针，再添两根短斜针，大小交错。",
+      "在背面已有线迹中藏好线尾，洗去标记，平铺晾干。"
+    ],
+    "preservation": "预留一晚洗去标记并干透。初次单独清洗，检查绣线掉色。",
+    "allergens": [],
+    "safety_notes": "检查背面无线环、无针头，贴肤用品避免加珠片。",
+    "risk_notes": "星点仅作纪念图案。要还原特定日期星空时，应先取得对应星图。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "holiday"
+    ],
+    "relations": [
+      "partner",
+      "family",
+      "friend",
+      "classmate",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "low_key",
+      "memory"
+    ],
+    "description": "把难忘的一晚画成简洁星图，藏在手帕的一角，不必绣满整块布。",
+    "source_url": "https://rsnstitchbank.org/stitch/straight-stitch",
+    "source_title": "英国皇家刺绣学校 · 直针绣",
+    "source_type": "craft_tutorial",
+    "source_note": "用单根直针和分组短线形成细节与纹理。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-218",
+    "name": "雏菊刺绣棒球帽",
+    "category": "刺绣手作",
+    "gift_type": "diy",
+    "cost": 55,
+    "price": 55,
+    "time_minutes": 65,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "棒球帽",
+      "运动",
+      "户外",
+      "刺绣",
+      "雏菊",
+      "花朵",
+      "旅行"
+    ],
+    "materials": [
+      "纯色无衬薄棉棒球帽一顶",
+      "白黄两色绣线各 1 米",
+      "绣针一枚",
+      "可擦划粉一支"
+    ],
+    "steps": [
+      "在帽侧单层位置标出花心，外围均匀点出六个花瓣尖，半径约 5 毫米。",
+      "从花心出针，回到出针点旁边入针，留一个松线环。",
+      "从花瓣尖端出针，针穿过线环，轻拉使它呈水滴形。",
+      "在圈外落一小针压住花瓣，依次绣完六瓣。",
+      "用黄线平行绣三四针填花心，在背面藏线，擦去记号。"
+    ],
+    "preservation": "不用胶，整理完即可交付。按帽子洗标清洁并保持帽形。",
+    "allergens": [],
+    "safety_notes": "避开帽檐硬衬和内侧汗带，检查结头不会摩擦皮肤。",
+    "risk_notes": "先问清头围和帽深，也可请对方自备常戴的帽子。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "celebration"
+    ],
+    "relations": [
+      "classmate",
+      "friend",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "personal",
+      "distinctive"
+    ],
+    "description": "把一小簇雏菊绣在纯色帽侧，适合喜欢植物和户外散步的人。",
+    "source_url": "https://rsnstitchbank.org/stitch/detached-chain-stitch",
+    "source_title": "英国皇家刺绣学校 · 独立链针",
+    "source_type": "craft_tutorial",
+    "source_note": "用短针在圈外固定单个线环，构成一片花瓣。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-219",
+    "name": "三朵立体玫瑰绣绷画",
+    "category": "刺绣手作",
+    "gift_type": "diy",
+    "cost": 39,
+    "price": 39,
+    "time_minutes": 90,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "玫瑰",
+      "花朵",
+      "刺绣",
+      "装饰画",
+      "新家",
+      "编织轮绣"
+    ],
+    "materials": [
+      "直径 12 厘米绣绷一个",
+      "棉麻布 22 厘米见方一块",
+      "三色绣线各 1.5 米",
+      "绿线 40 厘米",
+      "绣针与钝头针各一枚"
+    ],
+    "steps": [
+      "布面绷平，标出三个错落的圆，直径 1.5 至 2 厘米。",
+      "从每个圆的中心向外绣五根等长辐条，间距尽量均匀。",
+      "换钝头针从花心附近引出绣线，沿同一方向在辐条上、下交替穿绕。",
+      "每圈轻推向中心，不拉扁线层，覆盖辐条后从花缘入针藏线。",
+      "添几组短直针作叶，绷背余布用大针脚抽拢，结尾收在背面。"
+    ],
+    "preservation": "无需干燥。室内避光展示，用软刷轻扫，勿挤压花面。",
+    "allergens": [],
+    "safety_notes": "拔除所有定位针，检查绷框边缘有无木刺。",
+    "risk_notes": "立体绣面不能重压，邮寄时预留盒盖高度。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "celebration",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "partner",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "distinctive",
+      "personal"
+    ],
+    "description": "用三种深浅不同的线绣出小花，把常见的鲜花礼物换成可摆在书桌上的绣绷画。",
+    "source_url": "https://rsnstitchbank.org/stitch/woven-wheel-stitch",
+    "source_title": "英国皇家刺绣学校 · 编织轮绣",
+    "source_type": "craft_tutorial",
+    "source_note": "沿奇数根辐条交替上下穿线，让花朵呈立体圆形。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-220",
+    "name": "七股配色友谊手绳",
+    "category": "编绳手作",
+    "gift_type": "diy",
+    "cost": 12,
+    "price": 12,
+    "time_minutes": 40,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "毕业",
+      "友谊",
+      "手链",
+      "编绳",
+      "纪念",
+      "手绳",
+      "社团"
+    ],
+    "materials": [
+      "七根棉绣线，每根 60 厘米",
+      "直径 9 厘米八槽编绳盘一个",
+      "软尺一把",
+      "小剪一把"
+    ],
+    "steps": [
+      "七根线在一端预留 8 厘米并打结，将结头穿到编绳盘背面。",
+      "正面的七根线各放入一个槽，空槽朝自己。",
+      "从空槽向左数第三根线，将它移到空槽。",
+      "旋转圆盘，使新空槽朝自己，反复按相同方向移线，每编几轮轻拉背面的绳。",
+      "按手腕尺寸留出系带空间后取下，打结固定两端，将两侧余线分别编成短辫。"
+    ],
+    "preservation": "无需晾胶。弄湿后取下平晾，分色线先试是否掉色。",
+    "allergens": [],
+    "safety_notes": "留出松量并系可解开的结，不要在手腕上直接编紧。",
+    "risk_notes": "不清楚腕围时可不闭合，作为背包系绳交付。",
+    "occasions": [
+      "graduation",
+      "birthday",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "personal",
+      "memory"
+    ],
+    "description": "用校色和各自最喜欢的颜色编一根手绳，让同学从配色里认出那段共同生活。",
+    "source_url": "https://www.redtedart.com/friendship-bracelets-with-cardboard/",
+    "source_title": "Red Ted Art · 圆盘编友谊绳",
+    "source_type": "craft_tutorial",
+    "source_note": "八槽圆盘装七根线，每次把空槽同侧数第三根线移入空位。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-221",
+    "name": "山谷纹编绳钥匙扣",
+    "category": "编绳手作",
+    "gift_type": "diy",
+    "cost": 22,
+    "price": 22,
+    "time_minutes": 55,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "钥匙扣",
+      "登山",
+      "露营",
+      "户外",
+      "编绳",
+      "包挂",
+      "通勤"
+    ],
+    "materials": [
+      "直径 3 毫米棉绳三根各 120 厘米",
+      "收尾绳 45 厘米",
+      "闭口钥匙环一个",
+      "固定胶带一段"
+    ],
+    "steps": [
+      "三根长绳分别对折，将绳圈穿过环，再把双尾穿过自身绳圈并拉紧，排成六股。",
+      "固定金属环，将最左一股斜向右下拉直作轴，左二、左三依次绕轴两次，每次穿回自身线圈并收紧。",
+      "最右一股斜向左下作轴，右二、右三同法各绕两次，在中间把右轴绕左轴打两次结。",
+      "重新按当前位置从外往内排结，重复三至五排，保持两侧对称。",
+      "把短绳折出向下的小圈贴住线束，用长端绕束六圈，穿进小圈后拉另一端把圈藏进绕线。",
+      "留约 3 厘米流苏，轻拉各结确认不松脱。"
+    ],
+    "preservation": "当天可用。受潮后展开晾干，避开长时间浸泡。",
+    "allergens": [
+      "金属环镀层"
+    ],
+    "safety_notes": "装饰绳不用于承重、攀登或固定贵重物品，钥匙直接装在金属环上。",
+    "risk_notes": "核对收礼人是否介意金属材质和流苏长度。",
+    "occasions": [
+      "onboarding",
+      "thank_you",
+      "graduation",
+      "birthday"
+    ],
+    "relations": [
+      "colleague",
+      "friend",
+      "classmate",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "practical",
+      "low_key"
+    ],
+    "description": "连续的山谷纹可以呼应一次徒步回忆，短绳尾在包里也容易摸到。",
+    "source_url": "https://onelittleproject.com/macrame-keychain/",
+    "source_title": "One Little Project · V 形绳结钥匙扣",
+    "source_type": "craft_tutorial",
+    "source_note": "用对折雀头结挂线，左右各排双斜卷结形成 V 形，并用绕线结收尾。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-222",
+    "name": "羽毛结拉链挂饰",
+    "category": "编绳手作",
+    "gift_type": "diy",
+    "cost": 16,
+    "price": 16,
+    "time_minutes": 35,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "羽毛",
+      "编绳",
+      "手工",
+      "拉链",
+      "包挂",
+      "背包",
+      "羽毛球"
+    ],
+    "materials": [
+      "可梳开棉绳 32 厘米一根",
+      "同款棉绳 14 厘米二十根",
+      "宽齿梳一把",
+      "布剪一把"
+    ],
+    "steps": [
+      "长绳对折作羽轴，顶部保留 3 厘米小圈。",
+      "一根短绳对折后放到羽轴下方，圈朝左。",
+      "第二根短绳也对折，双尾先穿入左圈，再把第一根的双尾从上方穿进右圈。",
+      "向左右同时拉紧，使两组短绳抱住中绳。每次交换起始方向，共编十排。",
+      "中绳尾端打结，把两侧短绳轻轻拆股梳开，从尾端向上修出叶形。",
+      "将顶部小圈穿过拉链环，再让羽片整体穿过小圈收紧。"
+    ],
+    "preservation": "不用胶。平放收纳，变乱时沿纹理轻梳。",
+    "allergens": [
+      "棉纤维浮絮"
+    ],
+    "safety_notes": "梳理时清掉浮絮，避免挂在转动设备附近。",
+    "risk_notes": "适合不介意棉絮的使用者，确认拉链孔能穿过双股绳。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "onboarding"
+    ],
+    "relations": [
+      "classmate",
+      "colleague",
+      "friend",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "distinctive",
+      "low_key"
+    ],
+    "description": "用棉绳做出羽片纹理，给经常拿错运动包的人添一个醒目的识别记号。",
+    "source_url": "https://onelittleproject.com/macrame-feather/",
+    "source_title": "One Little Project · 棉绳羽毛",
+    "source_type": "craft_tutorial",
+    "source_note": "短绳分左右两侧穿套在折叠中绳上，拆股梳开后修形。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-223",
+    "name": "日落渐变流苏门环",
+    "category": "纱线装饰",
+    "gift_type": "diy",
+    "cost": 45,
+    "price": 45,
+    "time_minutes": 70,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "门饰",
+      "花环",
+      "流苏",
+      "日落",
+      "新家",
+      "节日",
+      "家居"
+    ],
+    "materials": [
+      "直径 18 厘米轻质圆环一个",
+      "四种颜色粗棉线各 18 米",
+      "棉带 30 厘米",
+      "剪刀一把"
+    ],
+    "steps": [
+      "把四种线各分成 48 根，每根 35 厘米，同色每六根成一束。",
+      "第一束对折，从圆环下方推出折圈，把尾端一起穿过折圈拉紧。",
+      "同色八束依次紧挨排好，每个颜色占约四分之一圈。",
+      "沿环调整间距，把线尾朝外，沿圆环外缘向外约 9 厘米修齐。",
+      "顶部系棉带，放平检查圆环平衡，再悬挂在室内。"
+    ],
+    "preservation": "不用胶。室内干挂，搬运时平放，隔段时间轻轻拂尘。",
+    "allergens": [],
+    "safety_notes": "远离灯泡、明火和门锁，勿妨碍门扇关闭。",
+    "risk_notes": "先问住处能否悬挂装饰，成人可用现有挂钩。",
+    "occasions": [
+      "housewarming",
+      "holiday",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "distinctive",
+      "personal"
+    ],
+    "description": "按黄昏天空的颜色从浅杏排到深紫，给新住处留一件可随季节更换的门饰。",
+    "source_url": "https://onelittleproject.com/rainbow-tassel-wreath/",
+    "source_title": "One Little Project · 彩虹流苏花环",
+    "source_type": "craft_tutorial",
+    "source_note": "成束的毛线对折绕在环形底托上，按颜色排满后统一修边。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-224",
+    "name": "小蜜蜂毛球摆件",
+    "category": "纱线装饰",
+    "gift_type": "diy",
+    "cost": 20,
+    "price": 20,
+    "time_minutes": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "蜜蜂",
+      "花园",
+      "小动物",
+      "毛球",
+      "桌面",
+      "纪念"
+    ],
+    "materials": [
+      "黄色粗棉线 12 米",
+      "黑棉线 60 厘米",
+      "白色不织布 8×5 厘米一片",
+      "直径 5 厘米毛球器一个",
+      "针线与剪刀一套"
+    ],
+    "steps": [
+      "把黄线均匀绕在毛球器两半，合拢后沿外槽剪开线圈。",
+      "在线束中心绕紧一段结实棉线，打双结再拆下毛球器，修成圆形。",
+      "分开绒线，用黑线绕两圈形成条纹，线尾固定在中心绑线上。",
+      "白毡剪成连在一起的两瓣小翅膀，对折出弧度，从中间缝到绑线上。",
+      "轻拉检查翅膀和条纹，修去浮线，底部稍修平便于摆放。"
+    ],
+    "preservation": "缝牢即完成。用小盒防压，干燥处存放。",
+    "allergens": [
+      "纤维浮絮"
+    ],
+    "safety_notes": "成品是桌面装饰，收好剪下的线段并检查没有留针。",
+    "risk_notes": "毛球可能掉絮，不给会啃咬物件的幼童或宠物玩。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "celebration",
+      "graduation"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "personal",
+      "distinctive",
+      "home"
+    ],
+    "description": "把一团黄线变成小蜜蜂，适合送给一起完成长期项目的伙伴，感谢对方持续投入。",
+    "source_url": "https://www.redtedart.com/easy-pom-pom-bee-how-to/",
+    "source_title": "Red Ted Art · 毛球蜜蜂",
+    "source_type": "craft_tutorial",
+    "source_note": "黄色毛球配黑色绕线及毡布翅膀，原教程的粘接在此改为缝合。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-225",
+    "name": "三拱绕线彩虹挂画",
+    "category": "纱线装饰",
+    "gift_type": "diy",
+    "cost": 38,
+    "price": 38,
+    "time_minutes": 70,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "keywords": [
+      "彩虹",
+      "编织",
+      "绕线",
+      "宿舍",
+      "挂画",
+      "色彩",
+      "纪念日"
+    ],
+    "materials": [
+      "直径 8 毫米棉绳三段，分别 20、23、26 厘米",
+      "直径约 2 毫米的三色细绳各 5 米",
+      "棉缝线 1.5 米",
+      "挂带 18 厘米",
+      "针、梳子与剪刀各一件"
+    ],
+    "steps": [
+      "从最短的粗绳开始，两端各留 2.5 厘米作穗。将第一色细绳的一端折成略长于绕线区的线圈，沿芯绳放好，圈头朝向收尾处。",
+      "用细绳长端并排缠绕，包住线头，末端穿进小圈，拉另一头把尾线藏好。",
+      "同法绕其余两段粗绳，先将最短的一段弯成拱形，外面依次贴合较长的两段。",
+      "从背面每隔 1 厘米用短针脚连接相邻两层，拱顶缝牢挂带。",
+      "拆松三段绳端，梳成流苏，平放后统一修齐。"
+    ],
+    "preservation": "不用胶。运输时夹在硬板之间防变形，绳穗受潮要晾干。",
+    "allergens": [
+      "棉纤维浮絮"
+    ],
+    "safety_notes": "悬挂处避开热源与幼童，勿当牵拉玩具。",
+    "risk_notes": "粗绳硬度不同，先试弯，确认圆弧贴合后再固定。",
+    "occasions": [
+      "housewarming",
+      "celebration",
+      "birthday",
+      "graduation"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "distinctive",
+      "personal"
+    ],
+    "description": "将城市、球队或院系的三种代表色组成彩虹，适合同住室友毕业时留念。",
+    "source_url": "https://onelittleproject.com/macrame-rainbow/",
+    "source_title": "One Little Project · 绕线彩虹",
+    "source_type": "craft_tutorial",
+    "source_note": "以粗绳作芯，在外层紧密绕入色线，再拼成多层拱形。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-226",
+    "name": "双色流苏阅读带",
+    "category": "编绳手作",
+    "gift_type": "diy",
+    "cost": 13,
+    "price": 13,
+    "time_minutes": 25,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "keywords": [
+      "读书",
+      "书签",
+      "阅读",
+      "小说",
+      "书籍",
+      "流苏",
+      "丝带"
+    ],
+    "materials": [
+      "细棉带两条，长 35 与 32 厘米",
+      "两色绣线各 4 米",
+      "宽 6 厘米硬卡一张",
+      "针线与剪刀一套"
+    ],
+    "steps": [
+      "把第一色绣线在硬卡上绕二十圈，在一侧穿入 20 厘米同色线系紧。",
+      "沿对侧剪开线圈，拎住系线，将垂线理顺。",
+      "在顶端下约 1 厘米处绕线六圈作流苏颈，结头藏在束内。",
+      "换另一色做第二枚，分别将流苏系线缝在两条棉带的尾端。",
+      "把两条带子上端对齐缝合，试夹进书，让流苏留在书页外。"
+    ],
+    "preservation": "无需等待干燥，检查深色线不会蹭色后再夹入书中。",
+    "allergens": [],
+    "safety_notes": "带子选薄软材质，硬结和流苏均留在书外。",
+    "risk_notes": "按实际书高多留 6 至 10 厘米，避免大开本夹住流苏。",
+    "occasions": [
+      "thank_you",
+      "graduation",
+      "birthday",
+      "holiday"
+    ],
+    "relations": [
+      "mentor",
+      "colleague",
+      "friend",
+      "classmate",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "low_key",
+      "personal"
+    ],
+    "description": "用两种颜色标记小说的正文和想重读的段落，适合随书送给经常交换阅读心得的人。",
+    "source_url": "https://www.redtedart.com/how-to-make-a-tassel/",
+    "source_title": "Red Ted Art · 绕线做流苏",
+    "source_type": "craft_tutorial",
+    "source_note": "以定长底板绕线，顶部系紧，束颈后剪开另一端整理。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "diy-227",
+    "name": "叶脉首饰浅碟",
+    "category": "黏土手作",
+    "gift_type": "diy",
+    "cost": 30,
+    "price": 30,
+    "time_minutes": 35,
+    "prep_days": 5,
+    "delivery_days": 5,
+    "difficulty": "入门",
+    "keywords": [
+      "叶脉",
+      "植物",
+      "黏土",
+      "收纳",
+      "首饰",
+      "戒指",
+      "家居"
+    ],
+    "materials": [
+      "美术用自然风干黏土约 130 克",
+      "纹理明显的仿真树叶一片约 11 厘米",
+      "手作专用滚筒一根",
+      "浅弧模具一个",
+      "隔离膜一张",
+      "圆头塑形片一把"
+    ],
+    "steps": [
+      "在隔离膜上把泥压成约 6 毫米厚的片，尺寸比叶片略大。",
+      "叶背朝下，滚筒轻压一次，提起叶柄慢慢揭开。",
+      "沿外轮廓用圆头塑形片整理成形，细叶柄处留宽，抹平毛边。",
+      "连膜移入浅弧模具，托起四周，表面定形后依照材料说明脱模。",
+      "置于通风处让两面干透，通常预留至少三天，查看底部能否放稳。"
+    ],
+    "preservation": "按包装指示等到中心干透，潮湿时延长时间。仅干布除尘。",
+    "allergens": [
+      "风干黏土配方"
+    ],
+    "safety_notes": "用专用工具，成品仅作干物摆件，不接触食物或饮料。",
+    "risk_notes": "未烧制黏土易碎且不防水，装盒时用软垫托底。",
+    "occasions": [
+      "birthday",
+      "housewarming",
+      "thank_you"
+    ],
+    "relations": [
+      "family",
+      "partner",
+      "friend"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "plant",
+      "distinctive"
+    ],
+    "description": "把秋叶的细脉压在小碟上，放在梳妆台收纳耳钉或发夹。",
+    "source_url": "https://onelittleproject.com/clay-leaf/",
+    "source_title": "One Little Project · 叶脉小碟",
+    "source_type": "craft_tutorial",
+    "source_note": "用叶脉压印黏土，借浅碗定出曲面后自然干燥。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "wait_source_url": "https://www.crayola.com/faqs/how-long-does-it-take-for-air-dry-clay-to-dry-faq",
+    "waiting_note": "干燥时间随材料、厚度与环境变化，须按实际包装说明判断，未干透不着色或包装。"
+  },
+  {
+    "id": "diy-228",
+    "name": "城市纹理桌面浮雕",
+    "category": "黏土手作",
+    "gift_type": "diy",
+    "cost": 34,
+    "price": 34,
+    "time_minutes": 50,
+    "prep_days": 5,
+    "delivery_days": 5,
+    "difficulty": "入门",
+    "keywords": [
+      "旅行",
+      "城市",
+      "地图",
+      "建筑",
+      "浮雕",
+      "纪念",
+      "黏土"
+    ],
+    "materials": [
+      "风干黏土约 160 克",
+      "美术滚筒与隔离垫各一件",
+      "纹理纽扣和旧蕾丝各一件",
+      "水性美术颜料两色",
+      "小笔刷一支",
+      "桌面小画架一个"
+    ],
+    "steps": [
+      "画一张不含详细住址的路线草图，标出两三个容易辨认的位置。",
+      "将黏土压成约 10×10 厘米、厚约 7 毫米的方片，整理圆角。",
+      "用圆头笔尾浅压路线，纽扣标地点，蕾丝轻压出街区纹理。",
+      "逐件取下印模，平放通风处，依材料说明等到完全干燥，预留至少三天。",
+      "用近干的笔刷轻扫表面凸起，待颜料干透后插进小画架试放。"
+    ],
+    "preservation": "连同着色至少预留四天，表面及背面彻底干透再包装，避免潮湿。",
+    "allergens": [
+      "风干黏土配方",
+      "水性颜料成分"
+    ],
+    "safety_notes": "印模取下后收好。颜料用于工艺表面，按标签操作。",
+    "risk_notes": "浮雕可能断裂，画架开槽要比泥板厚，运输时分开包装。",
+    "occasions": [
+      "housewarming",
+      "graduation",
+      "birthday",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "memory",
+      "distinctive"
+    ],
+    "description": "把常走的街道简化成几条线，再用纽扣或旧蕾丝压出地标，做成一块可放在桌面的旅行记忆。",
+    "source_url": "https://www.crayola.com/crafts/air-dry-clay-imprints-craft",
+    "source_title": "Crayola · 风干黏土压印",
+    "source_type": "craft_tutorial",
+    "source_note": "以日常物件压出不同凹纹，完全干燥后再着色展示。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "wait_source_url": "https://www.crayola.com/faqs/how-long-does-it-take-for-air-dry-clay-to-dry-faq",
+    "waiting_note": "干燥时间随材料、厚度与环境变化，须按实际包装说明判断，未干透不着色或包装。"
+  },
+  {
+    "id": "diy-229",
+    "name": "刻字星月礼物吊牌",
+    "category": "黏土手作",
+    "gift_type": "diy",
+    "cost": 23,
+    "price": 23,
+    "time_minutes": 30,
+    "prep_days": 4,
+    "delivery_days": 4,
+    "difficulty": "入门",
+    "keywords": [
+      "节日",
+      "包装",
+      "吊牌",
+      "星星",
+      "月亮",
+      "毕业",
+      "纪念礼物"
+    ],
+    "materials": [
+      "风干黏土 90 克",
+      "手作星形和月形压模各一个",
+      "字母印章一组",
+      "中空塑料管一截",
+      "棉带两条各 22 厘米",
+      "隔离垫一张"
+    ],
+    "steps": [
+      "把黏土均匀压成 5 至 6 毫米厚，用造型模压出两片。",
+      "在离边缘至少 8 毫米处用小管压出挂孔，清掉孔内残泥。",
+      "用字母章浅压姓名缩写和年份，印纹不要穿透泥片。",
+      "在平整垫面上按包装说明充分风干，预留三天以上，适时翻面。",
+      "确认无裂纹后穿棉带打结，用碎布将两片隔开再装盒。"
+    ],
+    "preservation": "只在彻底干透后穿绳。避免雨淋或长期户外悬挂。",
+    "allergens": [
+      "风干黏土配方"
+    ],
+    "safety_notes": "造型模与塑料管专供手作，避开尖细造型，不给幼童把玩。",
+    "risk_notes": "小挂片怕碰撞，建议装饰礼盒，不宜挂在频繁摩擦的钥匙上。",
+    "occasions": [
+      "holiday",
+      "graduation",
+      "thank_you",
+      "celebration"
+    ],
+    "relations": [
+      "classmate",
+      "friend",
+      "colleague",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "portable",
+      "personal",
+      "distinctive"
+    ],
+    "description": "轻巧的星月吊牌能先系在礼物外面，拆开后留下日期或名字缩写。",
+    "source_url": "https://onelittleproject.com/clay-ornaments/",
+    "source_title": "One Little Project · 黏土节日挂片",
+    "source_type": "craft_tutorial",
+    "source_note": "以造型模压片、预开挂孔并压纹，干后穿带悬挂。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "wait_source_url": "https://www.crayola.com/faqs/how-long-does-it-take-for-air-dry-clay-to-dry-faq",
+    "waiting_note": "干燥时间随材料、厚度与环境变化，须按实际包装说明判断，未干透不着色或包装。"
+  },
+  {
+    "id": "diy-230",
+    "name": "竖纹干枝小花器",
+    "category": "黏土手作",
+    "gift_type": "diy",
+    "cost": 49,
+    "price": 49,
+    "time_minutes": 55,
+    "prep_days": 6,
+    "delivery_days": 6,
+    "difficulty": "进阶",
+    "keywords": [
+      "家居",
+      "花瓶",
+      "陶艺",
+      "黏土",
+      "干枝",
+      "旧物改造",
+      "乔迁",
+      "桌搭"
+    ],
+    "materials": [
+      "平底直筒旧罐一个，直径约 6 厘米高 9 厘米",
+      "风干黏土约 300 克",
+      "圆头塑形棒和手作滚筒各一支",
+      "软尺一把",
+      "仿真枝一支"
+    ],
+    "steps": [
+      "先清洁罐体并干燥，检查口沿平滑，底面不晃动。",
+      "量罐外周和高度，把泥擀成约 7 毫米厚的长片，长度比罐围多留 3 厘米。",
+      "沿外壁围一圈，底面留空。取下多余泥，将接口轻压抹平，不要绷紧。",
+      "塑形棒从瓶口往下轻划平行竖纹，背面留一小块光面刻日期。",
+      "依产品要求慢慢风干，预留至少四天，完全干透后检查收缩裂纹和脱层。",
+      "插入轻质仿真枝试放，若外层松动或开裂则不交付。"
+    ],
+    "preservation": "未烧制花器仅供室内干摆，避免浸泡，潮湿天气延长晾干时间。",
+    "allergens": [
+      "风干黏土配方"
+    ],
+    "safety_notes": "避开有毛刺或缺口的旧罐，不装水，不作烛台。",
+    "risk_notes": "长枝可能导致倾倒，成品宜低矮、底部平稳。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "family",
+      "friend",
+      "partner",
+      "colleague",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "plant",
+      "distinctive"
+    ],
+    "description": "把旧的直筒小罐变成有手捏纹理的干枝花器，摆一枝即可。",
+    "source_url": "https://www.gathered.how/arts-crafts/art/pottery/how-to-make-an-air-dry-clay-vase-designs",
+    "source_title": "Gathered · 旧容器改造风干泥花器",
+    "source_type": "craft_tutorial",
+    "source_note": "用黏土片包覆旧容器外侧，合拢接缝并在外壁塑出纹理。",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-14",
+    "status": "active",
+    "wait_source_url": "https://www.crayola.com/faqs/how-long-does-it-take-for-air-dry-clay-to-dry-faq",
+    "waiting_note": "干燥时间随材料、厚度与环境变化，须按实际包装说明判断，未干透不着色或包装。"
+  },
+  {
+    "id": "diy-231",
+    "name": "杂志纸珠手链",
+    "category": "环保再造",
+    "gift_type": "diy",
+    "cost": 20,
+    "price": 20,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "旧杂志或旧画册 1–2 本",
+      "固体胶或白乳胶",
+      "竹签或牙签",
+      "弹力线或手链绳",
+      "透明指甲油（可选）",
+      "圆头剪刀或裁纸刀"
+    ],
+    "steps": [
+      "从旧杂志撕下有颜色或文字的页面，裁成细长纸条，一端窄、一端宽。",
+      "把纸条宽端绕在竹签上，先卷一两圈。",
+      "在剩余纸条内侧涂胶，继续卷紧，纸条越卷越窄，形成中间厚、两端细的纸珠。",
+      "胶稍干后把纸珠从竹签上滑下；想增加表面保护，可在竹签上薄涂透明指甲油。",
+      "重复做够数量，用弹力线串成手链，在珠孔内打结藏线头。"
+    ],
+    "preservation": "保持干燥，装入小袋或小盒；避免沾水、暴晒和酒精擦拭。",
+    "allergens": [
+      "旧杂志油墨",
+      "胶水（可能含乳胶或溶剂，以标签为准）",
+      "指甲油（香精或溶剂）"
+    ],
+    "safety_notes": "裁纸和卷珠时使用圆头剪刀；指甲油在通风处使用并远离儿童；纸珠较小，家中有幼儿或宠物时请收好。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "low_key",
+      "upcycled",
+      "jewelry"
+    ],
+    "description": "本地手作设计，预计动手 50 分钟，材料费为本地估算。",
+    "risk_notes": "胶量不足或封口不牢会散开；指甲油只能减缓受潮，纸珠仍不耐水洗；旧杂志油墨遇水可能掉色，避免使用含个人信息的页面。",
+    "source_url": "https://baya.org/2019/01/21/upcycled-magazine-beeds/",
+    "source_title": "Upcycled Magazine Beeds – Bay Area Young Adult Librarians",
+    "source_type": "public_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "杂志纸珠手链",
+      "环保再造",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-232",
+    "name": "热缩片手绘钥匙扣",
+    "category": "绘画手作",
+    "gift_type": "diy",
+    "cost": 28,
+    "price": 28,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "热缩片（约 0.4mm 厚，15×10cm 2–3 张）",
+      "油性马克笔或彩铅",
+      "打孔器",
+      "烘焙纸",
+      "烤盘",
+      "钥匙圈和连接环",
+      "圆头剪刀"
+    ],
+    "steps": [
+      "先在纸上画草图，或直接在热缩片上勾线；注意烘烤后会缩小，图案要预留收缩量。",
+      "用彩色油性马克笔上色，等笔迹稍干。",
+      "剪下挂件轮廓，在边缘留孔位置用打孔器打孔。",
+      "烤箱按热缩片包装说明预热（示例约 120°C、250°F）；烤盘铺烘焙纸，放入挂件烤 3–5 分钟，至缩小、卷曲后重新展平。",
+      "关火取出，冷却后用钥匙圈和连接环装好；可多烤几片备用。"
+    ],
+    "preservation": "干燥处平放或装入小盒，避免刮擦、暴晒和高温；不要折弯。",
+    "allergens": [
+      "热缩片加热时可能有塑料气味",
+      "油性马克笔或彩铅含溶剂、颜料",
+      "金属钥匙圈可能含镍等金属"
+    ],
+    "safety_notes": "烘烤必须由成人操作，保持通风并戴隔热手套；不要让热缩片接触加热管；不要用微波炉；冷却后再触摸。本候选建议只做热缩片，不加 UV 树脂或胶类封层。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "onboarding",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "low_key",
+      "distinctive",
+      "hand_drawn"
+    ],
+    "description": "本地手作设计，预计动手 35 分钟，材料费为本地估算。",
+    "risk_notes": "热缩片会卷曲、缩小，温度过高或时间过长会粘在烘焙纸上或变形；油性笔线条可能刮花或褪色，建议先试一小片；成品边缘可能较硬，注意划手。",
+    "source_url": "https://buildit-db.sdsu.edu/diy-shrinky-dink-keychains/",
+    "source_title": "DIY Shrinky Dink Keychains – build IT @SDSU Library",
+    "source_type": "public_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "热缩片手绘钥匙扣",
+      "绘画手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-233",
+    "name": "植物敲拓染棉方巾",
+    "category": "拓印手作",
+    "gift_type": "diy",
+    "cost": 48,
+    "price": 48,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "纯棉方巾、茶巾或棉布片 1–2 条",
+      "新鲜花瓣和叶片（如三色堇、凤仙、彩叶草、蕨类、石竹等薄而新鲜的材料）",
+      "木槌或橡胶槌",
+      "无图案厨房纸或纸巾",
+      "美纹纸胶带",
+      "厚卡纸或硬板作垫板"
+    ],
+    "steps": [
+      "在硬板上铺平棉方巾，把新鲜花叶摆成构图。",
+      "把植物翻面平放，用胶带轻轻固定，避免敲打时移位。",
+      "盖一层无图案厨房纸，用木槌均匀敲打，直到纸巾透出颜色、植物轮廓显现。",
+      "揭去纸巾和植物，检查印花是否清楚，必要时补敲；注意有些花瓣可能粘在纸上。",
+      "撕下胶带，让作品自然干透；暂不要搓洗，确认显色后再整理收边。"
+    ],
+    "preservation": "完全干透后平放或悬挂，避光、防潮；来源明确提示织物清洗可能使颜色变淡，建议尽量干洗或冷水轻柔手洗并在隐蔽处先试。",
+    "allergens": [
+      "花粉",
+      "植物汁液可能引起接触敏感",
+      "橡胶槌（乳胶敏感者改用木槌）"
+    ],
+    "safety_notes": "只使用已知、可接触的鲜花和叶片；不要采路边可能喷药或不明植物；花粉或植物过敏者戴手套、口罩，或改用纸板等材料；锤打时手指避开落锤点，在稳固台面操作。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "practical",
+      "plant",
+      "botanical_print",
+      "low_key"
+    ],
+    "description": "本地手作设计，预计动手 50 分钟，材料费为本地估算。",
+    "risk_notes": "不同花材的颜色和显色差异很大，容易褪色；敲太轻可能图案模糊，太重会把布打皱或令汁液扩散开；不能保证多次清洗后仍保留颜色，送礼时需说明这是天然植物染印。",
+    "source_url": "https://blogs.ifas.ufl.edu/orangeco/2024/03/20/gartening-pound-flower-art-a-creative-twist-on-botanicals/",
+    "source_title": "gARTening: Pound Flower Art – A Creative Twist on Botanicals – UF/IFAS Extension Orange County",
+    "source_type": "university_extension",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "植物敲拓染棉方巾",
+      "拓印手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-234",
+    "name": "石膏印痕纪念摆件",
+    "category": "家居手作",
+    "gift_type": "diy",
+    "cost": 28,
+    "price": 28,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "熟石膏粉（Plaster of Paris）约 300–500 克",
+      "橡皮泥、油泥或湿沙",
+      "一次性杯或软塑料小盒",
+      "可压印的小物件（无尖角的动物玩具、贝壳、干叶片等）",
+      "搅拌杯和搅拌棒",
+      "清水"
+    ],
+    "steps": [
+      "在一次性杯或软盒底部压平约 2–3cm 厚的黏土或湿沙，抹平表面。",
+      "把选好的小物件或叶片压入表面，再轻轻取下，留下清晰印痕。",
+      "按石膏粉包装说明加水调成可流动的糊状，倒入印痕上约 3–4cm 厚，轻敲容器排出气泡。",
+      "静置约 1 小时至完全凝固，具体时间以包装说明为准。",
+      "捏软容器侧壁脱模，翻面后用软刷扫去浮粉；完全干燥后摆在书桌或书架。"
+    ],
+    "preservation": "阴凉干燥处摆放，避免沾水和长时间潮湿；落灰用干软刷清理，不要用水冲洗。",
+    "allergens": [
+      "石膏粉尘",
+      "橡皮泥或油泥中的香精、防腐剂或色素（以标签为准）",
+      "叶片或贝壳可能带花粉或海洋生物残留"
+    ],
+    "safety_notes": "石膏遇水会放热，调和与浇注时戴手套，避免皮肤长时间接触；在通风处操作，避免吸入粉尘；一次性容器凝固后丢弃，不要将石膏倒入下水道；儿童需成人陪同。",
+    "occasions": [
+      "birthday",
+      "housewarming",
+      "graduation",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "classmate",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "home",
+      "memory",
+      "plaster",
+      "low_key"
+    ],
+    "description": "本地手作设计，预计动手 25 分钟，材料费为本地估算。",
+    "risk_notes": "气泡、缺角或印痕过浅都可能导致细节不清；石膏多孔、易吸湿沾油，不能当食品器具；成品是手作翻模，不是真正化石，送礼时说明材质更合适。",
+    "source_url": "https://nhm.org/learning-resource/make-your-own-trace-fossil",
+    "source_title": "Make Your Own Trace Fossil – Natural History Museum of Los Angeles County",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "石膏印痕纪念摆件",
+      "家居手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-235",
+    "name": "湿毡羊毛杯垫",
+    "category": "家居布艺",
+    "gift_type": "diy",
+    "cost": 32,
+    "price": 32,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "materials": [
+      "羊毛条或未纺羊毛 50–80 克（可做 2 个杯垫）",
+      "气泡膜 2 张",
+      "温水",
+      "液体皂或皂片（非洗涤剂）",
+      "干毛巾",
+      "喷雾瓶（可选）",
+      "圆头剪刀"
+    ],
+    "steps": [
+      "在气泡膜上铺一层羊毛条，毛束按同一方向平铺并相互重叠；再垂直铺第二层，重复到约 2–3cm 厚。",
+      "用肥皂水彻底浸湿羊毛，盖上第二张气泡膜（气泡朝下），轻轻压出空气。",
+      "隔着气泡膜前后或画圈揉搓约 5–10 分钟；揭开检查羊毛是否已缠结成不散的一片。",
+      "翻面继续揉搓；可将毡片折叠，让两面互相摩擦帮助缩紧。",
+      "用清水彻底漂洗，干毛巾吸去多余水分，整形成圆形或方形杯垫，平放晾干。"
+    ],
+    "preservation": "彻底晾干后使用或收纳，远离尖钩、高温和强摩擦；受潮后重新晾干。",
+    "allergens": [
+      "羊毛纤维和羊毛脂",
+      "肥皂香精",
+      "气泡膜塑料"
+    ],
+    "safety_notes": "使用温水而非沸水；揉搓时注意防滑，肥皂水洒地及时擦干；对羊毛过敏者不要制作；完成后彻底干燥，避免霉味。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "customizable",
+      "home",
+      "practical",
+      "low_key",
+      "wool_felt",
+      "handmade"
+    ],
+    "description": "本地手作设计，预计动手 70 分钟，材料费为本地估算。",
+    "risk_notes": "缩率和厚薄受羊毛种类、层数、揉搓时间影响，可能起皱、变硬或松散；边缘未完全毡化需继续揉搓；不建议当锅垫或承重隔热垫，只作杯垫或装饰垫。",
+    "source_url": "https://tscpl.org/articles/artsy-crafty-library-learning-to-felt",
+    "source_title": "Artsy Crafty Library: Learning to felt – Topeka & Shawnee County Public Library",
+    "source_type": "public_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "湿毡羊毛杯垫",
+      "家居布艺",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-236",
+    "name": "种籽纸可种植卡片",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 20,
+    "price": 20,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "materials": [
+      "旧笔记本纸或打印纸若干（撕碎）",
+      "盆和清水",
+      "筛网、纱窗网或捞纸框",
+      "干毛巾",
+      "未处理的花种（如万寿菊、百日菊等）",
+      "旧搅拌机（可选）",
+      "饼干模或小模具（可选）",
+      "无染色干花瓣（可选）"
+    ],
+    "steps": [
+      "把旧纸撕成小碎片，浸泡在水中数小时或过夜；如用旧搅拌机，浸泡约 10 分钟后打成纸浆。",
+      "沥去多余水分，保留湿润纸浆，用手或搅拌机把纸浆打散。",
+      "按需要加入花种，轻轻拌匀；也可加少量无染色干花瓣做装饰。",
+      "把筛网放在盆或水槽上，将纸浆均匀铺开、压平并压去多余水分；可用饼干模整形。",
+      "平放或夹在干毛巾中彻底干燥，揭下修剪成卡片；附卡写明含花种和播种方法。"
+    ],
+    "preservation": "必须彻底干燥后平放保存，防潮；种子寿命受保存条件影响，建议制好后尽快使用或播种。",
+    "allergens": [
+      "花种和花粉",
+      "纸尘",
+      "可选干花或香精"
+    ],
+    "safety_notes": "仅使用未包衣、未处理的观赏花种；纸浆不要倒入下水道；使用过的旧搅拌机不再用于食品；制作前后洗净双手，作品不可食用。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "holiday",
+      "teacher_day"
+    ],
+    "relations": [
+      "mentor",
+      "classmate",
+      "friend",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "plant",
+      "low_key",
+      "seed_paper",
+      "eco"
+    ],
+    "description": "本地手作设计，预计动手 90 分钟，材料费为本地估算。",
+    "risk_notes": "纸浆过厚不易干、易发霉；种子分布不匀或发芽率不保证；印刷油墨多的纸可能影响外观，建议用空白或浅色废纸；不要向收礼人承诺一定能发芽。",
+    "source_url": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/activity-make-seed-paper",
+    "source_title": "Activity: Make Seed Paper – NOAA NESDIS",
+    "source_type": "public_science_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "种籽纸可种植卡片",
+      "纸艺手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-237",
+    "name": "大理石纹纸祝福卡",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 28,
+    "price": 28,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "入门",
+    "materials": [
+      "白色卡纸或封皮纸 3–5 张",
+      "液体水彩或食用色素 3–4 色",
+      "白色剃须膏（无颗粒）或洗洁精、清水和吸管",
+      "浅托盘",
+      "牙签或筷子",
+      "刮板或硬纸片",
+      "纸巾",
+      "信封、干花或贴纸（可选）"
+    ],
+    "steps": [
+      "在托盘上挤一层约 1cm 厚的剃须膏并抹平；也可用洗洁精加水，用吸管吹出泡沫做气泡印花。",
+      "滴少量液体水彩或食用色素在表面，用牙签轻轻划出不规则纹路。",
+      "把卡纸轻放到表面接触纹路，静置 1–5 分钟后提起。",
+      "用刮板或硬纸片刮去表面剃须膏，露出大理石纹；纹理不完整处可重复操作。",
+      "平放晾干、压平后裁成卡片或小封套，在留白处写祝福并配信封。"
+    ],
+    "preservation": "完全干燥后压平保存，装信封或硬纸夹，防潮避光；不要与湿物接触。",
+    "allergens": [
+      "剃须膏香精和表面活性剂",
+      "食用色素或液体水彩",
+      "乳胶（如用橡胶刮板或手套）"
+    ],
+    "safety_notes": "色素会染色，操作时戴手套或穿围裙；剃须膏勿入眼；用吸管吹泡泡时不要吸入；儿童需成人监督；保持通风。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "portable",
+      "distinctive",
+      "marbling",
+      "low_key"
+    ],
+    "description": "本地手作设计，预计动手 60 分钟，材料费为本地估算。",
+    "risk_notes": "纹路随机、可能颜色混浊或转印不清；纸太湿会起皱破边；对剃须膏气味敏感者可改用洗洁精气泡法；不同纸张吸色不同，建议先试小片。",
+    "source_url": "https://carlemuseum.org/museum-at-home/making-art/paper-marbling-adults",
+    "source_title": "Paper Marbling with Adults – The Eric Carle Museum of Picture Book Art",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "大理石纹纸祝福卡",
+      "纸艺手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-238",
+    "name": "麻胶版手印纪念卡",
+    "category": "版画手作",
+    "gift_type": "diy",
+    "cost": 75,
+    "price": 75,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "进阶",
+    "materials": [
+      "麻胶版或油毡版 10×10cm 1–2 块",
+      "麻胶雕刻刀套装",
+      "水性版画油墨或织物印花油墨",
+      "小滚筒（brayer）",
+      "油墨垫板或平盘",
+      "卡纸、信封；可选空白帆布袋",
+      "硫酸纸或普通纸和铅笔（转印用）",
+      "干净报纸、垫纸、手套和围裙"
+    ],
+    "steps": [
+      "先画一个简单图案，考虑最终印刷要左右翻转，把图案在纸上翻成镜像。",
+      "用铅笔把镜像图案描到麻胶版上（可在纸背涂石墨后压印转印）。",
+      "用雕刻刀先刻大轮廓，再换细刀刻细节；刀口朝外，手指放在刀锋后方。",
+      "在平板上用滚筒把油墨滚匀，再均匀滚到版面上。",
+      "把版扣在卡纸或布袋上，用干净滚筒、手掌或书本从背面均匀压印后揭起。",
+      "按油墨说明晾干；织物油墨按标签加热定型后再使用。"
+    ],
+    "preservation": "版子干燥处保存，可重复使用；印好的卡纸避光防潮，布袋按油墨说明清洗，避免高温和漂白。",
+    "allergens": [
+      "版画油墨（颜料、溶剂或清洗剂）",
+      "油墨和胶带气味",
+      "乳胶（如手套或滚筒含乳胶，以标签为准）"
+    ],
+    "safety_notes": "雕刻刀锋利，须由有经验者操作或成人监护；刀锋朝身体外侧，在垫板上雕刻；戴围裙和手套，保持通风；热定型时注意熨斗高温和易燃布。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "celebration"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "practical",
+      "printmaking",
+      "low_key"
+    ],
+    "description": "本地手作设计，预计动手 110 分钟，材料费为本地估算。",
+    "risk_notes": "图案会镜像，含文字时需提前翻转；刻刀滑手、刻坏版、油墨不匀或蹭脏都常见；手工印每件略有差异；织物油墨需要热定型，清洗不当会褪色。",
+    "source_url": "https://stanleymuseum.uiowa.edu/news/2024/10/diy-block-printing",
+    "source_title": "DIY Block Printing – Stanley Museum of Art, University of Iowa",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "麻胶版手印纪念卡",
+      "版画手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-239",
+    "name": "锡纸浮雕叶片小画",
+    "category": "家居手作",
+    "gift_type": "diy",
+    "cost": 20,
+    "price": 20,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "铝箔 1 张（约 20×25cm）",
+      "白乳胶",
+      "黑色丙烯或水粉颜料",
+      "软画笔和纸巾",
+      "卡纸或硬纸板作底",
+      "干叶片、纸板剪形或泡沫贴片",
+      "钝头笔或旧笔杆",
+      "圆头剪刀"
+    ],
+    "steps": [
+      "选干叶片或剪几块简单纸板形状，用胶粘在硬纸底板上，叶脉凸面朝上。",
+      "剪一张比底板大的铝箔，在哑光面薄涂白胶。",
+      "把铝箔涂胶面朝下扣在叶片或图形上，用手压紧。",
+      "翻到底板背面，把多余铝箔折到背面固定。",
+      "用钝头笔或手指顺着叶片或纸板轮廓轻压，显出凸起纹理。",
+      "用黑颜料涂满铝箔表面，再用纸巾擦去凸起处的颜料，让凹处留下黑色，晾干。"
+    ],
+    "preservation": "平放或装入纸质画框，避免压折、刮擦和潮湿；落灰用软布轻擦。",
+    "allergens": [
+      "白乳胶（可能含乳胶或溶剂）",
+      "丙烯颜料（干燥前接触皮肤可能刺激）",
+      "金属铝箔（敏感者接触）"
+    ],
+    "safety_notes": "铝箔边缘可能锋利，剪裁时小心；颜料在通风处使用，避免入口入眼；不要用尖头工具压箔，以免刺破；选择无毒美术级材料。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "celebration",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "family",
+      "partner",
+      "friend"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "home",
+      "embossing",
+      "metal",
+      "low_key"
+    ],
+    "description": "本地手作设计，预计动手 50 分钟，材料费为本地估算。",
+    "risk_notes": "胶层厚薄会令纹理不均；铝箔容易破；黑颜料擦除程度决定对比，擦过头会显脏；作品是浮雕装饰画，不防水、不耐压。",
+    "source_url": "https://harn.ufl.edu/resources/metal-arts-inspired-foil-embossing/",
+    "source_title": "Metal Arts Inspired Foil Embossing – Harn Museum of Art, University of Florida",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "锡纸浮雕叶片小画",
+      "家居手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-240",
+    "name": "蜂蜡保鲜布",
+    "category": "生活手作",
+    "gift_type": "diy",
+    "cost": 58,
+    "price": 58,
+    "prep_days": 2,
+    "delivery_days": 2,
+    "difficulty": "进阶",
+    "materials": [
+      "纯棉布 2–3 片（每片约 30×30cm）",
+      "蜂蜡约 35 克（1.25 盎司）",
+      "松香约 10 克（0.35 盎司）",
+      "荷荷巴油约 15 毫升（1 汤匙）",
+      "烘焙纸",
+      "烤盘",
+      "专用刷子",
+      "双层锅或隔水加热锅",
+      "挂绳或晾架"
+    ],
+    "steps": [
+      "把纯棉布洗净、晾干，裁成约 30×30cm 的方片（可按容器调整尺寸）。",
+      "隔水融化蜂蜡、松香和荷荷巴油，搅拌混合；该配比约可做 2–3 块 30cm 方布。",
+      "烤箱预热约 150°C（300°F）；烤盘铺烘焙纸，放好裁好的棉布。",
+      "用刷子把蜡液薄而均匀地刷在布上，放入烤箱烤约 2 分钟，至布面看起来湿润。",
+      "取出检查干斑，补刷蜡液；必要时回炉让蜡重新分布均匀。",
+      "趁热把下一块布快速叠上，吸去多余蜡；逐块完成，挂起晾干后使用。"
+    ],
+    "preservation": "干燥阴凉处平放或悬挂；每次用完用冷水和温和皂液手洗，自然晾干；不可用热水、洗碗机、微波炉或靠近热源。",
+    "allergens": [
+      "蜂蜡（蜂产品）",
+      "松香（松树树脂）",
+      "荷荷巴油（种子来源）",
+      "精油（如另加）"
+    ],
+    "safety_notes": "熔蜡用隔水加热，避免明火和过热；水不能溅入热蜡，防止热液飞溅；烤箱操作需有人看守并戴隔热手套；远离儿童和宠物；对蜂产品或松香过敏者戴手套或不要制作。",
+    "occasions": [
+      "housewarming",
+      "holiday",
+      "birthday",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "practical",
+      "home",
+      "low_key",
+      "eco",
+      "beeswax_wrap",
+      "kitchen"
+    ],
+    "description": "本地手作设计，预计动手 70 分钟，材料费为本地估算。",
+    "risk_notes": "热蜡烫伤；松香和蜂蜡有气味及过敏风险；自制保鲜布不能用于生肉、生鱼或热食，不能替代冷藏或密封，也不保证完全防水防菌；涂层会随清洗磨损，不是纯素材料。",
+    "source_url": "https://extension.usu.edu/beekeeping/research/processing-and-using-beeswax",
+    "source_title": "Thriving Hives: Processing and Using Beeswax – Candles and Cosmetics – Utah State University Extension",
+    "source_type": "university_extension",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "蜂蜡保鲜布",
+      "生活手作",
+      "手作",
+      "diy"
+    ]
+  },
+  {
+    "id": "diy-241",
+    "name": "蓝晒植物光影卡",
+    "category": "摄影手作",
+    "gift_type": "diy",
+    "cost": 35,
+    "price": 35,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "蓝晒纸（Sunprint 太阳纸）3–5 张",
+      "叶片、钥匙、剪纸等不透明小物",
+      "硬底板 1 块",
+      "比纸大的浅水盘",
+      "清水",
+      "原装黑袋（避光）"
+    ],
+    "steps": [
+      "在室内弱光处打开黑袋取出一张蓝晒纸，其余立即封回，把纸平铺在硬底板上。",
+      "在纸面摆好叶片、钥匙或剪纸，确认遮挡关系后轻压固定，避免曝光时移位。",
+      "把底板端到阳光下曝光 5–20 分钟，纸面由浅绿转为灰绿即可收回。",
+      "取下物件，把蓝晒纸放入清水平盘漂洗约 1 分钟，再换清水洗至水清。",
+      "平放或夹起阴干，干后蓝色会进一步加深；装入纸袋或相框，背面写日期与对象。"
+    ],
+    "preservation": "避光、干燥保存；长期直晒会缓慢褪色。装入无酸纸袋或相框可减少摩擦，不要用湿布擦拭药面。",
+    "allergens": [
+      "蓝晒纸涂层可能刺激敏感皮肤，接触后洗手"
+    ],
+    "safety_notes": "不要入口或让儿童直接玩感光药面；水洗后的水不倒入饮水容器；取纸避开强光，户外曝光时避免眼睛直视强反光纸面。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "housewarming"
+    ],
+    "relations": [
+      "friend",
+      "partner",
+      "classmate",
+      "family",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "low_key",
+      "memory"
+    ],
+    "description": "把一次散步捡到的叶片或旅行带回的小钥匙压在蓝晒纸上，交给阳光显影成一张只能洗出来的蓝色小画，适合爱摄影、植物和手账的人。",
+    "risk_notes": "阴天或紫外线弱时易曝光不足，先用废纸试一次；含汁液的茎叶可能弄脏画面，敏感人群触碰植物后应洗手。",
+    "source_url": "https://www.denverartmuseum.org/en/edu/art-exploration/how-make-cyanotype-print",
+    "source_title": "Denver Art Museum《How to Make a Cyanotype Print》",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "蓝晒植物光影卡",
+      "摄影手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "室外曝光约 5–20 分钟；水洗后平放晾干约 15–30 分钟。取纸须在弱光处快速完成。"
+  },
+  {
+    "id": "diy-242",
+    "name": "火漆印章封缄套装",
+    "category": "纸艺文具",
+    "gift_type": "diy",
+    "cost": 45,
+    "price": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "火漆蜡粒或蜡条",
+      "金属火漆印章（可配印花铜头）",
+      "耐热小勺",
+      "茶蜡或电热熔蜡炉",
+      "信封与卡纸",
+      "离型纸或少量食用油",
+      "硬纸盒"
+    ],
+    "steps": [
+      "先把信纸装进信封，在封口处确定盖章位置，下垫废纸。",
+      "取少量火漆蜡放进耐热小勺，隔火或用电热炉加热至完全融化，蜡液量约一枚硬币大小。",
+      "用少量食用油轻抹印章面，或按说明使用离型喷雾，印章保持常温。",
+      "把蜡液倒在信封封口，等几秒至边缘略稠，垂直压下印章并保持 5–10 秒。",
+      "蜡初步凝固时垂直提起，检查图案；重复封好其余信封，附一张“避热、勿入口”的小卡。"
+    ],
+    "preservation": "阴凉干燥处平放保存，火漆遇热会软化；不要堆压，避免蜡片断裂。",
+    "allergens": [
+      "火漆蜡可能含松香、香精或色素，皮肤敏感者接触蜡液后应洗手"
+    ],
+    "safety_notes": "明火和热蜡须由成人操作，蜡液温度高会烫伤；远离纸张、窗帘、儿童与宠物，旁边备灭火用品；不要在食品容器中熔蜡，保持通风。",
+    "occasions": [
+      "thank_you",
+      "birthday",
+      "graduation",
+      "holiday",
+      "onboarding"
+    ],
+    "relations": [
+      "mentor",
+      "colleague",
+      "friend",
+      "partner",
+      "family",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "traditional",
+      "low_key",
+      "portable"
+    ],
+    "description": "把一句正式的感谢或邀请写进信里，再用自己的印章封口；封好的一袋信比普通卡片更有正式感，适合送导师、同事或爱写信的朋友。",
+    "risk_notes": "蜡量和温度不同会让封蜡厚薄不一，冷却后较脆，邮寄时需加硬夹板；部分火漆含松香，给易过敏者用前先确认。",
+    "source_url": "https://pasadena-library.net/teens/2019/diy-wax-seal/",
+    "source_title": "Pasadena Public Library Teens' Blog《DIY Wax Seal》",
+    "source_type": "public_library_program",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "火漆印章封缄套装",
+      "纸艺文具",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "每个封蜡静置约 5–10 秒即可脱模，整套约 30–40 分钟；蜡完全冷却后再装盒。"
+  },
+  {
+    "id": "diy-243",
+    "name": "羊毛毡饼干造型挂饰",
+    "category": "家居布艺",
+    "gift_type": "diy",
+    "cost": 30,
+    "price": 30,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "羊毛条或羊毛纱 2–3 色（约 20 克）",
+      "星形或动物形饼干模具",
+      "38 号羊毛毡针",
+      "厚泡沫垫或羊毛毡垫",
+      "挂绳或棉线",
+      "防戳指套（可选）"
+    ],
+    "steps": [
+      "取适量羊毛沿同一方向撕松，填满饼干模具，连同模具一起放在厚泡沫垫上。",
+      "用羊毛毡针垂直上下轻戳，先固定边缘再补中间，直到羊毛毡成片并保持模具轮廓。",
+      "揭出毡片翻面，把背面的蓬松纤维同样戳回，再翻面反复修整到厚薄均匀。",
+      "沿模具边缘补戳收边，剪去多余散毛，检查表面是否还有未毡化的松散纤维。",
+      "在顶部留出小环，用一段毛线穿过打结，轻拉测试牢固后挂起。"
+    ],
+    "preservation": "干燥通风处保存，避免水洗和高温；起毛时用剪刀轻修，长期存放可放防虫用品但不直接接触羊毛。",
+    "allergens": [
+      "羊毛等动物纤维可能引起皮肤或呼吸道敏感；挂绳染料可能致敏"
+    ],
+    "safety_notes": "毡针带倒钩，针刺伤手且可能断针，操作时用指套、针始终垂直拔出；垫子要厚，动作放慢，远离儿童和宠物，结束后清点针具。",
+    "occasions": [
+      "birthday",
+      "onboarding",
+      "holiday",
+      "housewarming",
+      "graduation"
+    ],
+    "relations": [
+      "colleague",
+      "friend",
+      "family",
+      "classmate",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "home",
+      "distinctive"
+    ],
+    "description": "用饼干模具框出小星或小猫，再用戳针把羊毛一层层锁紧，做成一枚软乎乎的小挂饰；适合摆在工位或背包上。",
+    "risk_notes": "斜戳或戳太深会断针留在作品里；羊毛色牢度有限，不能当可洗玩具；宠物家庭慎送，避免误食羊毛和绳线。",
+    "source_url": "https://witherswool.com/blog/2026/3/16/needle-felting-shapes-using-cookie-cutters",
+    "source_title": "Withers Wool and Farm《Needle Felting Shapes using Cookie Cutters》（记录 Eldersburg 图书馆 Art Discovery 活动教学步骤）",
+    "source_type": "library_workshop_tutorial",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "羊毛毡饼干造型挂饰",
+      "家居布艺",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "无须晾干，做好即可穿绳挂起；建议留 5–10 分钟清点针具。"
+  },
+  {
+    "id": "diy-244",
+    "name": "钩针棉线杯垫",
+    "category": "编织手作",
+    "gift_type": "diy",
+    "cost": 20,
+    "price": 20,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "中粗纯棉线 1 团（约 50 克）",
+      "4.0 mm 钩针",
+      "记号扣 2–3 个",
+      "毛线缝针",
+      "剪刀"
+    ],
+    "steps": [
+      "起 2 个锁针，从第二个锁针里钩 6 个短针，引拔成圈并放记号扣。",
+      "第 2 圈每针加 1 针，共 12 针；第 3 圈隔 1 针加 1 针，共 18 针。",
+      "之后每圈比上一圈多隔 1 针再加 1 针，逐圈钩到直径约 9–10 厘米。",
+      "最后一圈引拔收尾，剪断线留 10 厘米，用缝针把线头穿进背面针目藏好。",
+      "轻拉定形，检查杯垫是否平整；边缘翘起时用湿毛巾压平后阴干。"
+    ],
+    "preservation": "冷水手洗，轻压去水后平铺阴干；不要烘干和漂白，起毛时可用小剪刀轻修。",
+    "allergens": [
+      "棉线染料和洗涤剂残留可能刺激敏感皮肤"
+    ],
+    "safety_notes": "钩针尖端细，不要朝向眼睛和孩子；线头剪短收好，避免缠绕婴幼儿手指。成品可垫温杯，不接触明火和炉灶。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "thank_you",
+      "onboarding",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague",
+      "partner",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "low_key",
+      "practical",
+      "home",
+      "personal",
+      "customizable"
+    ],
+    "description": "从一小圈短针开始，逐圈加针成一块圆杯垫；颜色可选对方常用的杯子或房间色调，适合乔迁、新工位或爱喝热茶的人。",
+    "risk_notes": "新手容易数错针数，导致边缘起波浪或杯垫翘起；先钩一个小样练手；深色棉线可能掉色，与浅色桌面隔开。",
+    "source_url": "https://sfpl.org/events/2026/01/31/workshop-crochet-coaster-beginners",
+    "source_title": "San Francisco Public Library《Workshop: Crochet Coaster for Beginners》",
+    "source_type": "public_library_program",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "钩针棉线杯垫",
+      "编织手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "钩完藏好线头即可用，无须晾干；首次练习可多留 20 分钟。"
+  },
+  {
+    "id": "diy-245",
+    "name": "衍纸海洋风贺卡",
+    "category": "纸艺手作",
+    "gift_type": "diy",
+    "cost": 22,
+    "price": 22,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "0.3 厘米宽衍纸条（海蓝、浅绿、米白各 1 包）",
+      "衍纸笔或牙签",
+      "白乳胶",
+      "点胶牙签",
+      "A5 浅色卡纸",
+      "镊子",
+      "信封"
+    ],
+    "steps": [
+      "取一条 16 厘米海蓝纸条，一端插入衍纸笔顶端，均匀卷紧后取下自然松开成圈。",
+      "在纸条末端涂少量胶固定，捏住一端向中心压成水滴形，做出 5–6 枚贝壳滴。",
+      "另卷几条 8 厘米短纸条，松卷后不捏紧，粘在卡纸上做小水波与小气泡。",
+      "在卡纸上先摆出贝壳和水波的位置，确定构图后逐枚在背面点胶粘牢。",
+      "用米白纸条卷一个小圆心贴在角落，等胶干后再写字、装信封。"
+    ],
+    "preservation": "平放、防潮防压保存；装入硬卡纸信封或小盒，避免卷饰受挤压变形。",
+    "allergens": [
+      "纸粉和乳胶类胶水可能引起敏感"
+    ],
+    "safety_notes": "衍纸笔尖端和牙签会扎手，用镊子夹取小卷；胶水勿入口，操作后洗手，桌面铺纸收集碎纸屑。",
+    "occasions": [
+      "thank_you",
+      "birthday",
+      "graduation",
+      "holiday",
+      "teacher_day"
+    ],
+    "relations": [
+      "friend",
+      "mentor",
+      "classmate",
+      "colleague",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "low_key",
+      "portable"
+    ],
+    "description": "把细纸条卷成贝壳和水波，做一张有层次的海洋风贺卡；可以把你们去过的海边或共同喜欢的贝壳元素藏进图案里。",
+    "risk_notes": "纸条受潮会膨胀变形，胶太多会使卷饰起皱；卷得太紧回弹不自然，先做几个试卷再上正式卡片。",
+    "source_url": "https://www.brandywine.org/museum/blog/diy-paper-quilling",
+    "source_title": "Brandywine Museum of Art《DIY Paper Quilling》",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "衍纸海洋风贺卡",
+      "纸艺手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "每个卷的胶合处按住约 10–20 秒；整张卡摊平晾约 20 分钟再装信封。"
+  },
+  {
+    "id": "diy-246",
+    "name": "手缝皮革书签",
+    "category": "皮具手作",
+    "gift_type": "diy",
+    "cost": 48,
+    "price": 48,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "materials": [
+      "预裁植鞣革书签 1–2 条",
+      "皮革印花工具与手柄",
+      "木槌",
+      "打孔器或旋转冲",
+      "皮革染料或保护油",
+      "海绵与干布",
+      "皮绳或棉线",
+      "垫板"
+    ],
+    "steps": [
+      "用湿海绵把植鞣革表面均匀擦湿，放在垫板上，用铅笔轻画出要压印的字母或图案位置。",
+      "把印花工具对准皮革，垂直放在图案位置，用木槌轻敲一下即移开，逐枚排成名字缩写或小图形。",
+      "在书签顶部用打孔器打穿绳孔，孔边再润湿并压一遍边缘。",
+      "皮革阴干后，用海绵薄涂皮革染料或保护油，干布擦去多余颜色，放置晾干。",
+      "剪一段皮绳穿过顶孔，打结或加一颗木珠；整理边缘，附一张“不要浸泡、避免暴晒”的说明。"
+    ],
+    "preservation": "保持干燥，远离水、油和长时间阳光直射；表面发干时可少量涂皮革保养油，颜色会随时间变深。",
+    "allergens": [
+      "皮革染料、鞣剂和保养油可能引起皮肤敏感"
+    ],
+    "safety_notes": "木槌敲击时手指远离工具，打孔器需成人使用；染料戴手套、开窗通风，避免沾到食物和织物，皮肤接触后及时清洗。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "teacher_day",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "mentor",
+      "colleague",
+      "classmate",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "practical",
+      "portable",
+      "traditional"
+    ],
+    "description": "把名字缩写或一个小图案敲进皮革，穿一根皮绳做成耐用书签；用久了会带上手和书的颜色，适合爱读纸质书的人。",
+    "risk_notes": "植鞣革遇水会留水印，压印敲太深会破皮；染料可能转移到浅色书页，染后充分干燥并垫一层纸再夹入书中。",
+    "source_url": "https://4h.extension.illinois.edu/ways-participate/projects/visual-arts-leather",
+    "source_title": "Illinois 4-H Extension《Visual Arts Leather》（Leather Bookmark 活动：润湿、印花、打孔、上染、穿绳）",
+    "source_type": "university_extension_4h",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "手缝皮革书签",
+      "皮具手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "湿润皮革压印后需阴干 2–4 小时再上染料；染料干后再穿绳，建议上午开工、当天完成。"
+  },
+  {
+    "id": "diy-247",
+    "name": "石膏香薰石",
+    "category": "香氛手作",
+    "gift_type": "diy",
+    "cost": 35,
+    "price": 35,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "熟石膏粉（Plaster of Paris）约 300 克",
+      "清水",
+      "硅胶模具或纸杯",
+      "一次性搅拌杯与搅拌棒",
+      "丙烯颜料与画笔",
+      "香薰精油或香水",
+      "细砂纸",
+      "挂绳（可选）"
+    ],
+    "steps": [
+      "按石膏包装比例把石膏粉缓慢加入水中，搅拌成酸奶状，倒入硅胶模具至八分满。",
+      "轻震模具排出气泡，静置 30–60 分钟至完全硬化后脱模。",
+      "脱模后晾至表面干爽，用细砂纸轻磨毛边，背面留出一块不上色的粗糙吸水区。",
+      "用丙烯颜料给正面薄涂底色和图案，干透后在不吸水区滴 3–5 滴香薰精油，静置吸收。",
+      "装袋前垫一层纸，滴油面朝上；附说明：香味变淡时补滴，避免接触皮肤和入口。"
+    ],
+    "preservation": "阴凉干燥处放置，避水避晒；香味约可持续数周，补滴精油即可；不用时用纸包好防尘。",
+    "allergens": [
+      "石膏粉尘、香精精油和丙烯颜料可能引起呼吸道或皮肤过敏"
+    ],
+    "safety_notes": "石膏粉加水会发热，操作时戴手套并保持通风；石膏浆不要倒入下水道；精油不可内服，孕期、婴幼儿和宠物家庭先确认。",
+    "occasions": [
+      "birthday",
+      "housewarming",
+      "thank_you",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "colleague",
+      "partner",
+      "family",
+      "mentor"
+    ],
+    "tags": [
+      "diy",
+      "fragrance",
+      "personal",
+      "customizable",
+      "low_key",
+      "home"
+    ],
+    "description": "用石膏倒出小山或云朵形状，干后自己上色、滴上喜欢的精油，做一块放在衣柜或书桌的扩香石，不需要火电。",
+    "risk_notes": "石膏易磕碰崩角，脱模过早会碎；精油可能在浅色石膏上留油印，先小面积试滴；香味偏好因人而异。",
+    "source_url": "https://millburnlibrary.libcal.com/event/17750034",
+    "source_title": "Millburn Public Library《CREATIVE AGING: MAKE AN AROMA STONE WITH MEI MEI & MO》",
+    "source_type": "public_library_program",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "石膏香薰石",
+      "香氛手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "倒模后静置约 30–60 分钟硬化脱模；颜料与胶干透后再滴精油，当天可完成。"
+  },
+  {
+    "id": "diy-248",
+    "name": "拼豆像素杯垫",
+    "category": "生活手作",
+    "gift_type": "diy",
+    "cost": 28,
+    "price": 28,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "拼豆（5 mm 或 2.6 mm，若干色）",
+      "方形或异形拼豆板",
+      "熨烫纸",
+      "家用熨斗",
+      "镊子",
+      "厚书（压平用）"
+    ],
+    "steps": [
+      "在拼豆板上按杯子主题或字母缩写排图案，边缘留 2–3 圈豆，确认每颗豆都套在钉上。",
+      "图案完成且没有缺色后，由成人把熨烫纸盖在豆面上，熨斗开中温，不要用力压死。",
+      "以画圈方式轻熨约 10–20 秒，透过纸看到豆孔略收缩即可移开熨斗。",
+      "取下熨烫纸，等豆片略凉，从拼豆板取下翻面，盖熨烫纸再熨另一面。",
+      "用厚书压平冷却 10 分钟，检查是否平整；背面贴软木或防滑垫可当杯垫。"
+    ],
+    "preservation": "常温干燥处使用；避免阳光直射和高温，防止塑料变形；清洁时用湿布擦，不长时间泡水。",
+    "allergens": [
+      "塑料豆加热时可能有气味，对气味敏感者先在通风处试做"
+    ],
+    "safety_notes": "熨烫必须由成人完成，熨斗和刚烫好的豆片很烫；全程开窗通风，出现刺鼻气味立即停止；小颗拼豆远离幼儿和宠物，防止误吞。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "onboarding",
+      "holiday",
+      "thank_you"
+    ],
+    "relations": [
+      "friend",
+      "classmate",
+      "colleague",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "distinctive",
+      "low_key",
+      "home"
+    ],
+    "description": "把喜欢的像素图案或球队配色排成豆板，再熨成一块彩色小垫；可做杯垫、钥匙扣或挂饰，适合爱游戏和像素风的人。",
+    "risk_notes": "熨烫过度会让豆孔完全闭合甚至粘在板上，先拿少量豆试温；成品凹凸不平不宜直接放滚烫锅具，只垫常温杯子。",
+    "source_url": "https://perler.com/blogs/projects/standard-fusing-method",
+    "source_title": "Perler《Standard Fusing Method》（官方熨烫步骤与成人操作提示）",
+    "source_type": "manufacturer_instructions",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "拼豆像素杯垫",
+      "生活手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "熨烫后压平冷却约 10 分钟即可使用；整件约 50–60 分钟。"
+  },
+  {
+    "id": "diy-249",
+    "name": "手缝线迹祝福卡",
+    "category": "刺绣手作",
+    "gift_type": "diy",
+    "cost": 12,
+    "price": 12,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "300 克左右白卡纸或厚卡 1 张",
+      "绣花线 2–3 色",
+      "绣花针",
+      "锥子或粗针",
+      "废纸板",
+      "铅笔",
+      "剪刀",
+      "双面胶（可选）"
+    ],
+    "steps": [
+      "把卡纸对折，在正面用铅笔轻画一枚心形、叶片或对方名字首字母的轮廓。",
+      "把卡纸垫在废纸板上，沿轮廓每隔约 0.5 厘米用锥子扎一个小孔。",
+      "选第一色绣线穿针，从背面起针，跨一格穿到下一孔，逐段用平针或交叉针缝出轮廓。",
+      "绣到终点在背面打结固定，留 2 厘米线尾；换色时从背面收线，保持正面线条整齐。",
+      "检查孔位有没有撕裂，背面贴一层薄纸盖住线结；内页写祝福，装入信封。"
+    ],
+    "preservation": "平放并避免受压；线迹怕潮怕拉扯，长期保存可夹在书页或另附信封，不要用湿布擦拭。",
+    "allergens": [
+      "绣线染料和纸张涂层可能引起敏感"
+    ],
+    "safety_notes": "锥子和绣针尖锐，扎孔时指向废纸板并远离手指；纸卡较硬时别用力过猛，针具用完及时收好，远离儿童。",
+    "occasions": [
+      "birthday",
+      "thank_you",
+      "graduation",
+      "teacher_day",
+      "holiday"
+    ],
+    "relations": [
+      "friend",
+      "mentor",
+      "classmate",
+      "family",
+      "partner"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "low_key",
+      "portable",
+      "traditional"
+    ],
+    "description": "在卡纸上扎一圈小孔，用彩色绣线一针一线缝出一个心形或字母；适合把感谢缝进一张可以长期收藏的卡片。",
+    "risk_notes": "孔距太密会把卡纸撕裂，太疏则图案不完整；线拉太紧会使纸面拱起，先做一张小样试孔距。",
+    "source_url": "https://www.brandywine.org/museum/blog/hand-stitched-valentines",
+    "source_title": "Brandywine Museum of Art《Hand-Stitched Valentines》",
+    "source_type": "museum_education",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "手缝线迹祝福卡",
+      "刺绣手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "缝完即可送；若用胶固定背面线头，平压约 20 分钟。"
+  },
+  {
+    "id": "diy-250",
+    "name": "棉布书衣",
+    "category": "布艺收纳",
+    "gift_type": "diy",
+    "cost": 45,
+    "price": 45,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "进阶",
+    "materials": [
+      "纯棉表布约 60×30 厘米",
+      "里布或薄衬（可选）",
+      "同色缝纫线",
+      "布夹或珠针",
+      "尺子",
+      "剪刀",
+      "手缝针或缝纫机",
+      "可水洗记号笔"
+    ],
+    "steps": [
+      "先把棉布过水洗净晾干，量出书闭合时的宽、高与书脊，按“宽+20 厘米、高+5 厘米”裁布。",
+      "布正面朝下，左右短边各向内折 1 厘米并压平，再缝合固定，作为两侧插袋。",
+      "把书放到布中央，左右把布折到封面和封底，调整松紧后用夹子固定两侧折线。",
+      "在折好的上下两端画出离书边约 3 毫米的缝线，用回针沿上下两边缝出兜住封面的口袋。",
+      "试套一次书，能平顺翻页再修剪线头；需要时在背后缝一小段布条或丝带做书签。"
+    ],
+    "preservation": "可水洗，取出书后用冷水轻柔手洗或机洗；晾干后低温熨平，避免高温损伤书封或衬布。",
+    "allergens": [
+      "棉布染料、洗涤剂或布衬胶可能引起皮肤敏感"
+    ],
+    "safety_notes": "用缝纫机时手指离针位 1 厘米以上、慢速压布；手缝时注意针尖；热熔衬需按说明熨烫并开窗通风。",
+    "occasions": [
+      "birthday",
+      "graduation",
+      "thank_you",
+      "holiday",
+      "teacher_day"
+    ],
+    "relations": [
+      "friend",
+      "mentor",
+      "classmate",
+      "partner",
+      "family"
+    ],
+    "tags": [
+      "diy",
+      "personal",
+      "customizable",
+      "practical",
+      "portable",
+      "home"
+    ],
+    "description": "量着对方最常翻的那本书做一件布书衣，左右各有一个口袋包住封面，翻开时书脊仍能平展；适合爱读纸质书的人。",
+    "risk_notes": "书衣尺寸要按具体书的宽高和书脊量，松了会滑、紧了压书脊；深浅拼布可能掉色，先单独洗涤确认；只做平装或硬壳书。",
+    "source_url": "https://hellosewing.com/how-to-make-fabric-book-cover/",
+    "source_title": "HelloSewing《How to Make a Fabric Book Cover (VIDEO) – Easy Book Jacket》",
+    "source_type": "craft_tutorial",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "棉布书衣",
+      "布艺收纳",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "布料需提前过水晾干；量裁、缝制约 1.5 小时，做完当天可用。"
+  },
+  {
+    "id": "diy-251",
+    "name": "棉绳打结小挂毯",
+    "category": "编织手作",
+    "gift_type": "diy",
+    "cost": 25,
+    "price": 25,
+    "prep_days": 1,
+    "delivery_days": 1,
+    "difficulty": "入门",
+    "materials": [
+      "3 mm 纯棉绳约 12 米",
+      "直径 25–30 厘米木棍或树枝",
+      "剪刀",
+      "尺子",
+      "纸胶带"
+    ],
+    "steps": [
+      "把棉绳剪成 6 根约 1.2 米和 4 根约 0.6 米的绳段，对折后依次用云雀结挂在木棍上，两端留出挂绳。",
+      "第一排把相邻两根绳打方形结，形成一组；下一排在上一排两组之间插空，排成菱形。",
+      "在菱形中心穿入一根短绳，打半方形结做小叶片；左右各做一片，保持对称。",
+      "在下方用最外侧绳作轴线，打斜卷结收出倒三角边缘，剪掉多余绳长并留整齐流苏。",
+      "把木棍两端挂绳系紧，挂到墙上试高低，轻梳流苏，背面写日期。"
+    ],
+    "preservation": "保持干燥，局部抖灰或用吸尘器软毛刷清洁；避免水洗和长时间暴晒，受潮后需晾干防霉。",
+    "allergens": [
+      "棉绳染料和木棍表面处理剂可能引起皮肤敏感"
+    ],
+    "safety_notes": "剪刀和木棍边缘注意磕碰，挂点要牢固；成品会积灰，儿童或宠物可能抓咬流苏，远离火源和热风口。",
+    "occasions": [
+      "housewarming",
+      "birthday",
+      "thank_you",
+      "holiday",
+      "onboarding"
+    ],
+    "relations": [
+      "friend",
+      "family",
+      "colleague",
+      "partner",
+      "classmate"
+    ],
+    "tags": [
+      "diy",
+      "home",
+      "low_key",
+      "personal",
+      "customizable",
+      "distinctive"
+    ],
+    "description": "用云雀结起头、方形结打出一串菱形，再穿几片小叶片；尺寸不大，适合挂在书桌旁或新家的白墙。",
+    "risk_notes": "绳子剪短后无法加长，先量好再剪；打结松紧不均会让挂毯歪斜，挂之前先在桌上调平。",
+    "source_url": "https://programminglibrarian.org/programs/hygge-winter-away-macrame-wall-hanging",
+    "source_title": "Programming Librarian《Hygge Winter Away: Macrame Wall Hanging》",
+    "source_type": "library_programming_resource",
+    "verified_status": "source_checked",
+    "last_checked": "2026-12-17",
+    "status": "active",
+    "keywords": [
+      "棉绳打结小挂毯",
+      "编织手作",
+      "手作",
+      "diy"
+    ],
+    "waiting_note": "打好结即可挂起，无需晾干；整理流苏约 10 分钟。"
+  }
+]

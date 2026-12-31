@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="240" viewBox="0 0 1600 240" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="water" x2="0%" y2="100%"><stop stop-color="#a4c9cd"/><stop offset="1" stop-color="#d9e8e5"/></linearGradient>
+ <linearGradient id="cloud" x2="0%" y2="100%"><stop stop-color="#d3e4e7" stop-opacity="0"/><stop offset="1" stop-color="#d3e4e7"/></linearGradient>
+ <pattern id="ripples" width="481" height="62" patternUnits="userSpaceOnUse"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".67" d="M25 8h66m12 0h6m93 20h140m6 0h26M30 45h14m49 0h104m214-32h31m-60 36h62M129 17h22"/></pattern>
+</defs>
+<path fill="url(#cloud)" d="M0 0h1600v166H0z"/>
+<path fill="#bfd5d9" d="M0 86l34 15 26-4 63 20 46-4 39 11 46 2 37 13 53-5 44 11 33-4 80 13 54-6 79 14H0zm990 75 52-9 79 3 86-12 60 1 59-15 69-2 56-25 37-5 40 5 72-30v102z"/>
+<path fill="#95b7bf" d="M0 115l50 5 49 16 63 3 81 19 127 7H0zm1248 53 64-8 94-16 15-5 31-2 36-15 23 3 26-16 22 6 41-18v77z"/>
+<path fill="url(#water)" d="M0 162h1600v78H0z"/>
+<path fill="url(#ripples)" d="M0 163h1600v77H0z"/>
+<g transform="translate(1445 174)" fill="#fffdf4">
+ <path d="M-5 -37v34h-21zM-1 -29v26h18z"/><path fill="#557f8a" d="M-30 0h52l-6 5h-40z"/><path stroke="#638493" d="M-4 0v-40"/><path fill="#c6845d" d="M-3 -39h13l-13 5z"/><path stroke="white" stroke-width="2" d="M-37 6h71m-61 5h21"/>
+</g>
+<g fill="none" stroke="#668d97" stroke-linecap="round" stroke-width="2">
+ <path d="M82 85q8-2 15 6 6-10 17-9m15-21q7 0 10 5 5-7 13-7M171 82q7 0 10 4 2-5 9-6"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+runtime_state/
+__pycache__/
+*.pyc
+*.sqlite3
+*.log
+*.zip
+*.tar.gz
+*.bak
+.DS_Store

@@ -1,0 +1,1757 @@
+/* GiftRight R8 Atelier & Responsive Polish Overrides (extracted from styles.css) */
+/* R8 polish: prevent narrow Atelier postcard horizontal scrollbar */
+#letterDialog .letter-paper { overflow-x: hidden; }
+/* R8 polish: eliminate native/global select background arrow on .gr-sorting */
+.gr-sorting select { background-image: none !important; -webkit-appearance: none !important; -moz-appearance: none !important; appearance: none !important; }
+/* R8 final UI polish: remove duplicate :after chevron on .gr-sorting & top-align Atelier clerk frames */
+.gr-sorting:after, .gr-sorting::after { display: none !important; content: none !important; }
+.gr-sorting select { padding: 3px 10px 3px 6px !important; -webkit-appearance: auto !important; appearance: auto !important; }
+[data-skin=atelier] .story-screen[data-art=atelier] .story-cel,
+[data-skin=atelier] #wrapStage .ribbon-shot { background-position: center top !important; }
+[data-skin=atelier] .gr-reel { object-position: center top !important; }
+/* R8 blind-user lab P0 fixes: Atelier mobile CTA visibility, Pixel active skin contrast, spacious mobile chat bottom sheet, sticky dock clearance, signature padding */
+html[data-skin=atelier] #basicView #startPair { background: #194d5c !important; color: #ffffff !important; opacity: 1 !important; visibility: visible !important; }
+html[data-skin=atelier] #basicView #startPair:hover { background: #123d4a !important; }
+html[data-skin=pixel] .skin-options button[aria-pressed=true] { font-weight: 700 !important; }
+#letterSenderSign { padding-right: 16px !important; min-width: 112px !important; }
+@media (max-width: 640px) {
+  #chatView[open] { max-height: 82dvh !important; min-height: 56dvh !important; }
+  #chatView .chat-messages { height: auto !important; min-height: 180px !important; max-height: 44dvh !important; flex: 1 1 auto !important; }
+  #chatView .chat-resize, #chatView [data-resize] { display: none !important; }
+  .gr-stack, .cards { padding-bottom: 96px !important; }
+  .gr-hero, .gift-detail, #detailPlate { scroll-margin-top: 76px !important; }
+}
+/* R8 Atelier native 900x600 (3:2) framing + centered circular avatars */
+html[data-skin=atelier] #basicView .hero .lead .window,
+html[data-skin=atelier] .wizard-shell .wizard-aside .notetaker {
+  aspect-ratio: 3 / 2 !important;
+  height: auto !important;
+}
+html[data-skin=atelier] #basicView .hero .lead .window .stage {
+  overflow: hidden !important;
+  background-color: #f4efe4 !important;
+}
+html[data-skin=atelier] :is(#basicView .hero .lead .window .stage, .wizard-shell .wizard-aside .notetaker) .story-screen[data-art=atelier] .story-cel {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: auto !important;
+  transform: none !important;
+  background-size: cover !important;
+  background-position: center center !important;
+}
+html[data-skin=atelier] :is(#basicView .hero .lead .window .stage, .wizard-shell .wizard-aside .notetaker) .story-screen[data-art=atelier] .story-cel > .gr-reel {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+/* Recenter circular avatars onto new 900x600 full-headroom face center (~70.9% X, ~29% Y) */
+html[data-skin=atelier] .has-terrace .t-guide .companion .clerk-pose .story-screen[data-art=atelier] {
+  width: 340% !important;
+  height: 226.7% !important;
+  inset: -15% auto auto -191% !important;
+}
+html[data-skin=atelier] .has-terrace .t-guide .companion .clerk-pose .story-screen[data-art=atelier] .story-cel {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  transform: none !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+}
+html[data-skin=atelier] .has-terrace .t-guide .companion .clerk-pose .story-screen[data-art=atelier] .story-cel > .gr-reel {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: fill !important;
+}
+html[data-skin=atelier] #chatView #assistantTitle .story-screen[data-art=atelier] .story-cel {
+  width: 340% !important;
+  height: 226.7% !important;
+  left: -191% !important;
+  top: -15% !important;
+  transform: none !important;
+  aspect-ratio: auto !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+}
+html[data-skin=atelier] #chatView .chat-avatar .portrait {
+  background-position: 70.5% 24% !important;
+  background-size: 380% auto !important;
+}
+
+/* R8 Atelier final cohesive polish: 260ms fade, 0ms hero still, notetaker pill, wrapStage spacing */
+html[data-skin=atelier] .gr-reel.gr-out {
+  transition: opacity 260ms ease-in-out !important;
+}
+html[data-skin=atelier] #basicView .hero .lead .window .stage {
+  background: #f4efe4 url("/assets/img/b09a82a1e7d43a.webp") center center / cover no-repeat !important;
+}
+html[data-skin=atelier] .wizard-shell .wizard-aside .notetaker .talk-tip {
+  top: auto !important;
+  bottom: 4px !important;
+  left: 4px !important;
+  right: auto !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 2px 7px !important;
+  font-size: 11px !important;
+  line-height: 1.35 !important;
+  opacity: 0.94 !important;
+}
+html[data-skin=atelier] .wizard-shell .wizard-aside .notetaker .received {
+  top: 4px !important;
+  left: 4px !important;
+  bottom: auto !important;
+  height: 22% !important;
+}
+@media (min-width: 861px) {
+  #letterDialog.unboxing #wrapStage {
+    justify-content: center !important;
+  }
+  #letterDialog.unboxing #wrapStage .silk-tray {
+    margin-top: 10px !important;
+  }
+}
+html[data-skin=atelier] #wrapStage .ribbon-shot {
+  background-position: center center !important;
+  background-size: cover !important;
+}
+html[data-skin=atelier] #wrapStage .ribbon-shot video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+/* P1 #7: AI ready anti-jump banner & pre-wrap source check reminder */
+.gr-ai-ready-bar {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px 6px 14px;
+  border-radius: 999px;
+  background: var(--t-paper, #fbf7f0);
+  color: var(--work-ink, #2b2926);
+  border: 1px solid var(--t-action, #b76039);
+  box-shadow: 0 8px 24px rgba(43, 41, 38, .16);
+  font-size: 13px;
+  line-height: 1.35;
+  max-width: calc(100vw - 24px);
+}
+.gr-ai-ready-apply {
+  background: none;
+  border: 0;
+  padding: 2px 4px;
+  color: var(--t-action, #b76039);
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gr-ai-ready-apply:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gr-ai-ready-close {
+  background: none;
+  border: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: inherit;
+  opacity: .68;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.gr-ai-ready-close:hover { opacity: 1; background: rgba(43, 41, 38, .08); }
+.dock-check-note {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  line-height: 1.35;
+  opacity: .78;
+}
+.dock-check-note a {
+  color: #f6e7c8;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  margin-inline: 3px;
+}
+.dock-check-note a:hover { color: #ffffff; }
+.wrap-check-note a {
+  color: var(--green, #2f6b56);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  margin-inline: 2px;
+}
+.wrap-check-note {
+  grid-column: 1 / -1;
+  margin: 8px auto 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--work-ink, #4a4741);
+  opacity: .84;
+  text-align: center;
+  max-width: 92%;
+}
+@media (max-width: 720px) {
+  .dock-check-note { display: none; }
+}
+
+/* === R8 UI & Art Polish 2026-12-18 START === */
+/* P0 #1: Ensure Pixel wrap modal handover summary text stays dark & legible */
+html[data-skin=pixel] #letterDialog .gr-handover,
+html[data-skin=pixel] #letterDialog .gr-handover summary,
+html[data-skin=pixel] #letterDialog .gr-handover summary span,
+html[data-skin=pixel] #letterDialog .gr-handover p {
+  color: var(--work-ink, #523020);
+}
+html[data-skin=pixel] #letterDialog .gr-handover b {
+  color: var(--post-mid, #8c2d25);
+}
+
+/* P0 #2: Remove Atelier wrap modal left/right pillarbox bars (match 3:2 media) */
+html[data-skin=atelier] body #letterDialog.unboxing #wrapStage .film {
+  aspect-ratio: 3 / 2;
+}
+html[data-skin=atelier] #letterDialog.unboxing #wrapStage .film :is(#packCanvas, .wrap-movie) {
+  object-fit: cover;
+}
+
+/* P0 #3: Narrow-screen wrap note full-span + roadshow projection legibility */
+.wrap-check-note {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  opacity: .92;
+}
+.dock-check-note {
+  font-size: 12.5px;
+  opacity: .92;
+}
+.dock-feedback-btn {
+  background: none;
+  border: 0;
+  color: #f6e7c8;
+  opacity: .85;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  font-size: 12px;
+  margin-left: 8px;
+  padding: 0;
+}
+.dock-feedback-btn:hover { color: #ffffff; opacity: 1; }
+html[data-skin="atelier"] .wizard-main #giftForm .budget-shortcuts button[aria-pressed="true"],
+html[data-skin="atelier"] #giftForm .budget-shortcuts button[aria-pressed="true"] {
+  background: #1d4d6b;
+  border-color: #1d4d6b;
+  color: #ffffff;
+}
+html[data-skin="pixel"] .wizard-main #giftForm .budget-shortcuts button[aria-pressed="true"],
+html[data-skin="pixel"] #giftForm .budget-shortcuts button[aria-pressed="true"] {
+  background: #8c2d25;
+  border-color: #8c2d25;
+  color: #fff8ea;
+}
+
+/* P1 #1: Separate Pixel result list hover fill from active selected row */
+html[data-skin=pixel] body main .has-terrace.active .terrace .gr-eight .gr-slot.gift-choice:not([aria-current=true]):enabled:hover {
+  background: rgba(246, 224, 174, .34);
+  box-shadow: inset 2px 0 0 rgba(137, 96, 57, .42);
+}
+
+/* P1 #2: Soften flying thumbnail transition */
+.parcel-flight {
+  opacity: .88;
+  filter: drop-shadow(0 4px 8px rgba(32, 42, 48, .22));
+}
+
+/* P1 #3: Soften Atelier category illustration badge with warm frosted glass */
+html[data-skin=atelier] body .has-terrace .terrace .t-stage .t-art .t-sketch {
+  background: rgba(34, 46, 54, .62);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 999px;
+  padding: 3px 9px;
+  border: 1px solid rgba(255, 253, 246, .22);
+}
+
+/* P2: Native pixel-art wrap-done illustration overlay for Pixel skin */
+html[data-skin=pixel] #letterDialog.unboxing #wrapStage .film::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  background: url("./pixel_wrap_done.jpg") center / cover no-repeat;
+  image-rendering: pixelated;
+  transition: opacity .26s ease;
+}
+html[data-skin=pixel] #letterDialog.unboxing.wrapped #wrapStage .film::after {
+  opacity: 1;
+}
+/* === R8 UI & Art Polish 2026-12-18 END === */
+
+/* === R8 Selection UX Polish 2026-12-18 START === */
+.r8-gender-hint {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  opacity: 0.78;
+}
+
+.diy-budget-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 10px;
+}
+
+.diy-budget-shortcuts button {
+  border: 1px solid rgba(90, 68, 48, 0.28);
+  background: rgba(255, 252, 245, 0.88);
+  color: inherit;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 120ms ease;
+}
+
+.diy-budget-shortcuts button[aria-pressed="true"] {
+  background: #2f5d50;
+  color: #fffdf8;
+  border-color: #2f5d50;
+}
+
+html[data-skin="pixel"] .diy-budget-shortcuts button {
+  border-radius: 2px;
+  border: 2px solid #2b241c;
+  background: #f6eedc;
+  color: #2b241c;
+}
+
+html[data-skin="pixel"] .diy-budget-shortcuts button[aria-pressed="true"] {
+  background: #2b241c;
+  color: #fff6df;
+}
+
+.r8-customs-region-hint {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px dashed rgba(138, 92, 46, 0.45);
+  background: rgba(255, 248, 232, 0.72);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.r8-customs-region-hint[hidden] {
+  display: none !important;
+}
+
+.r8-customs-region-hint label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a3520;
+}
+
+.r8-customs-region-hint input {
+  flex: 1 1 180px;
+  min-width: 150px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(110, 82, 52, 0.35);
+  background: #ffffff;
+  color: #261d14;
+  font-size: 13.5px;
+}
+
+html[data-skin="pixel"] .r8-customs-region-hint {
+  border-radius: 2px;
+  border: 2px dashed #5d462e;
+  background: #f8efd8;
+}
+
+html[data-skin="pixel"] .r8-customs-region-hint input {
+  border-radius: 2px;
+  border: 2px solid #2b241c;
+}
+
+.r8-quick-jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgba(255, 252, 245, 0.82);
+  border: 1px solid rgba(98, 76, 54, 0.18);
+}
+
+.r8-quick-jump[hidden] {
+  display: none !important;
+}
+
+.r8-quick-jump-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  opacity: 0.76;
+  margin-right: 2px;
+}
+
+.r8-jump-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid rgba(98, 76, 54, 0.28);
+  background: rgba(255, 255, 255, 0.92);
+  color: #2b231b;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12.5px;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 120ms ease;
+}
+
+.r8-jump-pill:hover {
+  background: #f2e8d5;
+  border-color: rgba(98, 76, 54, 0.55);
+  transform: translateY(-1px);
+}
+
+.r8-jump-pill.is-route {
+  background: rgba(47, 93, 80, 0.1);
+  border-color: rgba(47, 93, 80, 0.36);
+  color: #1f473c;
+  font-weight: 600;
+}
+
+.r8-jump-pill.is-route:hover {
+  background: #2f5d50;
+  color: #fffdf8;
+}
+
+html[data-skin="pixel"] .r8-quick-jump {
+  border-radius: 2px;
+  border: 2px solid #2b241c;
+  background: #f5ecda;
+}
+
+html[data-skin="pixel"] .r8-jump-pill {
+  border-radius: 2px;
+  border: 2px solid #2b241c;
+  background: #fff8ea;
+  color: #2b241c;
+}
+
+html[data-skin="pixel"] .r8-jump-pill.is-route {
+  background: #e4efe9;
+  color: #1a3b31;
+}
+
+html[data-skin="pixel"] .r8-jump-pill:hover {
+  background: #2b241c;
+  color: #fff6df;
+}
+/* === R8 Selection UX Polish 2026-12-18 END === */
+
+/* === R8 Live UI Audit Fixes 2026-12-19 START === */
+/* 1. Top brief-switcher bar removed (redundant with dual-column list below) */
+.r8-quick-jump {
+  display: none !important;
+}
+/* Keep spotlight card balanced now that 商品信息 <details> is removed on purchased cards */
+.t-stage .t-story:has(.t-more:empty) {
+  justify-content: center;
+}
+.t-stage .t-more:empty {
+  display: none;
+}
+
+/* Spotlight card: clean 2-row architecture (Row 1: Art | Story, Row 2: Full-width 选购提醒) */
+html[data-skin] body .has-terrace .terrace .t-stage {
+  row-gap: 0;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-titlebox {
+  display: block;
+  margin-bottom: 16px;
+}
+.t-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-titlebox h2 {
+  font-size: clamp(23px, 2.35vw, 34px);
+  line-height: 1.26;
+  letter-spacing: 0.01em;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-titlebox .t-price {
+  display: inline-block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #a9442a;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+html[data-skin="pixel"] body .has-terrace .terrace .t-stage .t-story .t-titlebox .t-price {
+  color: #8c2d25;
+}
+.gr-attr-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 4px;
+}
+.gr-attr-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #35505e;
+  background: rgba(53, 80, 94, 0.08);
+  border: 1px solid rgba(53, 80, 94, 0.16);
+  white-space: nowrap;
+}
+html[data-skin="pixel"] .gr-attr-chip {
+  border-radius: 2px;
+  color: #2b241c;
+  background: #f3e6ca;
+  border: 1.5px solid #5d462e;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 18px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.gr-ai-match-note {
+  display: block;
+  margin: 10px 0 0;
+  padding: 9px 0 0;
+  border-top: 1px solid rgba(53, 80, 94, 0.12);
+}
+.gr-ai-match-head {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #6b7278;
+  margin: 0 0 3px;
+}
+.gr-ai-match-line {
+  margin: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  color: #3a4a54 !important;
+}
+.gr-ai-match-line + .gr-ai-match-line {
+  margin-top: 2px !important;
+}
+html[data-skin="pixel"] .gr-ai-match-note {
+  border-top: 1.5px dashed rgba(93, 70, 46, 0.35);
+}
+html[data-skin="pixel"] .gr-ai-match-head {
+  color: #7c5628;
+}
+html[data-skin="pixel"] .gr-ai-match-line {
+  color: #3d3024 !important;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-reason-line {
+  font-size: 15px;
+  line-height: 1.68;
+  color: var(--t-ink, #24313a);
+  margin: 0;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-reason-line + .gr-reason-line {
+  margin-top: 4px;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-reason-line.is-tradeoff {
+  color: #5d4f42;
+}
+.t-check-inner.is-multi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.t-check-list {
+  margin: 0;
+  padding: 0 0 0 18px;
+  list-style: disc;
+}
+.t-check-list li {
+  margin: 2px 0;
+  line-height: 1.6;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-actions {
+  margin: 4px 0 0 !important;
+  gap: 12px !important;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-actions button {
+  min-height: 44px !important;
+  font-size: 15px !important;
+}
+/* Full-width 2nd row for 选购提醒 — eliminates narrow right-column tower */
+html[data-skin] body .has-terrace .terrace .t-stage > .t-check {
+  grid-column: 1 / -1;
+  display: block;
+  margin: 14px 0 0;
+  padding: 12px 16px 2px;
+  border: 0;
+  border-top: 1px solid rgba(98, 76, 54, 0.16);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+html[data-skin="pixel"] body .has-terrace .terrace .t-stage > .t-check {
+  border-top: 2px dashed rgba(93, 70, 46, 0.45);
+}
+html[data-skin] body .has-terrace .terrace .t-stage > .t-check:empty {
+  display: none;
+}
+.t-check-inner {
+  display: block;
+  line-height: 1.65;
+}
+.t-check-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 10px;
+  vertical-align: baseline;
+}
+.t-check-head .t-icon {
+  margin-top: 0 !important;
+  width: 14px !important;
+  height: 14px !important;
+  color: #a6541d !important;
+  flex-shrink: 0;
+  transform: translateY(2px);
+}
+.t-check-head .gr-attention {
+  font-size: 13px;
+  font-weight: 700;
+  color: #8a4315;
+  letter-spacing: 0.01em;
+}
+.t-check-body {
+  display: inline;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #5c534a;
+}
+@media (max-width: 720px) {
+  html[data-skin] body .has-terrace .terrace .t-stage > .t-check {
+    margin-top: 12px;
+    padding: 10px 0 0;
+  }
+  .t-check-body {
+    font-size: 13px;
+  }
+}
+
+/* 2. Ensure #selectionDock title/meta contrast in ALL skins & modes (incl. Pixel + DIY) */
+html[data-skin] body #selectionDock,
+html[data-skin] body #selectionDock .dock-info,
+html[data-skin] body #selectionDock .dock-meta,
+html[data-skin] body #selectionDock .dock-title {
+  color: #fff8e6 !important;
+}
+html[data-skin] body #selectionDock .dock-price {
+  color: #ffdc91 !important;
+}
+html[data-skin] body #selectionDock.dock-active {
+  min-height: 70px;
+  padding-top: 10px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+}
+html[data-skin] body #selectionDock #pickedArt {
+  max-height: 44px;
+  object-fit: contain;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+/* 3. Keep source link & link-feedback button visible on mobile #selectionDock — clean full-width row */
+@media (max-width: 720px) {
+  html[data-skin] body:has(#selectionDock.dock-active) {
+    padding-bottom: calc(156px + env(safe-area-inset-bottom)) !important;
+  }
+  html[data-skin] body #selectionDock .dock-container {
+    grid-template-columns: 1fr .95fr .95fr 1.25fr !important;
+    row-gap: 4px !important;
+    align-items: center !important;
+  }
+  html[data-skin] body #selectionDock .dock-info {
+    grid-column: 1 / 4 !important;
+    grid-row: 1 !important;
+    padding-right: 0 !important;
+    min-width: 0 !important;
+    align-items: flex-start !important;
+  }
+  html[data-skin] body #selectionDock .dock-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    gap: 2px 8px !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+  }
+  html[data-skin] body #selectionDock #dockClearBtn {
+    grid-column: 4 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+    align-self: flex-start !important;
+    min-height: 32px !important;
+  }
+  html[data-skin] body #selectionDock .dock-check-note,
+  .dock-check-note {
+    display: flex !important;
+    flex: 0 0 100% !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 10px !important;
+    width: 100% !important;
+    font-size: 0 !important;
+    line-height: 1.3 !important;
+    margin: 2px 0 0 !important;
+    padding: 0 !important;
+    opacity: .95 !important;
+  }
+  html[data-skin] body #selectionDock .dock-check-note a,
+  html[data-skin] body #selectionDock .dock-check-note .dock-feedback-btn {
+    font-size: 11.5px !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+  }
+  html[data-skin] body #selectionDock #dockCopyMemoBtn { grid-column: 1 !important; grid-row: 2 !important; }
+  html[data-skin] body #selectionDock #dockAdvisorBtn { grid-column: 2 !important; grid-row: 2 !important; }
+  html[data-skin] body #selectionDock #dockLetterBtn { grid-column: 3 !important; grid-row: 2 !important; }
+  html[data-skin] body #selectionDock #confirmPack { grid-column: 4 !important; grid-row: 2 !important; }
+  .dock-feedback-btn {
+    margin-left: 0 !important;
+    font-size: 11px !important;
+  }
+}
+
+/* 4. Pixel Wizard Q1/Q2 high-contrast unselected labels & crisp forest-green active tiles */
+html[data-skin="pixel"] #giftForm .choice {
+  color: #2d2218 !important;
+}
+html[data-skin="pixel"] #giftForm .choice.selected,
+html[data-skin="pixel"] #giftForm .choice[aria-pressed="true"] {
+  background: #1f4e3d !important;
+  border-color: #153629 !important;
+  color: #fff8e6 !important;
+  box-shadow: 0 2px #0f2920 !important;
+}
+html[data-skin="pixel"] #giftForm .choice.selected small,
+html[data-skin="pixel"] #giftForm .choice[aria-pressed="true"] small {
+  color: #e9eed7 !important;
+}
+
+/* 5. Mobile "问店主" (#chatView) must never overflow viewport height */
+@media (max-width: 720px) {
+  html[data-skin] body #chatView[open],
+  html[data-skin] body #chatView.float-window[open] {
+    position: fixed !important;
+    inset: auto 8px 8px 8px !important;
+    top: auto !important;
+    right: 8px !important;
+    bottom: 8px !important;
+    left: 8px !important;
+    width: calc(100vw - 16px) !important;
+    max-width: calc(100vw - 16px) !important;
+    max-height: calc(100dvh - 16px) !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+  html[data-skin] #chatView .float-content {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+  }
+  html[data-skin] #chatView .chat-panel {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+  }
+  html[data-skin] #chatView .chat-messages {
+    flex: 1 1 auto !important;
+    min-height: 96px !important;
+    height: auto !important;
+    overflow-y: auto !important;
+    overscroll-behavior: contain;
+  }
+  html[data-skin] #chatView .chat-form {
+    flex-shrink: 0 !important;
+    margin-top: 8px !important;
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
+}
+
+/* 6. Minor polish: mobile header breathing room, hide number spinners, disable resize grips, nowrap pack arrow */
+@media (max-width: 600px) {
+  .topbar {
+    padding-top: max(8px, env(safe-area-inset-top));
+    padding-bottom: 6px;
+  }
+  .skin-options button {
+    padding-block: 5px;
+  }
+}
+#giftForm input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+#giftForm input[type="number"]::-webkit-outer-spin-button,
+#giftForm input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+#giftForm textarea,
+#chatView,
+#chatView textarea {
+  resize: none !important;
+}
+#chatView .chat-resize,
+#chatView [data-resize] {
+  display: none !important;
+}
+#letterDialog .gr-handover a,
+#letterDialog .wrap-check-note a {
+  white-space: nowrap;
+}
+#chatView .chat-prompt-chips {
+  align-items: stretch;
+}
+#chatView .chat-prompt-chips .prompt-chip {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6px 8px;
+  line-height: 1.35;
+}
+.gr-slot .gift-caption {
+  text-wrap: pretty;
+  line-break: strict;
+}
+/* === R8 Live UI Audit Fixes 2026-12-19 END === */
+
+/* === R8 Design & UX Quality Overhaul 2026-12-20 START === */
+/* P0-1: Selected spotlight button uses calm outlined check state instead of heavy dark solid fill */
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-actions button.t-pick.is-selected {
+  background: rgba(31, 78, 61, 0.08) !important;
+  color: #1f4e3d !important;
+  border: 1.5px solid #1f4e3d !important;
+  box-shadow: none !important;
+}
+html[data-skin="pixel"] body .has-terrace .terrace .t-stage .t-story .t-actions button.t-pick.is-selected {
+  background: #f5edd9 !important;
+  color: #2f2318 !important;
+  border: 2px solid #493023 !important;
+  box-shadow: 0 2px 0 #493023 !important;
+}
+/* P0-1: High-contrast Dock links + >=32px mobile tap targets + strictly contained #pickedArt */
+html[data-skin] body #selectionDock .dock-check-note,
+html[data-skin] body #selectionDock .dock-check-note span {
+  color: #d6e4f0 !important;
+  opacity: .92 !important;
+}
+html[data-skin] body #selectionDock .dock-check-note a,
+html[data-skin] body #selectionDock .dock-check-note .dock-feedback-btn {
+  color: #f4e6c1 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px;
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 32px !important;
+  padding: 4px 6px !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  cursor: pointer;
+}
+html[data-skin] body #selectionDock .dock-check-note a:hover,
+html[data-skin] body #selectionDock .dock-check-note .dock-feedback-btn:hover {
+  color: #ffffff !important;
+}
+html[data-skin] body #selectionDock #pickedArt,
+html[data-skin] body #selectionDock .dock-info > svg {
+  max-height: 36px !important;
+  max-width: 36px !important;
+  width: 36px !important;
+  height: 36px !important;
+  margin: 0 !important;
+  position: static !important;
+  transform: none !important;
+  flex-shrink: 0 !important;
+  object-fit: contain !important;
+}
+html[data-skin] body #selectionDock .dock-info {
+  overflow: hidden !important;
+}
+@media (max-width: 720px) {
+  html[data-skin] body #selectionDock.dock-active {
+    padding-top: 6px !important;
+    padding-bottom: calc(8px + env(safe-area-inset-bottom)) !important;
+    min-height: 0 !important;
+  }
+  html[data-skin] body #selectionDock .dock-container {
+    grid-template-columns: 1fr 1fr 1.35fr !important;
+    row-gap: 2px !important;
+  }
+  html[data-skin] body #selectionDock .dock-btn {
+    min-height: 36px !important;
+  }
+  html[data-skin] body #selectionDock .dock-info {
+    grid-column: 1 / 3 !important;
+    grid-row: 1 !important;
+  }
+  html[data-skin] body #selectionDock #dockClearBtn {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    min-height: 30px !important;
+  }
+  html[data-skin] body #selectionDock #dockCopyMemoBtn { grid-column: 1 !important; grid-row: 2 !important; }
+  html[data-skin] body #selectionDock #dockAdvisorBtn { grid-column: 2 !important; grid-row: 2 !important; }
+  html[data-skin] body #selectionDock #confirmPack { grid-column: 3 !important; grid-row: 2 !important; }
+  html[data-skin] body #selectionDock .dock-check-note {
+    gap: 12px !important;
+    min-height: 28px !important;
+  }
+  html[data-skin] body #selectionDock .dock-check-note a,
+  html[data-skin] body #selectionDock .dock-check-note .dock-feedback-btn {
+    min-height: 28px !important;
+    padding: 4px 4px !important;
+  }
+}
+
+/* P0-2 & P0-3: Column helper subtitles + compact AI loading bar (and mobile list-first ordering) */
+html[data-skin] body .has-terrace .terrace .gr-eight .gr-heading {
+  flex-wrap: wrap !important;
+  row-gap: 2px !important;
+}
+.gr-col-sub {
+  display: block;
+  flex: 0 0 100%;
+  width: 100%;
+  order: 5;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--muted, #6f665c);
+  font-weight: 400;
+  margin: 2px 0 0;
+  white-space: normal;
+}
+.gr-eight .gr-ai .finding-gift {
+  width: 68px !important;
+  height: auto !important;
+  flex-shrink: 0;
+}
+.gr-eight.is-searching #difyWaiting,
+.gr-eight.is-searching #diyDifyWaiting {
+  padding: 16px 18px !important;
+  min-height: 0 !important;
+  justify-content: flex-start !important;
+  gap: 14px !important;
+}
+@media (max-width: 760px) {
+  .gr-eight.is-searching {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+  .gr-eight.is-searching .gr-local {
+    order: 1 !important;
+  }
+  .gr-eight.is-searching .gr-ai {
+    order: 2 !important;
+  }
+  .gr-eight.is-searching #difyWaiting,
+  .gr-eight.is-searching #diyDifyWaiting {
+    padding: 8px 12px !important;
+    min-height: 0 !important;
+    max-height: 52px !important;
+    overflow: hidden !important;
+    flex-direction: row !important;
+    align-items: center !important;
+  }
+  .gr-eight.is-searching .finding-gift {
+    display: none !important;
+  }
+  .gr-eight.is-searching .gr-wait-copy p {
+    display: none !important;
+  }
+  .gr-eight.is-searching .gr-wait-copy {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    gap: 8px !important;
+  }
+}
+
+/* P0-4: Harmonize flat category illustration with subtle backdrop glow/shadow */
+html[data-skin] .t-scene .t-paint svg,
+html[data-skin] .t-scene .t-pixel svg {
+  filter: drop-shadow(0 8px 16px rgba(42, 34, 24, 0.22));
+}
+
+/* P1-5: Mobile hero card stacks art cleanly on top, full-width title, hides big zoom icon */
+@media (max-width: 720px) {
+  html[data-skin] body .has-terrace .terrace .t-stage {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  html[data-skin] body .has-terrace .terrace .t-stage .t-art {
+    width: 100% !important;
+    max-width: 100% !important;
+    position: relative !important;
+  }
+  html[data-skin] body .has-terrace .terrace .t-stage .t-art .t-scene {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 3 / 2 !important;
+  }
+  html[data-skin] body .has-terrace .terrace .t-stage .t-art .gr-look {
+    display: none !important;
+  }
+  html[data-skin] body .has-terrace .terrace .t-stage .t-art .t-sketch {
+    display: block !important;
+    left: 8px !important;
+    bottom: 8px !important;
+    opacity: .92 !important;
+  }
+  html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-title-row h2 {
+    font-size: 20px !important;
+    line-height: 1.32 !important;
+  }
+}
+
+/* P1-6: Tighten vertical rhythm between 选购提醒 and 注意事项 */
+html[data-skin] body .has-terrace .terrace .t-stage > .t-check {
+  margin-top: 8px !important;
+  padding: 8px 12px 0 !important;
+}
+html[data-skin] body .results-notice,
+html[data-skin] body #purchasedNotice,
+html[data-skin] body #diyNotice {
+  margin-top: 8px !important;
+  margin-bottom: 10px !important;
+  padding-block: 8px !important;
+}
+
+/* P1-7: Wizard right-side trail truncation + clean checkbox grid */
+.wizard-aside .trail-body {
+  min-width: 0;
+  overflow: hidden;
+  flex: 1 1 auto;
+}
+.wizard-aside .trail-value {
+  display: block !important;
+  -webkit-line-clamp: unset !important;
+  -webkit-box-orient: initial !important;
+  max-width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  text-align: right;
+}
+#preferenceChoices.tag-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important;
+  gap: 8px !important;
+}
+#preferenceChoices.tag-grid .tag-option {
+  white-space: nowrap;
+}
+
+/* P1-8: Unified subtle skin segmented toggle across both themes & all pages */
+html[data-skin] body .topbar .skin-options {
+  background: rgba(255, 249, 236, 0.78) !important;
+  border: 1px solid rgba(73, 48, 35, 0.22) !important;
+  border-radius: 6px !important;
+  padding: 2px !important;
+  gap: 2px !important;
+}
+html[data-skin] body .topbar .skin-options button {
+  border-radius: 4px !important;
+  padding: 4px 12px !important;
+  min-height: 32px !important;
+  box-shadow: none !important;
+  color: #5c534a !important;
+}
+html[data-skin] body .topbar .skin-options button[aria-pressed="true"],
+html[data-skin] body.wizard-active .topbar .skin-options button[aria-pressed="true"] {
+  background: #fffdf8 !important;
+  color: #26211c !important;
+  font-weight: 600 !important;
+  box-shadow: 0 1px 2px rgba(43, 41, 38, 0.14) !important;
+}
+
+/* P1-9: Pixel shopkeeper portrait focuses tightly on face/bust */
+html[data-skin="pixel"] .has-terrace .t-guide .companion .clerk-pose img,
+html[data-skin="pixel"] .has-terrace .t-guide .companion .clerk-pose .portrait,
+html[data-skin="pixel"] #chatView .chat-avatar .portrait {
+  object-fit: cover !important;
+  object-position: 66% 24% !important;
+  transform: scale(1.65) !important;
+  transform-origin: 66% 24% !important;
+}
+html[data-skin="pixel"] .has-terrace .t-guide .companion .clerk-pose,
+html[data-skin="pixel"] #chatView .chat-avatar {
+  overflow: hidden !important;
+}
+
+/* P2: Atelier home greeter bubble sits closer to character; tighten Pixel home footer space */
+html[data-skin="atelier"] #basicView .hero .window .greeter {
+  right: 12% !important;
+  left: auto !important;
+  bottom: 18% !important;
+}
+html[data-skin="pixel"] #basicView .hero .quick-start {
+  padding-bottom: 24px !important;
+}
+html[data-skin="pixel"] .site-footer {
+  padding-block: 16px 24px !important;
+}
+/* P2 tails: Desktop dock single-line link group, mobile secondary button outline, AI loading skeleton */
+@media (min-width: 721px) {
+  html[data-skin] body #selectionDock .dock-check-note {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    line-height: 1.45 !important;
+  }
+}
+@media (max-width: 720px) {
+  html[data-skin="pixel"] body #selectionDock :is(#dockCopyMemoBtn, #dockAdvisorBtn) {
+    border: 1px solid rgba(255, 248, 230, 0.34) !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+  }
+}
+@media (min-width: 761px) {
+  .gr-eight.is-searching #difyWaiting,
+  .gr-eight.is-searching #diyDifyWaiting {
+    flex-wrap: wrap !important;
+  }
+  .gr-eight.is-searching #difyWaiting::after,
+  .gr-eight.is-searching #diyDifyWaiting::after {
+    content: "";
+    flex: 0 0 100%;
+    height: 156px;
+    margin-top: 8px;
+    border-radius: 6px;
+    background:
+      linear-gradient(90deg, rgba(160, 148, 134, 0.14) 0%, rgba(160, 148, 134, 0.06) 50%, rgba(160, 148, 134, 0.14) 100%) 0 0 / 100% 70px no-repeat,
+      linear-gradient(90deg, rgba(160, 148, 134, 0.14) 0%, rgba(160, 148, 134, 0.06) 50%, rgba(160, 148, 134, 0.14) 100%) 0 82px / 100% 70px no-repeat;
+  }
+}
+/* === R8 Design & UX Quality Overhaul 2026-12-20 END === */
+
+/* === R8 Preset Budget Row & Unified Notice 2026-12-20 START === */
+@media (min-width: 641px) {
+  html[data-skin] #giftForm .budget-shortcuts:not([hidden]) {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  html[data-skin] #giftForm .budget-shortcuts button {
+    white-space: nowrap !important;
+    padding-inline: 6px !important;
+  }
+}
+.gr-ai-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  color: #a44123;
+  margin: 0 0 4px;
+}
+html[data-skin="pixel"] .gr-ai-badge {
+  color: #9e3a1c;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-reason-bullets,
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-caution-bullets {
+  margin: 0;
+  padding: 0 0 0 18px;
+  list-style: disc;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-reason-bullets li {
+  font-size: 14px;
+  line-height: 1.56;
+  color: #1b4352 !important;
+  margin: 3px 0;
+  text-wrap: pretty;
+  line-break: strict;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-reason-bullets li::marker {
+  color: #1c6578 !important;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-card-caution {
+  margin-top: 10px;
+  padding: 7px 12px;
+  border-top: 0;
+  border-left: 3px solid #c2571a;
+  border-radius: 4px;
+  background: #fdf2e8;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-card-caution-label {
+  flex-shrink: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.52;
+  color: #b54512 !important;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-caution-bullets li {
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: #8f3b0e !important;
+  margin: 2px 0;
+  text-wrap: pretty;
+  line-break: strict;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-caution-bullets li::marker {
+  color: #c2571a !important;
+}
+html[data-skin="pixel"] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-reason-bullets li {
+  color: #2f2318 !important;
+}
+html[data-skin="pixel"] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-card-caution {
+  background: #faebdc;
+  border-left-color: #b54512;
+}
+html[data-skin="pixel"] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-caution-bullets li {
+  color: #7d320b !important;
+}
+.gr-card-notice-extra {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(98, 76, 54, 0.22);
+  font-size: 13px;
+  line-height: 1.55;
+  color: #5c4330;
+}
+.gr-card-notice-label {
+  font-weight: 700;
+  color: #8a4315;
+  margin-right: 4px;
+}
+html[data-skin="pixel"] .gr-card-notice-extra {
+  color: #462f1e;
+  border-top-color: rgba(73, 48, 35, 0.32);
+}
+/* === R8 Preset Budget Row & Unified Notice 2026-12-20 END === */
+
+/* === R8 Final Mobile & Dock Polish 2026-12-23 START === */
+/* 1. Strict mobile viewport containment in Atelier skin (prevent 707px horizontal overflow at 390px) */
+html[data-skin="atelier"],
+html[data-skin="atelier"] body {
+  max-width: 100% !important;
+  overflow-x: clip !important;
+}
+@media (max-width: 760px) {
+  html[data-skin="atelier"] .topbar,
+  html[data-skin="atelier"] .topbar-inner,
+  html[data-skin="atelier"] main,
+  html[data-skin="atelier"] .workspace-view,
+  html[data-skin="atelier"] .terrace,
+  html[data-skin="atelier"] .gr-eight {
+    max-width: 100vw !important;
+    overflow-x: clip !important;
+  }
+}
+/* 2. Clip hero art strictly inside .t-art & elevate .t-actions so decorative art never overlaps ✓ 已选 */
+html[data-skin] body .has-terrace .terrace .t-stage .t-art {
+  overflow: hidden !important;
+}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-actions {
+  position: relative !important;
+  z-index: 2 !important;
+}
+/* 3. Generous bottom clearance when fixed #selectionDock is active on desktop & mobile */
+html[data-skin] body:has(#selectionDock.dock-active) {
+  padding-bottom: calc(136px + env(safe-area-inset-bottom)) !important;
+}
+html[data-skin] body:has(#selectionDock.dock-active) main .workspace-view.wrap.has-terrace.active:is(#purchasedView, #diyView) {
+  padding-bottom: 124px !important;
+}
+@media (max-width: 720px) {
+  html[data-skin] body:has(#selectionDock.dock-active) {
+    padding-bottom: calc(164px + env(safe-area-inset-bottom)) !important;
+  }
+}
+/* === R8 Final Mobile & Dock Polish 2026-12-23 END === */
+
+/* === R8 P0-2 Buyer Ask Line inside Card Caution 2026-12-23 START === */
+.gr-buyer-ask {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(143, 59, 14, 0.22);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #6b3c1b;
+}
+.gr-buyer-ask-label {
+  display: inline-block;
+  font-weight: 700;
+  color: #8f3b0e;
+  margin-right: 6px;
+}
+html[data-skin="pixel"] .gr-buyer-ask {
+  color: #5c2e12;
+  border-top-color: rgba(125, 50, 11, 0.28);
+}
+/* === R8 P0-2 Buyer Ask Line inside Card Caution 2026-12-23 END === */
+
+/* R10 · Shared summary and optional fields for both skins */
+#basicView #unsureStart {
+  margin-left:auto; background:transparent; border:0; padding:6px 0;
+  color:inherit; font-weight:600; font-size:14px; line-height:1.5; font-family:inherit;
+  text-decoration:underline; text-underline-offset:4px; cursor:pointer;
+}
+#giftForm #briefSummary {display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 12px}
+#giftForm #briefSummary button {
+  color:#154e54; background:#edf6f4; border:1px solid #91b5b3;
+  border-radius:6px; padding:6px 10px; font-size:14px; line-height:1.45;
+  max-width:100%; overflow-wrap:anywhere; text-align:left; cursor:pointer;
+}
+#giftForm #briefSummary button::after {content:" 修改";font-size:12px;text-decoration:underline;text-underline-offset:2px}
+#giftForm #briefSummary button:hover {background:#d6eeeb}
+#giftForm .brief-fields {display:grid;grid-template-columns:minmax(110px,1fr) minmax(0,2fr);gap:12px;margin:0 0 12px}
+#giftForm .brief-fields label {min-width:0;display:grid;gap:5px;font-size:14px;line-height:1.5;font-weight:600}
+#giftForm .brief-fields :is(input,select) {
+  font-weight:400; line-height:1.4; font-family:inherit; font-size:16px; min-width:0; width:100%;
+  height:40px; padding:4px 8px; background:#fffefa; color:#253d40; border:1px solid #99a7a8; border-radius:6px;
+}
+html[data-skin=pixel] #giftForm :is(#briefSummary button,.brief-fields input,.brief-fields select) {
+  border-radius:0; border:2px solid #664737; background:#fff6d8; color:#483020;
+}
+@media(max-width:480px) {
+  #basicView #unsureStart {font-size:12px}
+  #giftForm .brief-fields {gap:8px;grid-template-columns:104px minmax(0,1fr)}
+}
+
+/* R10 · Current round choices and catalog reporting */
+.terrace .gr-plan, .terrace .gr-react-buttons, .terrace .gr-response {
+  display:flex; align-items:center; flex-wrap:wrap; gap:6px 9px; min-width:0;
+}
+.terrace .gr-plan, .terrace .gr-adjust {
+  width:100%; min-width:0; color:#225a54; font-size:14px; line-height:1.5;
+}
+.terrace .gr-plan {margin:0 0 8px}
+.terrace .gr-plan strong {font-weight:700; overflow-wrap:anywhere}
+.terrace .gr-plan button, .terrace .gr-adjust button {
+  font:inherit; color:inherit; cursor:pointer; border:0; padding:2px 0; background:none;
+  min-height:30px; max-width:100%; text-align:left; overflow-wrap:anywhere;
+  text-decoration:underline; text-underline-offset:3px;
+}
+.terrace .gr-react-buttons {gap:6px}
+.terrace .gr-react-buttons button:not([data-react=report]) {
+  background:#fffdf6; color:#20534f; border:1px solid #a1bbb1; border-radius:18px;
+  padding:4px 10px; text-decoration:none; min-height:34px;
+}
+.terrace .gr-react-buttons button[data-react=report] {font-size:13px;margin-left:4px}
+.terrace .gr-react-buttons button:disabled {opacity:.72;cursor:default;text-decoration:none}
+.terrace .gr-adjust {margin:10px 0 0}
+.terrace .gr-response {font-size:13px;min-height:30px}
+html[data-skin=pixel] .terrace :is(.gr-plan,.gr-adjust) {color:#563a26}
+html[data-skin=pixel] .terrace .gr-react-buttons button:not([data-react=report]) {
+  background:#fff4d6; border:2px solid #805734; border-radius:0; color:#50311e;
+}
+html[data-skin] .terrace .gr-react-buttons button:not([data-react=report]):is([aria-pressed=true],:hover) {
+  background:#20534f;color:white;border-color:#20534f;
+}
+html[data-skin=pixel] .terrace .gr-react-buttons button:not([data-react=report]):is([aria-pressed=true],:hover) {
+  background:#704327;color:#fff7dc;border-color:#50311e;
+}
+@media (max-width:720px) {
+  .terrace .gr-react-buttons button:not([data-react=report]) {min-height:38px}
+}
+
+html[data-skin] body .has-terrace .terrace.gr-all-skipped :is(.t-stage,.gr-eight) {display:none !important}
+.terrace .gr-skipped {padding:18px 0; line-height:1.7}
+.terrace .gr-skipped button {background:none;color:inherit;border:0;text-decoration:underline;cursor:pointer;font:inherit}
+html[data-skin] body .has-terrace .terrace .t-stage .t-story .t-guide .t-quote .gr-card-caution {
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;
+}
+.terrace .gr-card-caution .gr-buyer-ask {grid-column:1/-1; margin-top:2px}
+
+/* R10.3 · Comparison controls and shared table */
+.gc-item {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;min-width:0}
+.terrace .gc-bar[hidden], #giftCompare [hidden] {display:none!important}
+.terrace .gc-bar,.terrace .gc-item,.terrace .gr-adjust,#giftCompare {
+  --gc-ink:#213e40;--gc-action:#135c5c;--gc-paper:#fffdf7;--gc-wash:#edf4ef;
+  --gc-rule:#c4d5ce;--gc-accent:#9e421e;--gc-radius:10px;
+}
+html[data-skin=pixel] :is(.terrace .gc-bar,.terrace .gc-item,.terrace .gr-adjust,#giftCompare) {
+  --gc-ink:#4a2b1d;--gc-action:#754022;--gc-paper:#fff6dc;--gc-wash:#f9e8be;
+  --gc-rule:#cfaa73;--gc-accent:#963b1d;--gc-radius:0;
+}
+.terrace .gc-bar {
+  display:flex;align-items:center;gap:12px;min-width:0;margin:12px var(--counter-inset);padding:10px 14px;
+  position:sticky;top:0;z-index:8;
+  border:1px solid var(--gc-rule);background:var(--gc-wash);color:var(--gc-ink);
+  border-radius:var(--gc-radius);font-size:14px;line-height:1.5;
+}
+.terrace:has(.gc-bar:not([hidden])) .gr-eight :is(button,select,.gr-heading) {scroll-margin-top:78px}
+.gc-count {font-weight:700}
+.gc-names {min-width:0;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.gc-item .gc-add,.gc-bar button,#giftCompare button {
+  background:none;border:0;font:inherit;color:var(--gc-action);min-height:36px;
+  padding:5px 9px;cursor:pointer;line-height:1.45;border-radius:var(--gc-radius)
+}
+.terrace .gc-item .gc-add {font-size:13px;white-space:nowrap;margin:0 4px}
+.terrace .gc-item .gc-add:is(:hover,[aria-pressed=true]) {background:var(--gc-wash);font-weight:700}
+.terrace .gc-bar [data-compare-open], #giftCompare [data-gc-close] {
+  background:var(--gc-action);color:var(--gc-paper);font-size:14px;font-weight:700;
+  padding:8px 15px;white-space:nowrap;
+}
+.terrace .gc-add:disabled,.terrace .gc-bar button:disabled,#giftCompare button:disabled {opacity:.5;cursor:default}
+.gc-item button:focus-visible,.gc-bar button:focus-visible,#giftCompare button:focus-visible {
+  outline:2px solid var(--gc-accent);outline-offset:-2px
+}
+#giftCompare {
+  box-sizing:border-box;position:fixed;inset:0;margin:auto;max-width:none;max-height:none;
+  width:min(1130px,94vw);height:fit-content;max-height:90dvh;overflow:hidden;
+  color:var(--gc-ink);background:var(--gc-paper);border:1px solid var(--gc-rule);
+  border-radius:var(--gc-radius);padding:0;box-shadow:0 18px 70px #17201e45;
+  font:inherit;font-size:15px;line-height:1.58;text-align:left;
+}
+#giftCompare[open] {display:flex;flex-direction:column}
+#giftCompare::backdrop {background:rgba(24,33,32,.50)}
+html[data-skin=pixel] #giftCompare {border:3px solid #664027;box-shadow:6px 6px 0 #452f25}
+#giftCompare .gc-head,#giftCompare .gc-foot {
+  display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 24px;
+  flex:none;position:static;background:var(--gc-paper);color:var(--gc-ink);
+}
+#giftCompare .gc-head h2 {font-size:23px;line-height:1.35;margin:0;color:inherit}
+#giftCompare .gc-head p {margin:3px 0 0;font-size:14px}
+#giftCompare .gc-foot {padding-block:10px;font-size:13px;border-top:1px solid var(--gc-rule)}
+#giftCompare .gc-pages {display:flex;gap:6px}
+#giftCompare .gc-pages button {border:1px solid var(--gc-rule);font-size:18px;width:40px}
+#giftCompare .gc-scroll {overflow:auto;overscroll-behavior:contain;min-height:0;scroll-padding-left:84px}
+#giftCompare table {
+  width:100%;min-width:calc(90px + var(--gc-size)*185px);table-layout:fixed;
+  border-spacing:0;border-collapse:separate;text-align:left;color:inherit;font:inherit
+}
+#giftCompare :is(td,th) {
+  background:var(--gc-paper);vertical-align:top;padding:13px 16px;overflow-wrap:anywhere;
+  text-align:left;border:0;border-top:1px solid var(--gc-rule);line-height:1.6;
+}
+#giftCompare tr>:not(:first-child) {border-left:1px solid var(--gc-rule)}
+#giftCompare th {position:sticky;font-size:14px}
+#giftCompare thead th {top:0;z-index:2;background:var(--gc-wash);padding-top:6px}
+#giftCompare tr>th:first-child {left:0;width:90px;box-sizing:border-box;color:var(--gc-action);z-index:1}
+#giftCompare thead tr>th:first-child {z-index:3;vertical-align:bottom}
+#giftCompare .gc-price td {color:var(--gc-accent);font-weight:700;font-size:17px;font-variant-numeric:tabular-nums}
+#giftCompare .gc-col-top {display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--gc-action)}
+#giftCompare [data-gc-remove] {font-size:22px;width:36px;height:36px;line-height:1;padding:0}
+#giftCompare [data-gc-view] {display:flex;align-items:center;gap:10px;padding:0;text-align:left;width:100%;color:inherit}
+#giftCompare [data-gc-view]:hover {text-decoration:underline;text-underline-offset:3px}
+#giftCompare [data-gc-remove]:hover {background:var(--gc-paper)}
+#giftCompare .gc-title {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:16px}
+#giftCompare .gc-art {display:grid;place-items:center;flex:none;width:52px;height:52px;overflow:hidden}
+#giftCompare .gc-art :is(img,svg,.gr-object) {width:100%;height:100%;object-fit:contain}
+@media(max-width:720px) {
+  .terrace .gc-bar {padding:8px;gap:6px;justify-content:space-between;font-size:13px}
+  .gc-names {display:none}
+  .terrace .gc-item .gc-add {margin:0;padding:4px;min-height:42px}
+  #giftCompare {width:calc(100vw - 16px);max-height:94dvh;font-size:14px}
+  #giftCompare .gc-head,#giftCompare .gc-foot {padding:12px;gap:6px}
+  #giftCompare .gc-head h2 {font-size:19px}
+  #giftCompare .gc-head p,#giftCompare .gc-foot {font-size:12px}
+  #giftCompare [data-gc-close] {padding-inline:10px}
+  #giftCompare .gc-scroll {scroll-padding-left:55px}
+  #giftCompare table {min-width:calc(56px + var(--gc-size) * max(132px, (100vw - 80px) / 2))}
+  #giftCompare :is(td,th) {padding:9px}
+  #giftCompare tr>th:first-child {width:56px;font-size:13px;padding:10px 7px;text-wrap:balance}
+  #giftCompare .gc-col-top {font-size:12px}
+  #giftCompare [data-gc-view] {flex-direction:column;align-items:flex-start;gap:5px}
+  #giftCompare .gc-art {width:40px;height:40px}
+  #giftCompare .gc-title,#giftCompare .gc-price td {font-size:14px}
+  #giftCompare .gc-head p {max-width:46ch}
+  #giftCompare .gc-col-top {min-height:36px}
+}
+
+/* R10.4.1 · Two-question local intake guide inside chat bubble */
+.chat-guide-ask, .chat-guide-done { max-width: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; }
+.guide-ask-text, .guide-done-lead { margin: 0 0 8px; line-height: 1.55; }
+.guide-ask-options, .guide-done-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; max-width: 100%; }
+.chat-guide-ask .prompt-chip, .chat-guide-done .prompt-chip { min-height: 34px; padding: 5px 10px; font-size: 13px; white-space: normal; }
+.chat-guide-ask .guide-skip { background: transparent; border-style: dashed; }
+.guide-card { margin: 6px 0; padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(33, 62, 64, 0.2); background: #fffdf8; }
+html[data-skin="pixel"] .guide-card { border-radius: 0; border: 2px solid #664737; background: #fff7df; }
+.guide-card-head { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 14px; }
+.guide-card-head span { color: #8f3b0e; font-weight: 600; white-space: nowrap; }
+.guide-card-reason { font-size: 13px; line-height: 1.5; margin-top: 3px; }
+.guide-card-note { font-size: 12px; color: #7a441f; margin-top: 3px; }
+
+/* R10.Perf · Eliminate per-frame video filter & scroll backdrop-filter jank */
+html[data-skin="atelier"] .hero .lead .stage,
+html[data-skin="pixel"] body.wizard-active .shop-interior,
+html[data-skin="atelier"] .hero .scene .ink-mini,
+html[data-skin="atelier"] .gift-card .gift-art {
+  filter: none !important;
+}
+html[data-skin="atelier"] body .has-terrace .terrace .t-stage .t-art .t-sketch {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background: rgba(34, 46, 54, 0.78) !important;
+}
+html[data-skin] .hero .lead .window .stage,
+html[data-skin] body .has-terrace .terrace .t-stage .t-art {
+  contain: layout paint;
+  transform: translateZ(0);
+}
+html[data-skin] body .has-terrace .terrace .gr-eight .gr-slot {
+  contain: layout style;
+}
+
+/* R10.UI2 · P0 + P1 holistic visual polish */
+/* P0-1: #selectionDock mobile wrap, no mid-char clipping, and higher contrast */
+html[data-skin] body #selectionDock .dock-check-note,
+html[data-skin] body #selectionDock .dock-check-note span {
+  color: #eaf2f5 !important;
+  opacity: .96 !important;
+}
+html[data-skin] body #selectionDock .dock-check-note a,
+html[data-skin] body #selectionDock .dock-check-note .dock-feedback-btn {
+  color: #ffe8b0 !important;
+  white-space: nowrap !important;
+}
+@media (max-width: 720px) {
+  html[data-skin] body #selectionDock .dock-check-note {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 4px 12px !important;
+    font-size: 11.5px !important;
+    overflow: visible !important;
+    white-space: normal !important;
+  }
+  html[data-skin] body:has(#selectionDock.dock-active) {
+    padding-bottom: calc(172px + env(safe-area-inset-bottom)) !important;
+  }
+}
+
+/* P0-2: Spacious #chatView message log on both desktop & mobile */
+html[data-skin] #chatView[open] .chat-messages,
+html[data-skin] #chatView.float-window[open] .chat-messages {
+  min-height: 220px !important;
+  flex: 1 1 auto !important;
+  overflow-y: auto !important;
+}
+html[data-skin] #chatView .chat-prompt-chips {
+  align-items: start !important;
+}
+html[data-skin] #chatView .chat-avatar {
+  position: sticky;
+  top: 8px;
+  align-self: flex-start;
+}
+@media (max-width: 720px) {
+  html[data-skin] body #chatView[open],
+  html[data-skin] body #chatView.float-window[open] {
+    max-height: 86dvh !important;
+    min-height: 68dvh !important;
+  }
+  html[data-skin] #chatView[open] .chat-messages {
+    min-height: 240px !important;
+    max-height: none !important;
+  }
+  html[data-skin] #chatView .chat-resize,
+  html[data-skin] #chatView [data-resize] {
+    display: none !important;
+  }
+  html[data-skin] #chatView .chat-prompt-chips {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    gap: 6px !important;
+    padding-bottom: 4px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  html[data-skin] #chatView .chat-prompt-chips .prompt-chip {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+  }
+}
+
+/* P0-3: Candidate row unified border/highlight + mobile tag wrapping */
+.terrace .gc-item {
+  border-radius: 6px;
+  transition: background .15s, box-shadow .15s;
+}
+html[data-skin] body .terrace .gc-item:has(.gr-slot.gift-choice[aria-current="true"]),
+html[data-skin] body .terrace .gc-item:has(.gr-slot.is-selected),
+html[data-skin] body .terrace .gc-item:has(.gr-slot[aria-pressed="true"]) {
+  box-shadow: inset 3px 0 0 var(--t-action, #1f554f) !important;
+  background: var(--choice-bg, rgba(31, 85, 79, 0.08)) !important;
+}
+html[data-skin="pixel"] body .terrace .gc-item:has(.gr-slot.gift-choice[aria-current="true"]),
+html[data-skin="pixel"] body .terrace .gc-item:has(.gr-slot.is-selected),
+html[data-skin="pixel"] body .terrace .gc-item:has(.gr-slot[aria-pressed="true"]) {
+  border-radius: 0;
+  box-shadow: inset 3px 0 0 #5c3a21 !important;
+  background: rgba(117, 64, 34, 0.1) !important;
+}
+html[data-skin] body .terrace .gc-item .gr-slot.gift-choice[aria-current="true"],
+html[data-skin] body .terrace .gc-item .gr-slot.is-selected {
+  box-shadow: none !important;
+  background: transparent !important;
+}
+@media (max-width: 640px) {
+  html[data-skin] body .terrace .gc-item .gift-hint,
+  .terrace .gc-item .gr-slot .gr-meta,
+  .terrace .gc-item .gr-slot small {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    word-break: keep-all !important;
+    overflow-wrap: break-word !important;
+    line-height: 1.45 !important;
+  }
+}
+
+/* P1-1: Clean separation between reaction pills and helper/undo/report row */
+.terrace .gr-response {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 6px 12px !important;
+  width: 100% !important;
+}
+.terrace .gr-response-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.terrace .gr-response-actions button {
+  font-size: 12.5px !important;
+  opacity: .85;
+}
+.terrace .gr-response-actions button:hover {
+  opacity: 1;
+}
+
+/* P1-2: #briefSummary spacing before 修改 */
+#giftForm #briefSummary button::after {
+  margin-left: 6px;
+}
+@media (max-width: 480px) {
+  #giftForm .wizard-question {
+    text-wrap: balance;
+  }
+  .wizard-aside .trail-list {
+    text-align: center;
+  }
+}
+
+/* P1-3: #giftCompare corner header vertical center */
+#giftCompare thead tr > th:first-child {
+  vertical-align: middle !important;
+}
+
+/* P1-4: 4.1 guide skip button muted hierarchy */
+.chat-guide-ask .guide-ask-options {
+  align-items: center;
+}
+.chat-guide-ask .guide-skip {
+  border: 0 !important;
+  background: transparent !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  opacity: .78;
+  width: 100%;
+  justify-content: flex-start;
+  padding-inline: 2px !important;
+}
+.chat-guide-ask .guide-skip:hover {
+  opacity: 1;
+}
+
+/* P1-5: .gr-plan badge & spacing */
+.terrace .gr-plan {
+  gap: 8px 14px !important;
+  align-items: center !important;
+}
+.terrace .gr-plan strong {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(31, 85, 79, 0.1);
+  color: #1c4e48;
+  font-size: 13px;
+}
+html[data-skin="pixel"] .terrace .gr-plan strong {
+  border-radius: 0;
+  background: #f3e0b5;
+  border: 1.5px solid #6b4326;
+  color: #4f2f1b;
+}
+
+/* P1-6: Hide redundant floating hero 问店主 pill on mobile (both skins) & give Atelier interest chips borders */
+@media (max-width: 640px) {
+  html[data-skin] #basicView .hero .greeter .greeting,
+  html[data-skin] #basicView .hero .greeting {
+    display: none !important;
+  }
+  html[data-skin="atelier"] #basicView .hero .scene-head {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+}
+html[data-skin="atelier"] #giftForm .examples button,
+html[data-skin="atelier"] #giftForm .interest-chips button,
+html[data-skin="atelier"] #giftForm [data-text] {
+  border: 1px solid #9ab4b8 !important;
+  border-radius: 999px !important;
+  background: #f4f8f7 !important;
+  color: #21454c !important;
+  padding: 5px 12px !important;
+  min-height: 34px !important;
+  text-decoration: none !important;
+}
+html[data-skin="atelier"] #giftForm .examples button:hover,
+html[data-skin="atelier"] #giftForm [data-text]:hover {
+  background: #e1eeed !important;
+}
